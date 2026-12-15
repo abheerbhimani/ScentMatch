@@ -27,3 +27,13 @@ frontend/public/fonts/*.woff2
 
 # The stills studio's full-size PNG renders (rebuilt by frontend/scripts/stills; only the encoded images ship)
 frontend/scripts/stills/out/
+screenshots/
+.impeccable/
+.taste/
+.playwright/
+.playwright-cli/
+.21st/
+.codex/
+.cursor/
+.claude/skills/
+frontend/dist/

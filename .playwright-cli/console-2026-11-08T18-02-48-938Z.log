@@ -1,2 +1,0 @@
-[    2030ms] [LOG] url  https://activetheory.net/?roomqr=atv6qr179416097093742-444-a1c-9c1&workids=48%2C27%2C57%2C64%2C10%2C18%2C46%2C22%2C21%2C4%2C19%2C62%2C42%2C52 @ https://activetheory.net/assets/js/app.1780406240914.js:2
-[    3589ms] [WARNING] CookieNotice not ready. wait for `await CookieNotice.ready()` before calling. @ https://activetheory.net/assets/js/app.1780406240914.js:0

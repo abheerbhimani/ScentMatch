@@ -1,5 +1,0 @@
-- generic [ref=f104e2]:
-  - link "Skip to content" [ref=f104e3] [cursor=pointer]:
-    - /url: "#main"
-  - main [ref=f104e4]:
-    - status [ref=f104e5]: Loading…
