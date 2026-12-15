@@ -1,0 +1,98 @@
+- generic [ref=e2]:
+  - link "Skip to content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link "ScentMatch" [ref=e7] [cursor=pointer]:
+          - /url: "#/"
+        - navigation "Main" [ref=e8]:
+          - link "The families" [ref=e9] [cursor=pointer]:
+            - /url: "#families"
+          - link "How it works" [ref=e10] [cursor=pointer]:
+            - /url: "#how"
+          - link "Catalogue" [ref=e11] [cursor=pointer]:
+            - /url: "#/catalogue"
+        - button "Take the quiz" [ref=e13] [cursor=pointer]
+    - main [ref=e14]:
+      - generic [ref=e15]:
+        - heading [active] [level=1] [ref=e16]:
+          - text: The
+          - emphasis [ref=e17]: catalogue
+        - generic [ref=e18]:
+          - paragraph [ref=e19]: Real fragrances across the six families, each checked against its maker’s own page.
+          - paragraph [ref=e20]: "Every family includes fragrances marketed for women and for men, and most include unisex ones too. A family isn’t masculine or feminine: browse by how each maker markets a fragrance only if it helps."
+        - generic [ref=e21]:
+          - navigation "Browse by family" [ref=e22]:
+            - generic [ref=e23]:
+              - generic [ref=e24]: Family
+              - list [ref=e25]:
+                - listitem [ref=e26]:
+                  - link "All six" [ref=e27] [cursor=pointer]:
+                    - /url: "#/catalogue"
+                - listitem [ref=e28]:
+                  - link "Fresh/Citrus" [ref=e29] [cursor=pointer]:
+                    - /url: "#/catalogue/fresh_citrus"
+                - listitem [ref=e30]:
+                  - link "Aquatic" [ref=e31] [cursor=pointer]:
+                    - /url: "#/catalogue/aquatic"
+                - listitem [ref=e32]:
+                  - link "Floral" [ref=e33] [cursor=pointer]:
+                    - /url: "#/catalogue/floral"
+                - listitem [ref=e34]:
+                  - link "Woody" [ref=e35] [cursor=pointer]:
+                    - /url: "#/catalogue/woody"
+                - listitem [ref=e36]:
+                  - link "Amber" [ref=e37] [cursor=pointer]:
+                    - /url: "#/catalogue/amber"
+                - listitem [ref=e38]:
+                  - link "Gourmand" [ref=e39] [cursor=pointer]:
+                    - /url: "#/catalogue/gourmand"
+          - navigation "Browse by how fragrances are marketed" [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42]: Marketed for
+              - list [ref=e43]:
+                - listitem [ref=e44]:
+                  - link "All" [ref=e45] [cursor=pointer]:
+                    - /url: "#/catalogue"
+                - listitem [ref=e46]:
+                  - link "Women’s" [ref=e47] [cursor=pointer]:
+                    - /url: "#/catalogue?for=women"
+                - listitem [ref=e48]:
+                  - link "Men’s" [ref=e49] [cursor=pointer]:
+                    - /url: "#/catalogue?for=men"
+                - listitem [ref=e50]:
+                  - link "Unisex" [ref=e51] [cursor=pointer]:
+                    - /url: "#/catalogue?for=unisex"
+      - status [ref=e53]: Loading the catalogue…
+    - contentinfo [ref=e59]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]: ScentMatch
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - heading "Explore" [level=2] [ref=e65]
+              - list [ref=e66]:
+                - listitem [ref=e67]:
+                  - link "The six families" [ref=e68] [cursor=pointer]:
+                    - /url: "#families"
+                - listitem [ref=e69]:
+                  - link "How it works" [ref=e70] [cursor=pointer]:
+                    - /url: "#how"
+                - listitem [ref=e71]:
+                  - link "The catalogue" [ref=e72] [cursor=pointer]:
+                    - /url: "#/catalogue"
+                - listitem [ref=e73]:
+                  - button "Take the quiz" [ref=e74] [cursor=pointer]
+            - generic [ref=e75]:
+              - heading "About" [level=2] [ref=e76]
+              - list [ref=e77]:
+                - listitem [ref=e78]:
+                  - link "The method, honestly" [ref=e79] [cursor=pointer]:
+                    - /url: "#/about"
+                - listitem [ref=e80]:
+                  - link "Photography credits" [ref=e81] [cursor=pointer]:
+                    - /url: "#/credits"
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: ScentMatch is an academic project. Its model learned from 86 real survey responses and estimates a fragrance-family profile; it does not predict whether you will like a particular perfume.
+          - paragraph [ref=e84]: "Material photographs from Unsplash and Wikimedia Commons; product photographs from each fragrance’s maker, a stockist or Wikimedia Commons, all credited on the credits page. Fragrances are marketed by their makers, not by ScentMatch. The bottle on the homepage is a 3D illustration. Typefaces: Boska and Switzer by Indian Type Foundry."

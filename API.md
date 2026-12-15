@@ -1,6 +1,6 @@
 # ScentMatch API contract
 
-**Status:** proposal, not approved. Nothing here is implemented yet. Items marked **BLOCKED** depend on information PRODUCT.md doesn't give yet (see §8). Nothing in this file is real quiz content, real fragrance data or a real result. Every `<…>` is a placeholder for a *shape*, not a value.
+**Status:** fully implemented in `backend/app.py` (2026-11-05). The fragrance catalogue lives in SQLite (`data/scentmatch.db`, built from `data/catalogue/fragrances.json` by `backend/catalogue.py`); recommendations follow METHODOLOGY.md §5 B6 and §6 (`recommender/catalogue.py`). Items still open are listed in §8. Every `<…>` is a placeholder for a *shape*, not a value.
 
 ```
 React (Vite)  ──HTTP/JSON──▶  Flask  ──function call──▶  recommender/  ──(via backend)──▶  SQLite
@@ -12,7 +12,9 @@ renders, collects             validates, serialises       pure Python scoring   
 | Method | Path | Purpose |
 |---|---|---|
 | `GET` | `/api/quiz` | Returns the 12 questions and their option IDs, exactly as stored. |
-| `POST` | `/api/recommendations` | Takes 12 answers. Returns the six-family profile, 1 top pick and 0–3 alternatives. |
+| `POST` | `/api/recommendations` | Takes 12 answers. Returns the six-family profile and, for each collection (`men`, `women`, `everything`), 1 top pick and 0–3 alternatives. |
+| `GET` | `/api/fragrances` | The catalogue: `verified_on`, the six `families` with a `count` each, and every `fragrances` record. Optional `?family=<family id>` filters; an unknown family is a `400 unknown_family`. (Filtering by `marketed_for` happens in the browser, on the catalogue it already has.) |
+| `GET` | `/api/fragrances/<id>` | One record as `{ "fragrance": … }`; an unknown id is a `404 unknown_fragrance`. |
 
 That's the whole API. The backend owns the quiz definition so there's **one source of truth** for question text and option IDs. The frontend displays what `/api/quiz` returns, and Flask validates against the same definition. The frontend never hard-codes questions.
 
@@ -47,7 +49,8 @@ Skipped for now: a health endpoint, sessions, saving results, share links. PRODU
 ```
 
 - There are always exactly 12 questions, ordered by `number`.
-- `selection.max = 1` means single choice (radio). `max > 1` means multi-select (checkbox). Whether any question is multi-select is **BLOCKED** (§8, B1).
+- `selection.max = 1` means single choice (radio). `max > 1` means multi-select (checkbox). All 12 questions are single choice (B1 resolved).
+- The questions and options are stored verbatim in `data/quiz.json` (B2 resolved). Option IDs are assigned in source order at load time.
 - Text is returned exactly as stored. The API never rewrites it.
 
 ### 3b. `POST /api/recommendations` request
@@ -96,46 +99,108 @@ Unknown top-level keys other than `answers` are rejected with `invalid_request`,
   "profile": {
     "primary_family": "woody",
     "families": [
-      { "id": "fresh_citrus", "label": "Fresh/Citrus", "level": "<low|med|high>" },
-      { "id": "aquatic",      "label": "Aquatic",      "level": "<low|med|high>" },
-      { "id": "floral",       "label": "Floral",       "level": "<low|med|high>" },
-      { "id": "woody",        "label": "Woody",        "level": "<low|med|high>" },
-      { "id": "amber",        "label": "Amber",        "level": "<low|med|high>" },
-      { "id": "gourmand",     "label": "Gourmand",     "level": "<low|med|high>" }
+      { "id": "fresh_citrus", "label": "Fresh/Citrus", "share": 0.1834, "level": "med",  "eligible": true },
+      { "id": "aquatic",      "label": "Aquatic",      "share": 0.1496, "level": "low",  "eligible": false },
+      { "id": "floral",       "label": "Floral",       "share": "<0–1>", "level": "<low|med|high>", "eligible": "<bool>" },
+      { "id": "woody",        "label": "Woody",        "share": "<0–1>", "level": "<low|med|high>", "eligible": "<bool>" },
+      { "id": "amber",        "label": "Amber",        "share": "<0–1>", "level": "<low|med|high>", "eligible": "<bool>" },
+      { "id": "gourmand",     "label": "Gourmand",     "share": "<0–1>", "level": "<low|med|high>", "eligible": "<bool>" }
     ],
-    "summary": "<plain-language explanation of which preferences led here>"
+    "eligible_families": ["woody", "fresh_citrus"],
+    "shape": "<clear|split|balanced>",
+    "signals": [
+      { "question_id": "q11", "question": "<question text, verbatim>", "answer": "<the user's answer, verbatim>" }
+    ]
   },
-  "top_pick": {
-    "id": "<fragrance id>",
-    "name": "<name>",
-    "brand": "<brand>",
-    "family": "<one of the six family ids>",
-    "key_notes": ["<note>", "<note>"],
-    "description": "<short description>",
-    "why_it_matches": {
-      "families": ["woody", "amber"],
-      "text": "<plain-language reason citing the user's family rows>"
-    }
-  },
-  "alternatives": [ "<0–3 objects, same shape as top_pick>" ]
+  "catalogue_ready": true,
+  "collections": {
+    "men":        { "top_pick": "<fragrance or null>", "alternatives": ["<0–3 fragrances>"] },
+    "women":      { "top_pick": "<fragrance or null>", "alternatives": ["<0–3 fragrances>"] },
+    "everything": { "top_pick": "<fragrance or null>", "alternatives": ["<0–3 fragrances>"] }
+  }
 }
 ```
 
-**Invariants the backend guarantees** (these are covered by tests):
+**Collections (2026-11-17).** The person chooses, before the quiz, which fragrances they want suggested; the result page lets them change it. One profile is scored, then the same selection rule (METHODOLOGY.md §6) runs over each collection's fragrances, so the page switches collections without a new request and nothing is scored twice. A collection admits these `marketed_for` positionings: `men` → men's and unisex; `women` → women's and unisex; `everything` → all three. The catalogue currently has no unisex fragrances.
+
+In each collection, `top_pick` and each of the 0–3 `alternatives` have this shape. Catalogue endpoints return the same record without `why_it_matches`:
+
+```json
+{
+  "id": "<fragrance id>",
+  "name": "<name>",
+  "brand": "<brand>",
+  "concentration": "<e.g. Eau de Parfum>",
+  "family": "<one of the six family ids>",
+  "secondary_family": "<a family id or null>",
+  "marketed_for": "<women|men|unisex>",
+  "marketed_for_note": "<how the maker's own site positions it>",
+  "key_notes": ["<note>", "<note>"],
+  "description": "<short description, from the maker's own page>",
+  "classification": "<why it sits in these families: the maker's description or our judgement>",
+  "official_url": "<https URL>",
+  "sources": ["<https URL>"],
+  "image": null,
+  "why_it_matches": {
+    "families": ["woody", "amber"],
+    "text": "<plain-language reason citing the families the user's answers raised>"
+  }
+}
+```
+
+`marketed_for` is how the fragrance's maker positions it, with the evidence in `marketed_for_note` (2026-11-06). It is never scored and the selection rule never reads it; it only decides which collections a fragrance can be suggested in (above).
+
+`image` is `null` unless an accurate, sharp photograph of that exact product could be sourced (20 of 36 on 2026-11-06). Then it is:
+
+```json
+{
+  "base": "/images/fragrances/<id>",
+  "width": 1200, "height": 1500,
+  "background": "<#rrggbb: the frame's background after levelling>",
+  "kind": "<official|commons>",
+  "credit": "<the maker, or the Commons author>",
+  "license": "<official: '© maker. No reuse licence has been granted; …' · commons: e.g. 'CC BY-SA 3.0'>",
+  "license_url": "<https URL for commons; null for official>",
+  "source": "<https URL of the maker's product page or the Commons file page>",
+  "file": "<https URL of the original image file>",
+  "verified": "<what the photo itself shows that identifies the product>",
+  "modified": "<what we changed: framing, levelling, resize>"
+}
+```
+
+Every image is a 4:5 frame prepared by `data/catalogue/prepare_images.py`; the frontend serves `{base}-480`, `-800` and `-1200` as AVIF and JPEG, those no wider than `width`. No prices are returned: they couldn't be verified reliably. `why_it_matches.text` is built from a template in `recommender/catalogue.py` (wording pending approval, B7).
+
+**Field meanings** (all computed by `recommender/scoring.py` from the frozen α = 64 model, `analysis/alpha64_model_86.json`):
+
+| Field | Meaning | Source |
+|---|---|---|
+| `share` | p(t), the softmax output of METHODOLOGY.md §3, rounded to 4 decimals. The six sum to 1 (±0.001 from rounding). Shown as the user's *estimated family profile*, never as a probability of liking a fragrance, confidence or accuracy | §3 |
+| `level` | Low / Med / High display level from ρ(t) = p(t)/π(t) | §5 B4 |
+| `primary_family` | Highest p(t); exact ties go to the fixed family order | §5 B5 |
+| `eligible`, `eligible_families` | ρ(t) > 1; the list is ordered by p(t), highest first, exact ties by fixed order | §5 B6 |
+| `shape` | A description of the six B4 levels, adding no threshold: `clear` if the primary family is the only High; `split` if exactly two families are High and the primary is one of them; otherwise `balanced` | derived from B4 |
+| `signals` | Up to 3 of the user's own answers, verbatim, with the largest positive log(P̃(t\|a)/π(t)) for the primary family (ties by question order). Empty if no answer is positive. The weights themselves are not returned | §3 |
+| `catalogue_ready` | `true` when the catalogue loaded. If it ever fails to load it is `false`, every collection's `top_pick` is `null` and `alternatives` is `[]`, and the frontend shows a development notice rather than the no-match state | PRODUCT.md |
+
+**Invariants the backend guarantees** (these are covered by tests in `backend/test_api.py` and `recommender/test_scoring.py`):
 
 - **Families**
   - `families` always has exactly 6 entries, in the fixed order Fresh/Citrus, Aquatic, Floral, Woody, Amber, Gourmand.
   - `primary_family` is one of the six IDs.
-- **Result count**
+- **Result count** (once `catalogue_ready` is `true`), per collection, counting only that collection's valid matches
   - With 4 or more valid matches: `top_pick` plus 3 `alternatives`.
   - With 1–3 valid matches: `top_pick` plus 0–2 `alternatives`. The partial count is `1 + alternatives.length`.
   - With 0 valid matches: `top_pick` is `null` and `alternatives` is `[]`. The response is still **200** with the full `profile`, because no match is an honest result, not an error.
   - There are no duplicate fragrance IDs across `top_pick` and `alternatives`.
-  - The backend never pads the list. Only records that pass the documented "valid match" rule are returned.
+  - The backend never pads the list, and never from another collection: `men` never holds a women's fragrance and `women` never a men's. Only records that pass the documented "valid match" rule are returned.
+- **Collections**
+  - There is one `profile`; the collection never changes it.
+  - Each collection's picks are the first four of the selection rule's full order over every fragrance, filtered to that collection. `everything` is exactly what the rule returned before collections existed (`backend/test_api.py` holds a record of it).
 - **Fragrance entries**
   - `why_it_matches.families` holds family IDs only. It drives the signature row highlight.
 - **Not in the response**
-  - No raw scores, percentages or weights. The frontend never scores and shows no number the model hasn't earned.
+  - No raw weights, counts, ρ values or priors. `share` is the only number, and it is a direct model output.
+  - No `summary` string yet. The result copy is pending B7, so the frontend composes its sentences from the fields above.
   - No `tier` field. It is added (as an additive, non-breaking change) only once tiers are validated on the held-out set. Until then the frontend has nothing to render and leaves no gap.
 
 ## 6. Errors
@@ -174,14 +239,15 @@ The `503`s make the current reality explicit. Until the real questions, weights 
 ## 7. How frontend and backend communicate
 
 - **Same origin, no CORS.**
-  - In dev, Vite proxies `/api` to Flask at `127.0.0.1:5000` (`server.proxy` in `vite.config.js`). There's no `flask-cors` dependency.
+  - In dev, Vite proxies `/api` to Flask at `127.0.0.1:5001` (`server.proxy` in `vite.config.js`). Port 5001 because macOS ControlCenter (AirPlay Receiver) holds 5000. There's no `flask-cors` dependency.
   - In production, Flask serves the built `frontend/dist` and `/api` from one origin (deployment target is B9).
 - **Client:** plain `fetch` in one small `api.js` module (two functions). There's no client library and no state library.
 - **Flow:**
   1. The landing page loads, then the quiz page calls `GET /api/quiz`. The loading state is the skeleton; on failure the error alert offers **Retry**.
-  2. Answers live in React state only. Nothing is scored client-side.
-  3. After Q12, the frontend calls `POST /api/recommendations`. The loading state is the result-layout skeleton.
-  4. It renders the result from the response. If `top_pick` is `null`, it shows the no-match state, with the profile still shown and a retake option.
+  2. Before the first question, the person chooses a collection (men's, women's or everything). It is kept in React state and in `sessionStorage` for the tab, so it survives navigation and a refresh; it is never sent to the API.
+  3. Answers live in React state only. Nothing is scored client-side.
+  4. After Q12, the frontend calls `POST /api/recommendations`. The loading state is the result-layout skeleton.
+  5. It renders the chosen collection's picks from the response; changing the collection on the result page shows another of the three lists, with no new request. If that collection's `top_pick` is `null`, it says so and offers a wider collection when one has matches, otherwise the no-match state, with the profile still shown and a retake option.
   5. Network failure, 5xx or a timeout (`AbortController`, 10 s) shows the error alert, and **Retry** resubmits the same answers, which is safe because the request has no side effects.
 - **Privacy and the data split:**
   - The API is **stateless**. Answers from app users aren't stored or logged (only the error code is logged), and they never enter the training or validation data.
@@ -191,6 +257,17 @@ The `503`s make the current reality explicit. Until the real questions, weights 
 ## 8. Decisions blocked on missing information
 
 These are needed from you or the real sources before implementation. None of them should be guessed.
+
+**Status (2026-10-03):**
+- **Resolved:**
+  - B1: all 12 questions are single choice.
+  - B2: the quiz lives in `data/quiz.json`.
+  - B3: the survey columns are q01–q12 and the target is `most_liked` (METHODOLOGY.md §1–2).
+  - B4, B5, and B6's family-eligibility rule (METHODOLOGY.md §5).
+- **Still open:**
+  - B6's fragrance-level "valid match" and B10 (resolved 2026-11-05): a fragrance is a valid match when its primary family is eligible; records carry a sourced primary and optional secondary family (METHODOLOGY.md §6).
+  - B7: approval of the result copy in `frontend/src/Result.jsx` and of the `why_it_matches` template in `recommender/catalogue.py`.
+  - B8, B9.
 
 | # | Decision | Why it blocks | What's needed |
 |---|---|---|---|

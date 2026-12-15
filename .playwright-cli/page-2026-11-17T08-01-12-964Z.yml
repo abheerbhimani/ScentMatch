@@ -1,0 +1,11 @@
+- generic [ref=e2]:
+  - figure "cA-0.200" [ref=e3]
+  - figure "cB-0.200" [ref=e6]
+  - figure "cA-0.320" [ref=e9]
+  - figure "cB-0.320" [ref=e12]
+  - figure "cA-0.450" [ref=e15]
+  - figure "cB-0.450" [ref=e18]
+  - figure "cA-0.600" [ref=e21]
+  - figure "cB-0.600" [ref=e24]
+  - figure "cA-0.750" [ref=e27]
+  - figure "cB-0.750" [ref=e30]

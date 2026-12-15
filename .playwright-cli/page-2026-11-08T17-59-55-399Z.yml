@@ -1,0 +1,262 @@
+- generic [ref=f53e1]:
+  - generic [ref=f53e3]:
+    - generic [ref=f53e8]:
+      - generic [ref=f53e10]:
+        - text: Every Le Labo creation is mindfully blended, labeled and packed by hand.
+        - link [ref=f53e12] [cursor=pointer]:
+          - /url: /front/app/order/search
+          - text: Track your order
+        - text: .
+      - generic [ref=f53e14]:
+        - text: Don’t wait until the last minute! Order by 12/13 with standard shipping and 12/18 with express shipping for holiday delivery by 12/24
+        - link "(more info)" [ref=f53e16] [cursor=pointer]:
+          - /url: /shipping-and-handling.html
+        - text: .
+      - generic [ref=f53e18]:
+        - text: Enjoy complimentary gift packaging on eligible orders $200+
+        - link [ref=f53e20] [cursor=pointer]:
+          - /url: /faq/gift-packaging.html
+          - text: (more info)
+        - text: .
+      - generic [ref=f53e22]: Cash Afterpay available for U.S. orders.
+      - generic [ref=f53e24]:
+        - text: Every Le Labo creation is mindfully blended, labeled and packed by hand.
+        - link [ref=f53e26] [cursor=pointer]:
+          - /url: /front/app/order/search
+          - text: Track your order
+        - text: .
+      - generic [ref=f53e28]:
+        - text: Don’t wait until the last minute! Order by 12/13 with standard shipping and 12/18 with express shipping for holiday delivery by 12/24
+        - link [ref=f53e30] [cursor=pointer]:
+          - /url: /shipping-and-handling.html
+          - text: (more info)
+        - text: .
+      - generic [ref=f53e32]:
+        - text: Enjoy complimentary gift packaging on eligible orders $200+
+        - link [ref=f53e34] [cursor=pointer]:
+          - /url: /faq/gift-packaging.html
+          - text: (more info)
+        - text: .
+      - generic [ref=f53e36]: Cash Afterpay available for U.S. orders.
+      - generic [ref=f53e38]:
+        - text: Every Le Labo creation is mindfully blended, labeled and packed by hand.
+        - link [ref=f53e40] [cursor=pointer]:
+          - /url: /front/app/order/search
+          - text: Track your order
+        - text: .
+    - banner [ref=f53e41]:
+      - generic [ref=f53e42]:
+        - link [ref=f53e43] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f53e44]:
+          - generic [ref=f53e45]:
+            - generic [ref=f53e47]:
+              - textbox "Search for products, scents, samples" [ref=f53e48]
+              - button [ref=f53e49] [cursor=pointer]
+            - link "Sign Up" [ref=f53e52] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=f53e55] [cursor=pointer]:
+              - /url: /front/app/account/home
+          - link "Cart" [ref=f53e58] [cursor=pointer]:
+            - /url: "#"
+          - navigation [ref=f53e62]:
+            - list [ref=f53e63]:
+              - listitem [ref=f53e64]:
+                - link "FINE FRAGRANCES" [ref=f53e65] [cursor=pointer]:
+                  - /url: /classic-collection.html
+                - button "Expand FINE FRAGRANCES menu" [ref=f53e66] [cursor=pointer]
+              - listitem [ref=f53e68]:
+                - link "REFILLS" [ref=f53e69] [cursor=pointer]:
+                  - /url: /refills.html
+                - button "Expand REFILLS menu" [ref=f53e70] [cursor=pointer]
+              - listitem [ref=f53e72]:
+                - link "HOME" [ref=f53e73] [cursor=pointer]:
+                  - /url: /home-creations.html
+                - button "Expand HOME menu" [ref=f53e74] [cursor=pointer]
+              - listitem [ref=f53e76]:
+                - link "BODY — HAIR — FACE" [ref=f53e77] [cursor=pointer]:
+                  - /url: /body--hair--face.html
+                - button "Expand BODY — HAIR — FACE menu" [ref=f53e78] [cursor=pointer]
+              - listitem [ref=f53e80]:
+                - button "GROOMING" [ref=f53e81] [cursor=pointer]
+              - listitem [ref=f53e82]:
+                - button "ODDITIES" [ref=f53e83] [cursor=pointer]
+              - listitem [ref=f53e84]:
+                - link "GIFTS" [ref=f53e85] [cursor=pointer]:
+                  - /url: /gifts.html
+                - button "Expand GIFTS menu" [ref=f53e86] [cursor=pointer]
+              - listitem [ref=f53e88]:
+                - link "DISCOVERY" [ref=f53e89] [cursor=pointer]:
+                  - /url: /discovery-program.html
+                - button "Expand DISCOVERY menu" [ref=f53e90] [cursor=pointer]
+              - listitem [ref=f53e92]:
+                - button "FILMS" [ref=f53e93] [cursor=pointer]
+              - listitem [ref=f53e94]:
+                - link "ABOUT US" [ref=f53e95] [cursor=pointer]:
+                  - /url: /about-us.html
+                - button "Expand ABOUT US menu" [ref=f53e96] [cursor=pointer]
+    - heading "Le Labo" [level=1] [ref=f53e98]
+    - generic [ref=f53e100]:
+      - generic [ref=f53e102]:
+        - heading "FINE FRAGRANCES" [level=2] [ref=f53e103]
+        - paragraph [ref=f53e104]: in miniature format…
+        - generic [ref=f53e105]: View more
+        - link [ref=f53e106] [cursor=pointer]:
+          - /url: /discovery/discovery-sets/classic-collection
+      - generic [ref=f53e108]:
+        - heading "PAPYRUS 20" [level=2] [ref=f53e109]
+        - paragraph [ref=f53e110]: introducing our new creation…
+        - generic [ref=f53e111]: View more
+        - link [ref=f53e112] [cursor=pointer]:
+          - /url: /home-collection/papyrus-20
+      - generic [ref=f53e114]:
+        - heading "HAND POMADE" [level=2] [ref=f53e115]
+        - paragraph [ref=f53e116]: a trio for even the roughest of hands…
+        - generic [ref=f53e117]: View more
+        - link [ref=f53e118] [cursor=pointer]:
+          - /url: /hand-pomade.html
+      - generic [ref=f53e120]:
+        - heading "GIFTS" [level=2] [ref=f53e121]
+        - paragraph [ref=f53e122]: gifts for everyone…
+        - generic [ref=f53e123]: View more
+        - link [ref=f53e124] [cursor=pointer]:
+          - /url: /gifts.html
+    - contentinfo [ref=f53e125]:
+      - generic [ref=f53e126]:
+        - generic [ref=f53e128]:
+          - generic [ref=f53e130]:
+            - link "About Le Labo":
+              - /url: "#footer-navigation-1"
+            - navigation [ref=f53e131]:
+              - list [ref=f53e132]:
+                - listitem [ref=f53e133]:
+                  - link "About Us" [ref=f53e134] [cursor=pointer]:
+                    - /url: /about-us.html
+                - listitem [ref=f53e135]:
+                  - link "Refill Program" [ref=f53e136] [cursor=pointer]:
+                    - /url: /le-labo-refill-program.html
+                - listitem [ref=f53e137]:
+                  - link "Discovery" [ref=f53e138] [cursor=pointer]:
+                    - /url: /discovery-program.html
+                - listitem [ref=f53e139]:
+                  - link "Le Journal" [ref=f53e140] [cursor=pointer]:
+                    - /url: /le-journal.html
+                - listitem [ref=f53e141]:
+                  - link "Our Impact" [ref=f53e142] [cursor=pointer]:
+                    - /url: /our-impact
+                - listitem [ref=f53e143]:
+                  - link "Responsible Practices" [ref=f53e144] [cursor=pointer]:
+                    - /url: /responsible-practices
+          - generic [ref=f53e146]:
+            - link "Client Care":
+              - /url: "#footer-navigation-2"
+            - navigation [ref=f53e147]:
+              - list [ref=f53e148]:
+                - listitem [ref=f53e149]:
+                  - link "Contact Us" [ref=f53e150] [cursor=pointer]:
+                    - /url: /front/app/lead/add/contactus
+                - listitem [ref=f53e151]:
+                  - link "Holiday Delivery" [ref=f53e152] [cursor=pointer]:
+                    - /url: /shipping-and-handling.html
+                - listitem [ref=f53e153]:
+                  - link "Order Status" [ref=f53e154] [cursor=pointer]:
+                    - /url: /front/app/order/search
+                - listitem [ref=f53e155]:
+                  - link "Shipping & Handling" [ref=f53e156] [cursor=pointer]:
+                    - /url: /shipping-and-handling.html
+                - listitem [ref=f53e157]:
+                  - link "Same-Day Delivery" [ref=f53e158] [cursor=pointer]:
+                    - /url: /same-day-delivery.html
+                - listitem [ref=f53e159]:
+                  - link "FAQ" [ref=f53e160] [cursor=pointer]:
+                    - /url: /faq.html
+                - listitem [ref=f53e161]:
+                  - link "Corporate Gifting" [ref=f53e162] [cursor=pointer]:
+                    - /url: /front/app/lead/add/corporate
+                - listitem [ref=f53e163]:
+                  - link "Diffuser Warranty" [ref=f53e164] [cursor=pointer]:
+                    - /url: /register-diffuser/
+          - generic [ref=f53e166]:
+            - link "Privacy & Terms":
+              - /url: "#footer-navigation-3"
+            - navigation [ref=f53e167]:
+              - list [ref=f53e168]:
+                - listitem [ref=f53e169]:
+                  - link "Privacy Policy" [ref=f53e170] [cursor=pointer]:
+                    - /url: /privacy-policy.html
+                - listitem [ref=f53e171]: Do Not Sell or Share My Personal Information / Targeted Ads
+                - listitem [ref=f53e172]:
+                  - link "Limit Use of My Sensitive Personal Information" [ref=f53e173] [cursor=pointer]:
+                    - /url: https://privacyportal-cdn.onetrust.com/dsarwebform/84bcbfa6-9d87-4573-b6f8-acfb1a7839a8/d6294dc1-b732-45f5-8980-a49051301422.html
+                - listitem [ref=f53e174]:
+                  - link "Terms & Conditions" [ref=f53e175] [cursor=pointer]:
+                    - /url: /terms-and-conditions.html
+                - listitem [ref=f53e176]:
+                  - link "Terms & Conditions of Sale" [ref=f53e177] [cursor=pointer]:
+                    - /url: /terms-and-conditions-sale.html
+                - listitem [ref=f53e178]:
+                  - link "Cash Afterpay" [ref=f53e179] [cursor=pointer]:
+                    - /url: /afterpay.html
+                - listitem [ref=f53e180]:
+                  - link "Consumer Health Data Privacy Statement" [ref=f53e181] [cursor=pointer]:
+                    - /url: /consumer-health-data-privacy-statement.html
+          - generic [ref=f53e183]:
+            - link "Visit Us":
+              - /url: "#footer-navigation-4"
+            - navigation [ref=f53e184]:
+              - list [ref=f53e185]:
+                - listitem [ref=f53e186]:
+                  - link "Store Locator" [ref=f53e187] [cursor=pointer]:
+                    - /url: /store-search.html
+                - listitem [ref=f53e188]:
+                  - link "In-Store Pickup" [ref=f53e189] [cursor=pointer]:
+                    - /url: /in-store-pickup.html
+                - listitem [ref=f53e190]:
+                  - link "Phone Orders" [ref=f53e191] [cursor=pointer]:
+                    - /url: /phone-orders.html
+        - generic [ref=f53e194]:
+          - link "United States" [ref=f53e196] [cursor=pointer]:
+            - /url: "#"
+          - list [ref=f53e199]:
+            - listitem [ref=f53e200]:
+              - link [ref=f53e201] [cursor=pointer]:
+                - /url: https://www.bcorporation.net/en-us/find-a-b-corp/company/le-labo-holding-l-l-c
+            - listitem [ref=f53e203]:
+              - link [ref=f53e204] [cursor=pointer]:
+                - /url: https://www.youtube.com/@lelabofragrances
+            - listitem [ref=f53e206]:
+              - link [ref=f53e207] [cursor=pointer]:
+                - /url: https://instagram.com/lelabofragrances
+            - listitem
+  - dialog [ref=f53e209]:
+    - generic [ref=f53e213]:
+      - banner [ref=f53e214]:
+        - link "Le Labo" [active] [ref=f53e215] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f53e219]:
+        - generic [ref=f53e220]:
+          - paragraph [ref=f53e221]: Select Your Location
+          - generic:
+            - paragraph
+        - generic [ref=f53e223]:
+          - generic [ref=f53e225]:
+            - generic: "Location:"
+            - combobox [ref=f53e226]:
+              - option
+              - option [selected]
+            - generic [ref=f53e228] [cursor=pointer]:
+              - generic [ref=f53e229]: United States
+              - combobox "Location:" [ref=f53e230]
+          - link [ref=f53e232] [cursor=pointer]:
+            - /url: "#"
+            - button "Enter Site" [ref=f53e234]
+  - status [ref=f53e235]
+  - region "Cookie banner" [ref=f53e236]:
+    - dialog "Privacy" [ref=f53e237]:
+      - generic [ref=f53e238]:
+        - generic [ref=f53e240]:
+          - generic [ref=f53e241]: By continuing using this website, you accept third party cookies or other tracers used for website analysis and statistics, to provide you with interest-based advertising and to offer you videos, social sharing buttons and contents from social platforms.
+          - generic [ref=f53e244]:
+            - button "OK, ACCEPT ALL" [ref=f53e246] [cursor=pointer]
+            - button "PERSONALIZE" [ref=f53e248] [cursor=pointer]
+        - button "Close" [ref=f53e250] [cursor=pointer]

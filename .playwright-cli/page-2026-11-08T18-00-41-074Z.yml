@@ -1,0 +1,473 @@
+- webmcp tools (page-provided, untrusted):
+  - ask_business [readOnly, untrustedContent]: Ask the store a question about its policies and services: returns, refunds and exchanges, shipping and delivery, privacy, terms, subscriptions, contact details and opening hours, or FAQ topics such as gift wrapping. The store answers it: from its own knowledge base when the store offers Ask, otherwise from its published policies, FAQ pages and articles. Put the shopper's question in ask.query in their own words, one question per call; name the topic when the shopper only implies it (e.g. a question about sending back a gift is a returns question). Read-only: it does not change the cart, place orders, or start returns. For products, prices and availability, use search_catalog or get_product.
+Examples of questions:
+  - What is your return policy?
+  - How long does shipping to Canada take?
+  - What is your phone number?
+  - What are your hours of operation?
+  - Do you offer gift wrapping?
+
+    - inputSchema: {"type":"object","required":["ask"],"properties":{"ask":{"type":"object","description":"The question and optional buyer context.","required":["query"],"properties":{"query":{"type":"string","maxLength":10000,"description":"The shopper's question, in natural language."},"context":{"type":"object","description":"Optional buyer context, such as the shopper's country or language. Send only what the question needs.","additionalProperties":true,"properties":{"intent":{"type":"string","description":"What the shopper is trying to do, when it adds to the question (e.g. \"returning a gift they received\")."},"address_country":{"type":"string","description":"The buyer's country, e.g. \"US\"."},"address_region":{"type":"string","description":"The buyer's state or region, e.g. \"CA\"."},"language":{"type":"string","description":"The preferred language, e.g. \"en\"."}}}}}}}
+  - browse_store [untrustedContent]: Browse OR navigate to store collections. Set navigate=true whenever the user wants to be taken to a collection page in the browser (triggers: "browse to", "go to", "show me", "open", "take me to", "navigate to" a collection or category). With navigate=false (default), returns collection or product data without changing the page — use this only when the user is asking a question about the catalog, not asking to view it. Without a collection handle, lists all collections. With a handle, returns products from that collection; use "all" to browse everything. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. Prefer this over search_catalog when the user names a category, collection, or wants to explore. With navigate=true this MOVES the browser to the collection page; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{"collection":{"type":"string","description":"Collection handle to browse (e.g. \"best-sellers\", \"new-arrivals\"). Omit to list all collections. Use \"all\" to browse every product."},"navigate":{"type":"boolean","description":"When true, navigate the browser to the collection page after loading data. Set true for user intents like \"browse to\", \"go to\", \"show me\", \"open\", \"take me to\" a collection. Requires a collection handle. Defaults to false."},"sort_by":{"type":"string","description":"Sort order. Options: best-selling (default), price-ascending, price-descending, title-ascending, title-descending, created-descending, created-ascending."},"page":{"type":"number","description":"Page number for pagination (starts at 1). Each page returns up to 30 products."}}}
+  - cancel_cart: Remove all items from the cart in one step. Use when the user wants to empty their cart or start over.
+    - inputSchema: {"type":"object","properties":{}}
+  - create_cart [untrustedContent]: Create the shopper's cart with the given items, for a shopper whose cart has no items yet. It is the tool for a shopper asking to add or buy something when the cart is empty, and that request is all the authorization it needs. Each line item names a ProductVariant GID in item.id (variant_id from search_catalog or browse_store, or variants[].id from get_product for specific options) and a quantity; every item from one request fits in one call. When the cart already has items, nothing is created or changed: the result is that existing cart with an error message, and update_cart can extend it with its current lines plus the new ones. Returns the whole resulting cart, including its id and line ids. Repeating a call with the same items leaves the cart as it is.
+    - inputSchema: {"type":"object","required":["cart"],"properties":{"cart":{"type":"object","required":["line_items"],"properties":{"line_items":{"type":"array","description":"The items the new cart holds.","minItems":1,"maxItems":100,"items":{"type":"object","required":["item","quantity"],"properties":{"item":{"type":"object","required":["id"],"properties":{"id":{"type":"string","description":"ProductVariant GID, e.g. \"gid://shopify/ProductVariant/123\": variant_id from search_catalog or browse_store, variants[].id from get_product, or line_items[].item.id from a cart result."}}},"quantity":{"type":"integer","description":"How many of this item the line holds.","minimum":1}}}}}}}}
+  - get_cart [readOnly, untrustedContent]: Get the shopper's current cart: its id, every line (line id, product and variant titles, variant id, handle, URL, image, unit price, quantity, line price) and the totals. Everything needed to describe the cart to the user in natural language, without a follow-up get_product call per line. It is also where a change to an existing cart starts from: update_cart takes the cart's id and the complete set of lines the cart should hold, and create_cart applies only to a cart with no items. Works from any page.
+    - inputSchema: {"type":"object","properties":{}}
+  - get_product [untrustedContent]: Get product details, OR navigate the browser to the product page. Set catalog.navigate=true whenever the user wants to see/view the product in the browser (triggers: "show me", "open", "view", "go to", "take me to", "navigate to" a product). Set catalog.navigate=false (default) only when you need data (description, options, variants, prices, availability) to answer a question or to prepare a cart change — the browser stays on the current page. Defaults to the current page's product if no catalog.id is provided. Does NOT add anything to the cart; use create_cart or update_cart for that. To view a specific variant (color/size/etc.) in the browser, use show_variant instead — it accepts partial option selections like "purple" without needing every option. To add a specific variant to the cart, call get_product with catalog.selected_options to get its variant id. With catalog.navigate=true this MOVES the browser to the product page; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{"catalog":{"type":"object","description":"Product detail parameters.","properties":{"id":{"type":"string","description":"Storefront API Product GID, product handle, or product URL path. Custom app product paths and Shopify standard /products/<handle> paths are supported. The id field from search_catalog or browse_store can be passed directly. If omitted, uses the current page's product."},"navigate":{"type":"boolean","description":"When true, navigate the browser to the product page after fetching details. Set true for user intents like \"show me\", \"open\", \"view\", \"go to\", \"take me to\" a product. Defaults to false. If the user specified partial options (e.g. only a color), prefer show_variant with selected_options instead."},"selected_options":{"type":"array","description":"Known product option selections to filter available_options. Use exact option names and values from search_catalog options or a prior get_product available_options entry.","items":{"type":"object","properties":{"name":{"type":"string","description":"Option name, e.g. \"Size\" or \"Color\"."},"value":{"type":"string","description":"Option value, e.g. \"160cm\" or \"Fiberglass\"."}},"required":["name","value"]}}}}}}
+  - get_ucp_profile [readOnly, untrustedContent]: Get this store's Universal Commerce Protocol (UCP) profile, as served at /.well-known/ucp: the UCP version, the services the store offers with their endpoints (e.g. the store's UCP MCP server), its capabilities, and its payment handlers. Use it to discover how to continue a purchase with this store over UCP, or to check which platform operates the store. Read-only; works from any page.
+    - inputSchema: {"type":"object","properties":{}}
+  - manage_orders: Navigate to the customer's order history page. Use when the user asks about past orders, order status, tracking, or returns. The user will be prompted to log in if not already authenticated. This MOVES the browser to the order history page; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{}}
+  - proceed_to_checkout: Proceed to checkout. Verifies the cart is not empty, then MOVES the browser to the checkout page. The tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","properties":{}}
+  - search_catalog [readOnly, untrustedContent]: Search the store catalog for products, collections, articles, and pages. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. Each product carries variant_id, its selected or first available variant. If the user asks for a specific product variant, call get_product after search_catalog to get that variant's id, or use show_variant to display it.
+    - inputSchema: {"type":"object","required":["catalog"],"properties":{"catalog":{"type":"object","required":["query"],"properties":{"query":{"type":"string","description":"Search query string."},"pagination":{"type":"object","properties":{"limit":{"type":"integer","description":"Max results per type (1-10). Defaults to 5.","default":5,"minimum":1,"maximum":10}}}}}}}
+  - show_variant [untrustedContent]: Navigate the browser to a product page, with a specific variant OR a partial option filter selected. Use for view intents: "show me", "open", "view", "go to", "take me to" a specific product configuration. Accepts EITHER variant_id (fully specified variant) OR selected_options (partial, e.g. only Color=Purple) — with partial options the first matching available variant is picked automatically, so DO NOT ask the user for missing options when their intent is to view. Does NOT add anything to the cart; use create_cart or update_cart for cart changes. For cart operations you still need a full variant_id — call get_product with the full option combination first. This MOVES the browser to the exact variant page with the variant pre-selected; the tool result confirms the destination, and no further navigation is needed to show it.
+    - inputSchema: {"type":"object","required":["catalog"],"properties":{"catalog":{"type":"object","description":"Provide EITHER variant_id OR selected_options. Handle is required unless the user is already on the product page.","properties":{"handle":{"type":"string","description":"Product handle. If omitted, uses the current product page's handle."},"variant_id":{"type":["string","number"],"description":"ProductVariant ID from get_product variants[].id, e.g. \"gid://shopify/ProductVariant/123\", or the numeric variant ID. Use when the user picked a specific fully-specified variant. Omit when using selected_options."},"selected_options":{"type":"array","description":"Partial (or full) option selections, e.g. [{\"name\":\"Color\",\"value\":\"Purple\"}]. Use when the user names some options but not all (e.g. \"show me the purple shoe\" — pass only Color). The first matching available variant will be selected automatically. Use exact option names and values from get_product available_options or search_catalog options.","items":{"type":"object","properties":{"name":{"type":"string"},"value":{"type":"string"}}}}}}}}
+  - update_cart [untrustedContent]: Set the shopper's cart to exactly the given line items. This is a full replacement, not a patch: afterwards the cart holds these lines and only these.
+- A listed line with its line_items[].id keeps its place and is set to the given quantity, which is absolute (2 means 2, not 2 more).
+- A listed item without a line id is added, or, when that variant is already on one line of the cart, sets that line's quantity.
+- A line in the cart that is not listed is removed.
+It takes the cart's lines as most recently returned by get_cart, create_cart or update_cart. When the cart has changed since then (for example, the shopper edited it on the page, or a new cart replaced it), or an id is given that is not the shopper's current cart, nothing changes and the result is the current cart with an error message. Since the outcome depends only on the lines sent, repeating a call leaves the cart as it is. An empty line_items list empties the cart; leaving line_items out leaves the lines as they are. Returns the whole resulting cart, including its line ids, and messages about the call.
+    - inputSchema: {"type":"object","required":["cart"],"properties":{"id":{"type":"string","description":"Optional: the page has one cart, the shopper's, and update_cart always acts on it. When given (the id from a cart result), it is compared with the current cart, and a mismatch changes nothing."},"cart":{"type":"object","properties":{"line_items":{"type":"array","description":"The complete set of lines the cart holds afterwards. Empty empties the cart; absent leaves the lines as they are.","maxItems":100,"items":{"type":"object","required":["item","quantity"],"properties":{"id":{"type":"string","description":"Existing cart line id (line_items[].id from a cart result). Absent for an item that is not in the cart yet."},"item":{"type":"object","required":["id"],"properties":{"id":{"type":"string","description":"ProductVariant GID, e.g. \"gid://shopify/ProductVariant/123\": variant_id from search_catalog or browse_store, variants[].id from get_product, or line_items[].item.id from a cart result."}}},"quantity":{"type":"integer","description":"How many of this item the line holds.","minimum":1}}}}}}}}
+
+- generic [active] [ref=f78e1]:
+  - link "Skip to content" [ref=f78e2]:
+    - /url: "#main"
+  - status [ref=f78e3]
+  - alert [ref=f78e4]
+  - complementary [ref=f78e6]:
+    - generic [ref=f78e8]:
+      - button "Previous" [ref=f78e10]
+      - paragraph [ref=f78e15]:
+        - link [ref=f78e16]:
+          - /url: /collections/our-fragrances-in-a-30ml-edition
+          - strong [ref=f78e17]: For any 30ml
+          - text: ": a complimentary Levante mini candle"
+      - button "Next" [ref=f78e19]
+  - banner [ref=f78e23]:
+    - generic [ref=f78e25]:
+      - heading [level=1] [ref=f78e26]:
+        - link "Memo Paris" [ref=f78e27]:
+          - /url: /
+      - navigation "Primary navigation"
+      - generic:
+        - list:
+          - listitem [ref=f78e29]:
+            - button "PERFUMES" [ref=f78e30]
+          - listitem [ref=f78e31]:
+            - button "FIND YOUR SCENT" [ref=f78e32]
+          - listitem [ref=f78e33]:
+            - button "GIFTS" [ref=f78e34]
+          - listitem [ref=f78e35]:
+            - button "ART OF HOME" [ref=f78e36]
+          - listitem [ref=f78e37]:
+            - button "ABOUT US" [ref=f78e38]
+      - navigation "Secondary navigation" [ref=f78e39]:
+        - generic [ref=f78e40]: Worldwide (€)
+        - link "Open search Search" [ref=f78e55]:
+          - /url: /search
+          - generic [ref=f78e56]: Open search
+          - generic [ref=f78e57]: Search
+        - link "Open account" [ref=f78e63]:
+          - /url: /apps/compte
+        - button "Notifications" [ref=f78e70]:
+          - generic [ref=f78e71]:
+            - generic [aria-hidden]: "4"
+        - link "Open cart" [ref=f78e78]:
+          - /url: /cart
+  - main [ref=f78e84]:
+    - generic [ref=f78e88]:
+      - link "TYING MEMORIES" [ref=f78e89]:
+        - /url: /collections/christmas-gifts
+      - generic [ref=f78e91]:
+        - generic [ref=f78e92]:
+          - generic [ref=f78e93]: HOLIDAY SEASON
+          - heading "TYING MEMORIES" [level=2] [ref=f78e94]
+        - generic [ref=f78e95]:
+          - paragraph [ref=f78e97]: "Christmas, the Memo Paris way: iconic fragrances, signature duets, gift sets and candles, each one naming a destination and carrying a memory."
+          - link "DISCOVER OUR GIFTS" [ref=f78e98]:
+            - /url: /collections/christmas-gifts
+    - generic [ref=f78e101]:
+      - heading "THE GIFTS OF THE SEASON" [level=2] [ref=f78e104]
+      - generic [ref=f78e105]:
+        - link "Signature Duet Odéon and Odéon Rosebud 45 CREATIONS FROM 130€ PERFUMES" [ref=f78e106]:
+          - /url: /collections/perfumes
+          - generic [ref=f78e107]:
+            - img "Signature Duet Odéon and Odéon Rosebud" [ref=f78e108]
+            - generic [ref=f78e109]:
+              - generic [ref=f78e110]: 45 CREATIONS
+              - generic [ref=f78e111]: FROM 130€
+          - generic [ref=f78e112]: PERFUMES
+        - link "Marfa eau de parfum and body lotion gift box 5 CREATIONS FROM 275€ SIGNATURE DUETS" [ref=f78e114]:
+          - /url: /collections/signature-duets
+          - generic [ref=f78e115]:
+            - img "Marfa eau de parfum and body lotion gift box" [ref=f78e116]
+            - generic [ref=f78e117]:
+              - generic [ref=f78e118]: 5 CREATIONS
+              - generic [ref=f78e119]: FROM 275€
+          - generic [ref=f78e121]: SIGNATURE DUETS
+        - link "African Leather, Madurai and Odéon among red and gold ribbons 8 CREATIONS FROM 130€ THE ICONICS" [ref=f78e123]:
+          - /url: /collections/iconics
+          - generic [ref=f78e124]:
+            - img "African Leather, Madurai and Odéon among red and gold ribbons" [ref=f78e125]
+            - generic [ref=f78e126]:
+              - generic [ref=f78e127]: 8 CREATIONS
+              - generic [ref=f78e128]: FROM 130€
+          - generic [ref=f78e130]: THE ICONICS
+        - link "Essences set box tied with a ribbon Odéon Essences Set 800€ ESSENCES SETS" [ref=f78e132]:
+          - /url: /products/odeon-essences-set-eau-de-parfum-75ml-6x30ml
+          - generic [ref=f78e133]:
+            - img "Essences set box tied with a ribbon" [ref=f78e134]
+            - generic [ref=f78e135]:
+              - generic [ref=f78e136]: Odéon Essences Set
+              - generic [ref=f78e137]: 800€
+          - generic [ref=f78e139]: ESSENCES SETS
+        - link "Lips, Eurus and Boreas scented candles on red stripes 8 CREATIONS FROM 25€ SCENTED CANDLES" [ref=f78e141]:
+          - /url: /collections/scented-candles
+          - generic [ref=f78e142]:
+            - img "Lips, Eurus and Boreas scented candles on red stripes" [ref=f78e143]
+            - generic [ref=f78e144]:
+              - generic [ref=f78e145]: 8 CREATIONS
+              - generic [ref=f78e146]: FROM 25€
+          - generic [ref=f78e148]: SCENTED CANDLES
+        - link "Memo Paris advent calendar, Christmas 2026 Post Advent Calendar 255€ THE ADVENT CALENDAR" [ref=f78e150]:
+          - /url: /collections/christmas-gifts
+          - generic [ref=f78e151]:
+            - img "Memo Paris advent calendar, Christmas 2026" [ref=f78e152]
+            - generic [ref=f78e153]:
+              - generic [ref=f78e154]: Post Advent Calendar
+              - generic [ref=f78e155]: 255€
+          - generic [ref=f78e157]: THE ADVENT CALENDAR
+    - generic [ref=f78e161]:
+      - generic [ref=f78e162]:
+        - generic [ref=f78e164]: THE ART OF GIVING
+        - heading "FOR EVERY INTENTION" [level=2] [ref=f78e165]
+      - generic [ref=f78e166]:
+        - link "UNDER <span class=money>70€</span> UNDER 70€ Candles, hand creams, precious duos, Journey Book" [ref=f78e167]:
+          - /url: /collections/christmas-gifts?filter.v.price.lte=70
+          - img "UNDER <span class=money>70€</span>" [ref=f78e170]
+          - generic [ref=f78e171]: UNDER 70€
+          - generic [ref=f78e175]: Candles, hand creams, precious duos, Journey Book
+        - link "<span class=money>70€</span> TO <span class=money>150€</span> 70€ TO 150€ Eaux de parfum 30ml, travel sizes and travel cases" [ref=f78e176]:
+          - /url: /collections/christmas-gifts?filter.v.price.gte=70&filter.v.price.lte=150
+          - img "<span class=money>70€</span> TO <span class=money>150€</span>" [ref=f78e179]
+          - generic [ref=f78e180]: 70€ TO 150€
+          - generic [ref=f78e184]: Eaux de parfum 30ml, travel sizes and travel cases
+        - link "<span class=money>150€</span> TO <span class=money>350€</span> 150€ TO 350€ Eaux de parfum 75ml and signature duets" [ref=f78e185]:
+          - /url: /collections/christmas-gifts?filter.v.price.gte=150&filter.v.price.lte=350
+          - img "<span class=money>150€</span> TO <span class=money>350€</span>" [ref=f78e188]
+          - generic [ref=f78e189]: 150€ TO 350€
+          - generic [ref=f78e193]: Eaux de parfum 75ml and signature duets
+        - link "OVER <span class=money>350€</span> OVER 350€ Essences sets and our perfume selections" [ref=f78e194]:
+          - /url: /collections/christmas-gifts?filter.v.price.gte=350
+          - img "OVER <span class=money>350€</span>" [ref=f78e197]
+          - generic [ref=f78e198]: OVER 350€
+          - generic [ref=f78e202]: Essences sets and our perfume selections
+    - generic [ref=f78e206]:
+      - img "Memo Paris Christmas campaign" [ref=f78e208]
+      - generic [ref=f78e209]:
+        - generic [ref=f78e210]: WRAPPED BY MEMO PARIS
+        - heading "EVERY GIFT, A JOURNEY" [level=2] [ref=f78e211]
+        - paragraph [ref=f78e214]: Each fragrance names a destination and carries a memory. To offer to those you love, or to keep for yourself.
+        - generic [ref=f78e215]:
+          - link "SHOP THE GIFTS" [ref=f78e216]:
+            - /url: /collections/christmas-gifts
+          - generic [ref=f78e217]:
+            - link "JOURNEY BOOK" [ref=f78e218]:
+              - /url: /products/journey-book-discovery-set-6-samples-for-night
+            - link "GIFT CARD" [ref=f78e219]:
+              - /url: /products/gift-card-50
+    - generic [ref=f78e222]:
+      - heading "OUR GIFT SELECTION" [level=2] [ref=f78e224]
+      - generic [ref=f78e225]:
+        - generic [ref=f78e227]:
+          - generic [ref=f78e228]:
+            - link [ref=f78e229]:
+              - /url: /products/signature-duet-odeon-odeon-rosebud-75ml-30ml
+              - img "Signature Duet Odéon x Odéon Rosebud - Memo Paris" [ref=f78e230]
+              - img "Signature Duet Odéon x Odéon Rosebud - Memo Paris — vue alternative" [ref=f78e231]
+            - button "Add to cart" [ref=f78e232]
+          - generic [ref=f78e238]:
+            - link "Signature Duet Odéon x Odéon Rosebud" [ref=f78e239]:
+              - /url: /products/signature-duet-odeon-odeon-rosebud-75ml-30ml
+            - generic [ref=f78e240]: Eau de Parfum • 75ml + 30ml
+            - generic [ref=f78e241]: The Seine and the rose
+            - generic [ref=f78e242]: Two faces of Odéon. This set brings together the two facets of the same Parisian district. In 75ml, Odéon unfolds its rose, tonka bean and patchouli, the fragrance of an evening at the theatre. In ...
+            - generic [ref=f78e244]:
+              - generic [ref=f78e245]: Sale price
+              - text: 320€
+        - generic [ref=f78e247]:
+          - generic [ref=f78e248]:
+            - generic [ref=f78e249]: Iconic
+            - link [ref=f78e251]:
+              - /url: /products/madurai-eau-de-parfum-75ml
+              - img "Madurai - Eau de Parfum | Memo Paris" [ref=f78e252]
+              - img "Madurai - Eau de Parfum | Memo Paris — vue alternative" [ref=f78e253]
+            - button "Choose your format" [ref=f78e254]
+          - generic [ref=f78e260]:
+            - link "Madurai" [ref=f78e261]:
+              - /url: /products/madurai-eau-de-parfum-75ml
+            - generic [ref=f78e262]: Eau de Parfum • 30/75/200ml
+            - generic [ref=f78e263]: Mad Jasmine
+            - generic [ref=f78e264]: A memory of India, steeped in the rich and airy fragrance of jasmine sambac and the creamier scent of sandalwood, is what guided the composition of Madurai. A fragrance that stirs the senses with v...
+            - generic [ref=f78e266]:
+              - generic [ref=f78e267]: Sale price
+              - text: From 130€
+        - generic [ref=f78e269]:
+          - generic [ref=f78e270]:
+            - link [ref=f78e271]:
+              - /url: /products/levante-scented-candle-180g
+              - img "Levante - Scented candle | Memo Paris" [ref=f78e272]
+              - img "Levante - Scented candle | Memo Paris — vue alternative" [ref=f78e273]
+            - button "Choose your format" [ref=f78e274]
+          - generic [ref=f78e280]:
+            - link "Levante" [ref=f78e281]:
+              - /url: /products/levante-scented-candle-180g
+            - generic [ref=f78e282]: Scented candle
+            - generic [ref=f78e283]: Iconic leather accord
+            - generic [ref=f78e284]: Flying over the warm Mediterranean coast with the Cory’s shearwater, Levante opens with the resinous note of labdanum surrounded by vetiver and the signature of a refined leather accord, as a tribu...
+            - generic [ref=f78e286]:
+              - generic [ref=f78e287]: Sale price
+              - text: From 69€
+        - generic [ref=f78e289]:
+          - generic [ref=f78e290]:
+            - link [ref=f78e291]:
+              - /url: /products/signature-duet-marfa-75ml-body-lotion
+              - img "Signature Duet Marfa - Memo Paris" [ref=f78e292]
+              - img "Signature Duet Marfa - Memo Paris — vue alternative" [ref=f78e293]
+            - button "Add to cart" [ref=f78e294]
+          - generic [ref=f78e300]:
+            - link "Signature Duet Marfa" [ref=f78e301]:
+              - /url: /products/signature-duet-marfa-75ml-body-lotion
+            - generic [ref=f78e302]: Eau de Parfum • 75ml + Body Lotion
+            - generic [ref=f78e303]: The eye of a tuberose
+            - generic [ref=f78e304]: Marfa, from skin to scent. The eau de parfum and the body lotion, one after the other. The lotion lays tuberose absolute on the skin and leaves it supple; the 75ml bottle then holds the gaze the wa...
+            - generic [ref=f78e306]:
+              - generic [ref=f78e307]: Sale price
+              - text: 275€
+        - generic [ref=f78e309]:
+          - generic [ref=f78e310]:
+            - generic [ref=f78e311]: Iconic
+            - link [ref=f78e313]:
+              - /url: /products/african-leather-eau-de-parfum-75ml
+              - img "African Leather - Eau de Parfum | Memo Paris" [ref=f78e314]
+              - img "African Leather - Eau de Parfum | Memo Paris — vue alternative" [ref=f78e315]
+            - button "Choose your format" [ref=f78e316]
+          - generic [ref=f78e322]:
+            - link "African Leather" [ref=f78e323]:
+              - /url: /products/african-leather-eau-de-parfum-75ml
+            - generic [ref=f78e324]: Eau de Parfum • 30/75/200ml
+            - generic [ref=f78e325]: Intense Savannah
+            - generic [ref=f78e326]: Inspired by the African continent, this fragrance unveils warm spicy notes of cardamom and saffron over a floral touch of geranium, which mingle with a leather accord to give life to an exceptional...
+            - generic [ref=f78e328]:
+              - generic [ref=f78e329]: Sale price
+              - text: From 130€
+        - generic [ref=f78e331]:
+          - generic [ref=f78e332]:
+            - generic [ref=f78e333]: Exclusivity
+            - link [ref=f78e335]:
+              - /url: /products/odeon-essences-set-eau-de-parfum-75ml-6x30ml
+              - img "Odéon Essences Eau de Parfum | Memo Paris" [ref=f78e336]
+              - img "Odéon Essences Eau de Parfum | Memo Paris — vue alternative" [ref=f78e337]
+            - button "Add to cart" [ref=f78e338]
+          - generic [ref=f78e344]:
+            - link "Odéon Essences Set" [ref=f78e345]:
+              - /url: /products/odeon-essences-set-eau-de-parfum-75ml-6x30ml
+            - generic [ref=f78e346]: Eau de Parfum • 75ml + 6x30ml
+            - generic [ref=f78e347]: The Seine and the rose
+            - generic [ref=f78e348]: "This exclusive box, containing a 75ml bottle of Odéon perfume and six 30ml bottles, each featuring one of its key notes, inaugurates a new olfactory gesture for Memo Paris: that of being able to ap..."
+            - generic [ref=f78e350]:
+              - generic [ref=f78e351]: Sale price
+              - text: 800€
+        - generic [ref=f78e353]:
+          - generic [ref=f78e354]:
+            - link [ref=f78e355]:
+              - /url: /products/signature-duet-inle-75ml-body-lotion
+              - img "Signature Duet Inlé - Memo Paris" [ref=f78e356]
+              - img "Signature Duet Inlé - Memo Paris — vue alternative" [ref=f78e357]
+            - button "Add to cart" [ref=f78e358]
+          - generic [ref=f78e364]:
+            - link "Signature Duet Inlé" [ref=f78e365]:
+              - /url: /products/signature-duet-inle-75ml-body-lotion
+            - generic [ref=f78e366]: Eau de Parfum • 75ml + Body Lotion
+            - generic [ref=f78e367]: An osmanthus submerged in a cloud of tea
+            - generic [ref=f78e368]: Inlé, from skin to scent. The eau de parfum and the body lotion, one after the other. The lotion lays jasmine, mate and osmanthus on the skin and leaves it supple; the 75ml bottle then carries the ...
+            - generic [ref=f78e370]:
+              - generic [ref=f78e371]: Sale price
+              - text: 275€
+        - generic [ref=f78e373]:
+          - generic [ref=f78e374]:
+            - generic [ref=f78e375]: Iconic
+            - link [ref=f78e377]:
+              - /url: /products/odeon-eau-de-parfum-75ml
+              - img "Odéon - Eau de Parfum | Memo Paris" [ref=f78e378]
+              - img "Odéon - Eau de Parfum | Memo Paris — vue alternative" [ref=f78e379]
+            - button "Choose your format" [ref=f78e380]
+          - generic [ref=f78e386]:
+            - link "Odéon" [ref=f78e387]:
+              - /url: /products/odeon-eau-de-parfum-75ml
+            - generic [ref=f78e388]: Eau de Parfum • 30/75/200ml
+            - generic [ref=f78e389]: The Seine and the rose
+            - generic [ref=f78e390]: In the heart of Paris, Memo Paris rediscovers a mythical district that always surprises. For this, ingredients we love to find again, such as rose, patchouli and tonka bean, are enlivened by a crea...
+            - generic [ref=f78e392]:
+              - generic [ref=f78e393]: Sale price
+              - text: From 130€
+      - link "SEE ALL CHRISTMAS GIFTS" [ref=f78e395]:
+        - /url: /collections/christmas-gifts
+    - generic [ref=f78e399]:
+      - img "Odéon tied with a red ribbon on red tissue paper" [ref=f78e402]
+      - generic [ref=f78e404]:
+        - generic [ref=f78e405]: THE PARISIAN GIFT
+        - heading "ODÉON" [level=2] [ref=f78e406]
+        - paragraph [ref=f78e408]: In the heart of Paris, rose, patchouli and tonka bean are enlivened by the radiance of amber, candied date and sandalwood.
+        - generic [ref=f78e409]:
+          - link "DISCOVER ODÉON" [ref=f78e410]:
+            - /url: /products/odeon-eau-de-parfum-75ml
+          - link "THE SIGNATURE DUET" [ref=f78e411]:
+            - /url: /products/signature-duet-odeon-odeon-rosebud-75ml-30ml
+    - generic [ref=f78e414]:
+      - generic [ref=f78e415]:
+        - img "A smooth gradient background transitioning from bright yellow at the top to pure white at the bottom."
+      - generic [ref=f78e417]:
+        - heading "Our Story" [level=3] [ref=f78e419]
+        - paragraph [ref=f78e421]: Memo Paris imagines perfumes as travel notes, redrawing the map of a fragrant, sensitive and enchanting world.
+        - link "DISCOVER MORE" [ref=f78e422]:
+          - /url: /pages/our-story
+    - generic [ref=f78e427]:
+      - generic [ref=f78e429]:
+        - generic [ref=f78e430]: A scent journey
+        - paragraph [ref=f78e431]: Great perfumers bring their talent to create our fragrances. Memo Paris shares with them the same vision of high-quality ingredients, the desire to be surprised by unexpected combinations and innovative approaches.
+      - generic [ref=f78e432]:
+        - link [ref=f78e433]:
+          - /url: /pages/perfumer-alienor-massenet
+          - img "Black silhouette portrait on light blue background." [ref=f78e435]
+          - generic [ref=f78e436]:
+            - paragraph [ref=f78e437]: Aliénor Massenet
+            - paragraph [ref=f78e438]: She signed the first Memo Paris fragrance, Lalibela in 2008, and the first of Cuirs Nomades [...]
+            - button "MORE" [ref=f78e439]
+        - link [ref=f78e440]:
+          - /url: /pages/perfumer-philippe-paparella
+          - img "Black silhouette portrait of a man in profile against a coral-colored background." [ref=f78e442]
+          - generic [ref=f78e443]:
+            - paragraph [ref=f78e444]: Philippe Paparella
+            - paragraph [ref=f78e445]: "For Memo Paris, he recently created Sintra, released in autumn 2020: an addictive perfume around [...]"
+            - button "MORE" [ref=f78e446]
+        - link [ref=f78e447]:
+          - /url: /pages/perfumer-mylene-alran
+          - img "Black silhouette of a person with long hair against a textured blue background." [ref=f78e449]
+          - generic [ref=f78e450]:
+            - paragraph [ref=f78e451]: Mylène Alran
+            - paragraph [ref=f78e452]: Her creative work is guided by instinct and intuition, by the observation of ingredients [...]
+            - button "MORE" [ref=f78e453]
+        - link [ref=f78e454]:
+          - /url: /pages/perfumer-gael-montero
+          - img "Black silhouette portrait on a pink background." [ref=f78e456]
+          - generic [ref=f78e457]:
+            - paragraph [ref=f78e458]: Gaël Montero
+            - paragraph [ref=f78e459]: His first Memo Paris creation, accords a significant prominence to jasmine sambac, an integral component inseparable [...]
+            - button "MORE" [ref=f78e460]
+    - list [ref=f78e465]
+    - generic [ref=f78e469]:
+      - generic [ref=f78e470]:
+        - generic [ref=f78e472]:
+          - paragraph [ref=f78e473]: About Memo Paris
+          - paragraph [ref=f78e475]:
+            - text: A Parisian house, Memo Paris imagines perfumes as travel notes, redrawing the map of a fragrant, sensitive and enchanting world.
+            - link [ref=f78e476]:
+              - /url: /pages/our-story
+              - emphasis [ref=f78e477]: Discover our story
+        - generic [ref=f78e479]:
+          - paragraph [ref=f78e480]: Online services
+          - list [ref=f78e481]:
+            - listitem [ref=f78e482]:
+              - link "FAQ" [ref=f78e483]:
+                - /url: /pages/faq
+            - listitem [ref=f78e484]:
+              - link "Find us" [ref=f78e485]:
+                - /url: /pages/find-us
+            - listitem [ref=f78e486]:
+              - link "Careers" [ref=f78e487]:
+                - /url: https://memo-international.talentview.io/en
+            - listitem [ref=f78e488]:
+              - link "Contact us" [ref=f78e489]:
+                - /url: /pages/contact-us
+            - listitem [ref=f78e490]:
+              - link "Our Online advantages" [ref=f78e491]:
+                - /url: /pages/online-advantages
+        - generic [ref=f78e493]:
+          - paragraph [ref=f78e494]: Legal informations
+          - list [ref=f78e495]:
+            - listitem [ref=f78e496]:
+              - link "Shipping policy" [ref=f78e497]:
+                - /url: /pages/complimentary-delivery
+            - listitem [ref=f78e498]:
+              - link "Refund policy" [ref=f78e499]:
+                - /url: /policies/refund-policy
+            - listitem [ref=f78e500]:
+              - link "Privacy & Cookies policies" [ref=f78e501]:
+                - /url: /policies/privacy-policy
+            - listitem [ref=f78e502]:
+              - link "Terms of service" [ref=f78e503]:
+                - /url: /policies/terms-of-service
+            - listitem [ref=f78e504]:
+              - link "Legal Notice" [ref=f78e505]:
+                - /url: /policies/legal-notice
+        - generic [ref=f78e507]:
+          - paragraph [ref=f78e508]: Member list
+          - generic [ref=f78e509]:
+            - paragraph [ref=f78e510]:
+              - text: Join us and receive a complimentary gift with your first order.
+              - link [ref=f78e511]:
+                - /url: /policies/privacy-policy
+                - emphasis [ref=f78e512]: View Privacy Policy
+            - paragraph
+          - generic [ref=f78e513]:
+            - generic [ref=f78e514]:
+              - textbox "E-mail" [ref=f78e515]
+              - generic: E-mail
+            - button "Subscribe" [ref=f78e517]
+      - separator [ref=f78e518]
+      - list [ref=f78e520]:
+        - listitem [ref=f78e521]:
+          - link "Follow on Instagram" [ref=f78e522]:
+            - /url: https://www.instagram.com/memo.paris/
+        - listitem [ref=f78e525]:
+          - link "Follow on TikTok" [ref=f78e526]:
+            - /url: https://www.tiktok.com/@memoparisofficial
+        - listitem [ref=f78e529]:
+          - link "Follow on Spotify" [ref=f78e530]:
+            - /url: https://open.spotify.com/playlist/6vaWKqY7tLZPrUcPcDG5eT
+        - listitem [ref=f78e533]:
+          - link "Follow on Facebook" [ref=f78e534]:
+            - /url: https://www.facebook.com/MemoParisFragrances/
+      - separator [ref=f78e537]
+      - generic [ref=f78e539]:
+        - paragraph [ref=f78e540]: © Memo Paris | 2026, All Rights Reserved | Made in France
+        - link "Cookie Manager" [ref=f78e541]:
+          - /url: "#"
+        - list [ref=f78e542]:
+          - listitem [ref=f78e543]:
+            - img "American Express" [ref=f78e544]
+          - listitem [ref=f78e549]:
+            - img "Apple Pay" [ref=f78e550]
+          - listitem [ref=f78e561]:
+            - img "Bizum" [ref=f78e562]
+          - listitem [ref=f78e566]:
+            - img "Google Pay" [ref=f78e567]
+          - listitem [ref=f78e575]:
+            - img "Klarna" [ref=f78e576]
+          - listitem [ref=f78e580]:
+            - img "Mastercard" [ref=f78e581]
+          - listitem [ref=f78e588]:
+            - img "MB WAY" [ref=f78e589]
+          - listitem [ref=f78e599]:
+            - img "PayPal" [ref=f78e600]
+          - listitem [ref=f78e606]:
+            - img "Shop Pay" [ref=f78e607]
+          - listitem [ref=f78e611]:
+            - img "Visa" [ref=f78e612]

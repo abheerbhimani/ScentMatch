@@ -1,0 +1,1852 @@
+{
+  "verified_on": "2026-11-07",
+  "verification": "Name, concentration, notes and marketed positioning checked against each brand’s official product page (listed in sources). Where an official site refuses automated visits, that page was read through search-engine copies of it and the record says so; where neither the site nor a copy could be read (Gucci), the notes come from an established stockist’s product page and the record says so. Where official pages disagree, only notes they share are kept and the disagreement is recorded in the classification note. No prices or release years are recorded: they could not be verified reliably across regions.",
+  "classification_rule": "Primary family: the fragrance’s dominant overall character, judged against ScentMatch’s six families from its maker’s own notes and description, not from one or two notes. Where the maker states an olfactory family it is recorded in the note, including where the dominant character points elsewhere (marked as a judgement call). Fresh/Citrus (bright, citrus-driven) is kept distinct from Aquatic (watery, marine, ozonic), and Amber (warm, resinous, spicy, balsamic) from Gourmand (distinctly edible: vanilla or sweetness alone doesn’t make a fragrance Gourmand). Secondary family: the family of the next most prominent notes, or null when they don’t point clearly to a second family.",
+  "marketed_for_rule": "How the brand itself positions the fragrance: ‘women’ or ‘men’ where its own site files or titles it that way, ‘unisex’ where it says the fragrance is for everyone or assigns its fragrances to no gender. Never inferred from the family, the notes or the bottle. It is catalogue information only: the recommender never reads it.",
+  "images": "Every fragrance is shown by a photograph of that exact product. The first choice is the brand’s own product page where it can be visited normally; where it refuses automated visits, or offers only an image too small or dark to frame sharply, an established stockist’s product page (Ulta Beauty, Liberty London, LOOKFANTASTIC, KICKS, Myer, MECCA) that sells the exact product and concentration. Wikimedia Commons is used under the Creative Commons licence named in the record when it has an accurate, sharp photograph. Brand and stockist photographs remain their owners’ copyright: no reuse licence has been granted, they are shown for this non-commercial academic project, and they must not be redistributed (keep them out of public repositories). Nothing was circumvented to get any image. See IMAGE_AUDIT.md.",
+  "fragrances": [
+    {
+      "id": "dior-homme-cologne",
+      "name": "Dior Homme Cologne",
+      "brand": "Dior",
+      "concentration": "Eau de Cologne",
+      "family": "fresh_citrus",
+      "secondary_family": "floral",
+      "marketed_for": "men",
+      "marketed_for_note": "Dior files it under men’s fragrance.",
+      "classification": "Dior presents it as a fresh, musky eau de cologne: Calabrian bergamot and grapefruit blossom over white musks. Bright citrus is the dominant impression, so Fresh/Citrus; secondary family Floral, from the grapefruit blossom. Most of Dior’s regional pages call it an eau de cologne (one US page says eau de toilette). Read through search-engine copies of Dior’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "Calabrian bergamot",
+        "grapefruit blossom",
+        "white musks"
+      ],
+      "description": "A fresh, musky cologne: Calabrian bergamot brightens a heart of grapefruit blossom, softened by white musks.",
+      "official_url": "https://www.dior.com/en_us/beauty/products/dior-homme-cologne-Y9190300.html",
+      "sources": [
+        "https://www.dior.com/en_us/beauty/products/dior-homme-cologne-Y9190300.html",
+        "https://www.dior.com/en_int/beauty/products/dior-homme-cologne-Y9190300.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Myer",
+        "source": "https://www.myer.com.au/p/dior-homme-dior-homme-cologne-75ml-spray",
+        "file": "https://myer-media.com.au/wcsstore/MyerCatalogAssetStore/images/15/151/1635/720/31/607253160_154547650/607253160_154547650_1_4_720x928.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Myer’s page for Dior Homme Cologne: the tall frosted bottle reads ‘Dior Homme’ and ‘Cologne’. The largest size Myer serves is 720 × 928.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/dior-homme-cologne",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "dolce-gabbana-light-blue",
+      "name": "Light Blue",
+      "brand": "Dolce&Gabbana",
+      "concentration": "Eau de Toilette",
+      "family": "fresh_citrus",
+      "secondary_family": "woody",
+      "marketed_for": "women",
+      "marketed_for_note": "Dolce&Gabbana files it under Perfumes for Her.",
+      "classification": "Judgement call on the dominant character: Dolce&Gabbana states its family as Woody Fruity, but zesty Sicilian lemon and crisp Granny Smith apple lead and cedarwood is the base, so Fresh/Citrus (there is no marine accord, so not Aquatic); secondary family Woody, from cedarwood.",
+      "key_notes": [
+        "Sicilian lemon",
+        "Granny Smith apple",
+        "cedarwood"
+      ],
+      "description": "The lightness of a Mediterranean summer day: zesty Sicilian lemon and crisp Granny Smith apple over a warm base of cedarwood.",
+      "official_url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html",
+      "sources": [
+        "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/light-blue/light-blue-eau-de-toilette---VT01JMVT0009V000.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/light-blue-eau-de-toilette-pimprod2051153?sku=2636288",
+        "file": "https://media.ulta.com/i/ulta/2636288",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.3 oz Eau de Toilette: the frosted bottle with its sky-blue cap reads ‘Dolce&Gabbana’ and ‘Light Blue’. Dolce&Gabbana’s own photograph was too pale and shadowed to read beside the others, so this stockist photograph of the same bottle replaces it.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/dolce-gabbana-light-blue",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "versace-pour-homme",
+      "name": "Versace Pour Homme",
+      "brand": "Versace",
+      "concentration": "Eau de Toilette",
+      "family": "fresh_citrus",
+      "secondary_family": "floral",
+      "marketed_for": "men",
+      "marketed_for_note": "Versace files it under men’s fragrances, and the name reads ‘Pour Homme’.",
+      "classification": "Versace describes a fragrance with Mediterranean accents and a mineral-floral heart (stockists call it an aromatic fougère). Its official top notes of bergamot, neroli, Diamante citron and bitter orange leaves set its bright character, so Fresh/Citrus by its dominant impression; secondary family Floral, from geranium and blue hyacinth. Read through search-engine copies of Versace’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "bergamot",
+        "neroli",
+        "Diamante citron",
+        "bitter orange leaves",
+        "geranium",
+        "clary sage",
+        "blue hyacinth",
+        "mineral amber"
+      ],
+      "description": "Mediterranean freshness: bergamot, neroli and Diamante citron over geranium, clary sage and blue hyacinth, settling on mineral amber, cedar and oud wood.",
+      "official_url": "https://www.versace.com/us/en/men/accessories/fragrances-body-care/pour-homme/pour-homme-edt-100-ml-blue/R720010-R100MLS_RNUL.html",
+      "sources": [
+        "https://www.versace.com/us/en/men/accessories/fragrances-body-care/pour-homme/pour-homme-edt-100-ml-blue/R720010-R100MLS_RNUL.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/versace-pour-homme-eau-de-toilette-100ml/11034080/",
+        "file": "https://static.thcdn.com/productimg/original/11034080-9304934835758724.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 100 ml Eau de Toilette: the pale-blue bottle with its Medusa medallion.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/versace-pour-homme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "elizabeth-arden-green-tea",
+      "name": "Green Tea",
+      "brand": "Elizabeth Arden",
+      "concentration": "Scent Spray",
+      "family": "fresh_citrus",
+      "secondary_family": null,
+      "marketed_for": "women",
+      "marketed_for_note": "Elizabeth Arden lists it in its Women’s Fragrances & Perfumes collection, tagged Citrus Aromatic.",
+      "classification": "Elizabeth Arden tags it Citrus Aromatic. Its heart of green tea, jasmine and celery and its base of amber, musk and oakmoss don’t point clearly to a second family.",
+      "key_notes": [
+        "bergamot",
+        "lemon",
+        "green tea",
+        "jasmine",
+        "celery",
+        "amber",
+        "musk",
+        "oakmoss"
+      ],
+      "description": "Bright bergamot and lemon open onto green tea, jasmine and celery, balanced by amber, musk and oakmoss.",
+      "official_url": "https://www.elizabetharden.com/products/green-tea-scent-spray",
+      "sources": [
+        "https://www.elizabetharden.com/products/green-tea-scent-spray",
+        "https://www.elizabetharden.com/collections/fragrance-scent?filter.p.m.custom.scent=Citrus"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Elizabeth Arden",
+        "source": "https://www.elizabetharden.com/products/green-tea-scent-spray",
+        "file": "https://www.elizabetharden.com/cdn/shop/files/pdp-green-tea-spray-3.3oz.jpg",
+        "license": "© Elizabeth Arden. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Elizabeth Arden’s photograph of the 100 ml Green Tea Scent Spray, with its leaf motif.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/elizabeth-arden-green-tea",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "chanel-allure-homme-sport",
+      "name": "Allure Homme Sport",
+      "brand": "Chanel",
+      "concentration": "Eau de Toilette",
+      "family": "fresh_citrus",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "The name reads ‘Homme’, and stockists file it under Chanel men’s fragrance (Myer).",
+      "classification": "Chanel describes ‘a fresh, woody’ fragrance composed with notes of mandarin and cedar, accentuated by white musk. The bright mandarin is the dominant impression, so Fresh/Citrus; secondary family Woody, from cedar. Read through search-engine copies of Chanel’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "mandarin",
+        "cedar",
+        "white musk"
+      ],
+      "description": "The sporty side of Allure Homme: mandarin and cedar, sharpened by white musk.",
+      "official_url": "https://www.chanel.com/ae-en/fragrance/p/123640/allure-homme-sport-eau-de-toilette-spray/",
+      "sources": [
+        "https://www.chanel.com/ae-en/fragrance/p/123640/allure-homme-sport-eau-de-toilette-spray/",
+        "https://www.chanel.com/hu/fragrance/p/123640/allure-homme-sport-eau-de-toilette-spray/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Myer",
+        "source": "https://www.myer.com.au/p/eau-de-toilette-spray-606367460-290457160",
+        "file": "https://myer-media.com.au/wcsstore/MyerCatalogAssetStore/images/15/151/1636/720/21/606367460_290457160/606367460_290457160_1_10_720x928.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Myer’s page for Allure Homme Sport Eau de Toilette Spray: the silver bottle reads ‘Allure Homme Sport’ under its black ‘Chanel’ cap. The largest size Myer serves is 720 × 928.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/chanel-allure-homme-sport",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "chanel-chance-eau-fraiche",
+      "name": "Chance Eau Fraîche",
+      "brand": "Chanel",
+      "concentration": "Eau de Parfum",
+      "family": "fresh_citrus",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Part of Chanel’s women’s Chance line; stockists file it under Chanel women’s fragrance (Myer).",
+      "classification": "Chanel pairs ‘the freshness of citron, the softness of jasmine and notes of teak wood’. Citron is the dominant impression and teak only the base, so Fresh/Citrus rather than Woody; secondary family Floral, from jasmine. This is the eau de parfum (an eau de toilette of the same name also exists). Read through search-engine copies of Chanel’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "citron",
+        "jasmine",
+        "teak wood"
+      ],
+      "description": "The fresh Chance in eau de parfum: zesty citron, a round jasmine heart and notes of teak wood.",
+      "official_url": "https://www.chanel.com/us/fragrance/p/136460/chance-eau-fraiche-eau-de-parfum-spray/",
+      "sources": [
+        "https://www.chanel.com/us/fragrance/p/136460/chance-eau-fraiche-eau-de-parfum-spray/",
+        "https://www.chanel.com/za/fragrance/p/136460/chance-eau-fraiche-eau-de-parfum-spray"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Myer",
+        "source": "https://www.myer.com.au/p/chanel-chance-eau-frai--206che-eau-de-parfum-spray",
+        "file": "https://myer-media.com.au/wcsstore/MyerCatalogAssetStore/images/15/151/1636/720/21/154512580/154512580_1_720x928.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Myer’s page for Chance Eau Fraîche Eau de Parfum Spray: the round green-tinted bottle reads ‘Chance’, ‘Chanel’ and ‘Eau Fraîche’. The concentration isn’t legible in the photograph (the eau de toilette shares the bottle); the retailer’s page identifies the Eau de Parfum. The largest size Myer serves is 720 × 928.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/chanel-chance-eau-fraiche",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "dolce-gabbana-light-blue-pour-homme",
+      "name": "Light Blue Pour Homme",
+      "brand": "Dolce&Gabbana",
+      "concentration": "Eau de Toilette",
+      "family": "fresh_citrus",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Dolce&Gabbana files it under Perfumes for Him.",
+      "classification": "Judgement call on the dominant character: Dolce&Gabbana states its family as Woody Aromatic, but effervescent citrus led by Sicilian lemon, with aromatic rosemary, sets its character, so Fresh/Citrus; secondary family Woody, from Indonesian patchouli.",
+      "key_notes": [
+        "Sicilian lemon",
+        "rosemary",
+        "Indonesian patchouli"
+      ],
+      "description": "Aromatic rosemary wrapped in effervescent citrus and the warmth of patchouli: a Mediterranean blend.",
+      "official_url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-him/light-blue-pour-homme/light-blue-pour-homme-eau-de-toilette---VT01CPVT0009V000.html",
+      "sources": [
+        "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-him/light-blue-pour-homme/light-blue-pour-homme-eau-de-toilette---VT01CPVT0009V000.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/light-blue-pour-homme-eau-de-toilette-pimprod2051150?sku=2636284",
+        "file": "https://media.ulta.com/i/ulta/2636284",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.3 oz Light Blue Pour Homme Eau de Toilette: the rounded frosted bottle reads ‘Dolce&Gabbana’ and ‘Light Blue’. Dolce&Gabbana’s own photograph was too pale and shadowed to read beside the others, so this stockist photograph of the same bottle replaces it.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/dolce-gabbana-light-blue-pour-homme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "clinique-happy",
+      "name": "Clinique Happy",
+      "brand": "Clinique",
+      "concentration": "Eau de Parfum",
+      "family": "fresh_citrus",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Clinique calls it its bestselling women’s perfume.",
+      "classification": "Judgement call on the dominant character: Clinique files it as Floral Fruity, but describes it as ‘citrus-bright’, and its top notes of ruby red grapefruit, mandarin and bergamot lead, so Fresh/Citrus; secondary family Floral, from Hawaiian wedding flower and morning dew orchid. Read through search-engine copies of Clinique’s page, as its site rate-limited automated visits on the day.",
+      "key_notes": [
+        "ruby red grapefruit",
+        "mandarin",
+        "bergamot",
+        "Hawaiian wedding flower",
+        "morning dew orchid",
+        "mimosa",
+        "transparent wood accord"
+      ],
+      "description": "Citrus-bright and floral-fresh: ruby red grapefruit, mandarin and bergamot over Hawaiian wedding flower and orchid, on mimosa and a transparent wood accord.",
+      "official_url": "https://www.clinique.com/product/1579/5188/fragrance/clinique-happy/clinique-happy-eau-de-parfum-spray",
+      "sources": [
+        "https://www.clinique.com/product/1579/5188/fragrance/clinique-happy/clinique-happy-eau-de-parfum-spray",
+        "https://www.clinique.ca/clinique_happy"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/clinique-happy-eau-de-parfum-spray-VP11390?sku=2127395",
+        "file": "https://media.ulta.com/i/ulta/2127395",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.4 oz Eau de Parfum Spray: the tall glass bottle reads ‘clinique happy.’",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/clinique-happy",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "davidoff-cool-water-woman",
+      "name": "Cool Water Woman",
+      "brand": "Davidoff",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Davidoff lists it among its women’s fragrances and describes it as reinforcing ‘a woman’s confident beauty’.",
+      "classification": "Davidoff describes it as a fresh aquatic fragrance. Secondary family from its lily-of-the-valley heart.",
+      "key_notes": [
+        "watermelon",
+        "pineapple",
+        "lily of the valley",
+        "blackcurrant",
+        "woods"
+      ],
+      "description": "A fresh aquatic: watermelon and pineapple over a lily-of-the-valley heart, drying down to blackcurrant and soft woods.",
+      "official_url": "https://www.zinodavidoff.com/fragrances/cool-water-woman-eau-de-toilette-100-ml",
+      "sources": [
+        "https://www.zinodavidoff.com/fragrances/cool-water-woman-eau-de-toilette-100-ml",
+        "https://www.zinodavidoff.com/category/fragrances/for-her"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Davidoff",
+        "source": "https://www.zinodavidoff.com/fragrances/cool-water-woman-eau-de-toilette-100-ml",
+        "file": "https://cdn.prod.website-files.com/687defbb96d87d8b0b3754df/69149ff3a8e0cd0d6c4eec15_DAV_CW_W_24_EDT_100ml-1280x1280.avif",
+        "license": "© Davidoff. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Davidoff’s photograph of the 100 ml bottle: it reads ‘Davidoff Cool Water’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/davidoff-cool-water-woman",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "armani-acqua-di-gio",
+      "name": "Acqua di Giò",
+      "brand": "Giorgio Armani",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "men",
+      "marketed_for_note": "Giorgio Armani files it under men’s cologne, and the bottle reads ‘pour Homme’.",
+      "classification": "Armani describes it as opening with marine notes and an aquatic freshness. Secondary family from Calabrian bergamot, neroli and green tangerine.",
+      "key_notes": [
+        "marine notes",
+        "Calabrian bergamot",
+        "neroli",
+        "green tangerine",
+        "rosemary",
+        "persimmon",
+        "cedarwood",
+        "patchouli"
+      ],
+      "description": "A splash of marine notes with Calabrian bergamot, neroli and green tangerine, rosemary and persimmon, over cedarwood and patchouli.",
+      "official_url": "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html",
+      "sources": [
+        "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/acqua-di-gio/acqua-di-gio-eau-de-toilette/A005.html",
+        "https://www.giorgioarmanibeauty-usa.com/search/article-2022-05-12-ADG-25-years.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/acqua-di-gio-eau-de-toilette-fs356346?sku=2023509",
+        "file": "https://media.ulta.com/i/ulta/2023509",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.3 oz Eau de Toilette: the frosted bottle reads ‘Acqua di Giò’, ‘Eau de Toilette’ and ‘Giorgio Armani’. It replaces a Commons photograph on which the concentration wasn’t legible.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/armani-acqua-di-gio",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "armani-acqua-di-gioia",
+      "name": "Acqua di Gioia",
+      "brand": "Giorgio Armani",
+      "concentration": "Eau de Parfum",
+      "family": "aquatic",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "women",
+      "marketed_for_note": "Giorgio Armani files it under women’s perfume.",
+      "classification": "Armani builds it on water jasmine with crushed mint and Primofiore lemon, and its own description (quoted by stockists) names aquatic accords in the heart. The watery freshness is the dominant impression, so Aquatic; secondary family Fresh/Citrus, from lemon and mint. Read through search-engine copies of Armani’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "crushed mint",
+        "Primofiore lemon",
+        "water jasmine",
+        "aquatic accords",
+        "pink pepper",
+        "cedarwood",
+        "brown sugar",
+        "labdanum"
+      ],
+      "description": "A land-and-sea freshness: crushed mint and Primofiore lemon, water jasmine with aquatic accords and pink pepper, on cedarwood, brown sugar and labdanum.",
+      "official_url": "https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/A378.html",
+      "sources": [
+        "https://www.giorgioarmanibeauty-usa.com/fragrances/womens-perfume/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/A378.html",
+        "https://www.armanibeauty.co.uk/perfume/womens-perfumes/acqua-di-gioia/acqua-di-gioia-eau-de-parfum/AP35101.html",
+        "https://www.lookfantastic.com/p/armani-acqua-di-gioia-eau-de-parfum-100ml/10947938/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/armani-acqua-di-gioia-eau-de-parfum-100ml/10947938/",
+        "file": "https://static.thcdn.com/productimg/original/10947938-1625139510014832.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 100 ml Eau de Parfum: the round bottle under its mint-green stone cap reads ‘Acqua di Gioia’ and ‘Giorgio Armani’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/armani-acqua-di-gioia",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "davidoff-cool-water",
+      "name": "Cool Water",
+      "brand": "Davidoff",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Davidoff lists it among its men’s fragrances; the women’s version is a separate fragrance, Cool Water Woman.",
+      "classification": "Judgement call: Davidoff describes peppermint and lavender rising over a marine freshness, without naming a family. Secondary family from oakmoss and sandalwood. Davidoff’s pages differ on the base (amber and musk on one, amber, sandalwood and oakmoss on another), so only shared notes are kept.",
+      "key_notes": [
+        "peppermint",
+        "lavender",
+        "oakmoss",
+        "geranium",
+        "sandalwood",
+        "amber"
+      ],
+      "description": "Peppermint and lavender over a marine freshness, with oakmoss, geranium and sandalwood settling into warm amber.",
+      "official_url": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-125-ml",
+      "sources": [
+        "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-125-ml",
+        "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-75-ml"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Davidoff",
+        "source": "https://www.zinodavidoff.com/fragrances/cool-water-eau-de-toilette-125-ml",
+        "file": "https://cdn.prod.website-files.com/687defbb96d87d8b0b3754df/68caf8cb218cfe7f19652a23_3414202000572_davcwm19edt125mlcmyk-1280x1280.avif",
+        "license": "© Davidoff. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Davidoff’s photograph of the 125 ml bottle: it reads ‘Davidoff Cool Water’ and ‘Eau de toilette’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/davidoff-cool-water",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "issey-miyake-leau-dissey",
+      "name": "L’Eau d’Issey",
+      "brand": "Issey Miyake",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Issey Miyake files it under Women.",
+      "classification": "Issey Miyake describes it as a floral aquatic. Classified Aquatic for its signature lotus water accord, with Floral as the secondary family.",
+      "key_notes": [
+        "lotus",
+        "rose",
+        "peony",
+        "white lily",
+        "sandalwood",
+        "cedarwood",
+        "amber",
+        "musk"
+      ],
+      "description": "A floral aquatic: a lotus accord with rose, a soft bouquet of peony and white lily, and a base of exotic woods, sandalwood, cedarwood, amber and musk.",
+      "official_url": "https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-eau-de-toilette-EI_EDT.html",
+      "sources": [
+        "https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-eau-de-toilette-EI_EDT.html"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Issey Miyake",
+        "source": "https://www.isseymiyakeparfums.com/en/issey-miyake-l-eau-d-issey-eau-de-toilette-EI_EDT.html",
+        "file": "https://www.isseymiyakeparfums.com/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_isseymiyake/default/dwbe69e164/Main%20image/Issey-Miyake-eau-issey-perfume-women-main.png",
+        "license": "© Issey Miyake. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Issey Miyake’s photograph from its Eau de Toilette page: the cone bottle reads ‘L’eau d’Issey’. The flowers and wood beside it in the original are cut out.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "cut": [
+          0,
+          0,
+          300,
+          1000
+        ],
+        "base": "/images/fragrances/issey-miyake-leau-dissey",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "issey-miyake-leau-dissey-pour-homme",
+      "name": "L’Eau d’Issey pour Homme",
+      "brand": "Issey Miyake",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Issey Miyake files it under Men, and the name reads ‘pour Homme’.",
+      "classification": "Issey Miyake describes it as ‘a woody aquatic fragrance’ whose water-lily heart ‘gives an aquatic facet’. Classified Aquatic, the facet its heart leads with after the yuzu opening; secondary family Woody, the other family it names.",
+      "key_notes": [
+        "yuzu",
+        "lemon",
+        "tangerine",
+        "water lily",
+        "nutmeg",
+        "sandalwood",
+        "vetiver",
+        "amber accord"
+      ],
+      "description": "Sparkling yuzu with lemon and tangerine, a water-lily heart warmed by nutmeg, and a base of sandalwood, vetiver and amber.",
+      "official_url": "https://www.isseymiyakeparfums.com/en/issey-miyake-l%E2%80%99eau-d%E2%80%99issey-pour-homme-eau-de-toilette-3423470311358.html",
+      "sources": [
+        "https://www.isseymiyakeparfums.com/en/issey-miyake-l%E2%80%99eau-d%E2%80%99issey-pour-homme-eau-de-toilette-3423470311358.html",
+        "https://www.isseymiyakeparfums.com/en/men/fragrances/l-eau-d-issey-pour-homme"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Issey Miyake",
+        "source": "https://www.isseymiyakeparfums.com/en/issey-miyake-l%E2%80%99eau-d%E2%80%99issey-pour-homme-eau-de-toilette-3423470311358.html",
+        "file": "https://www.isseymiyakeparfums.com/dw/image/v2/BCMQ_PRD/on/demandware.static/-/Sites-itemmaster_isseymiyake/default/dw82573d81/Packshot/EH%20EDT%202016%20-%2075ml_E-retail_3423470311358.png",
+        "license": "© Issey Miyake. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Issey Miyake’s packshot of the 75 ml Eau de Toilette (its file is named for the EDT): the label reads ‘L’eau d’Issey pour Homme’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/issey-miyake-leau-dissey-pour-homme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "kenzo-leau-kenzo-pour-femme",
+      "name": "L’Eau Kenzo pour Femme",
+      "brand": "Kenzo",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Kenzo files it under its women’s fragrances, and the name reads ‘pour Femme’.",
+      "classification": "Kenzo describes an aquatic, fruity, floral eau de toilette built on a cool, airy lotus accord. Aquatic is the family it names first and the character of the lotus accord, so Aquatic; secondary family Floral, from lotus. Read through search-engine copies of Kenzo’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "lotus accord",
+        "peach",
+        "frosted mint"
+      ],
+      "description": "Cool, airy lotus with juicy peach and frosted mint: Kenzo’s watery classic by Olivier Cresp.",
+      "official_url": "https://www.kenzoparfums.com/fr/en/fragrance/femme/l-eau-kenzo-femme/l-eau-kenzo-pour-femme/K10100198.html",
+      "sources": [
+        "https://www.kenzoparfums.com/fr/en/fragrance/femme/l-eau-kenzo-femme/l-eau-kenzo-pour-femme/K10100198.html",
+        "https://www.kenzoparfums.com/fr/en/fragrance/femme/l-eau-kenzo-femme/eau-de-toilette-giftset/K10100183.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Lyko",
+        "source": "https://lyko.com/en/kenzo/kenzo-l-eau-kenzo-pour-femme-eau-de-toilette-100ml",
+        "file": "https://lyko.com/globalassets/product-images/kenzo-l-eau-kenzo-pour-femme-eau-de-toilette-100ml-1165-332-0100_1.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Lyko’s page for the 100 ml Eau de Toilette: the clear, tall bottle reads ‘L’eau Kenzo pour Femme’. Lyko serves it at 500 × 1289 at most.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/kenzo-leau-kenzo-pour-femme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "bvlgari-aqva-pour-homme-marine",
+      "name": "Aqva pour Homme Marine",
+      "brand": "Bvlgari",
+      "concentration": "Eau de Toilette",
+      "family": "aquatic",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "men",
+      "marketed_for_note": "Bvlgari names it pour Homme and describes it as ‘dedicated to men’.",
+      "classification": "Bvlgari classes it as aromatic aquatic. Secondary family from neroli bigarade and grapefruit.",
+      "key_notes": [
+        "neroli bigarade",
+        "grapefruit",
+        "posidonia",
+        "rosemary flower",
+        "white cedarwood"
+      ],
+      "description": "An aromatic aquatic: bitter-orange neroli and grapefruit, posidonia seagrass, rosemary flower and white cedarwood.",
+      "official_url": "https://www.bulgari.com/en-us/91352.html",
+      "sources": [
+        "https://www.bulgari.com/en-us/91352.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/bvlgari-aqva-marine-eau-de-toilette-100ml/13442427/",
+        "file": "https://static.thcdn.com/productimg/original/13442427-6454974398442966.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 100 ml Eau de Toilette: the blue sphere reads ‘Aqva pour Homme Marine’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/bvlgari-aqva-pour-homme-marine",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "ysl-myslf",
+      "name": "MYSLF",
+      "brand": "Yves Saint Laurent",
+      "concentration": "Eau de Parfum",
+      "family": "floral",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Yves Saint Laurent files it under men’s fragrance.",
+      "classification": "Yves Saint Laurent calls it a woody floral: a fresh bergamot accord over an orange blossom absolute heart from Tunisia, on warm woods. Orange blossom is the heart and the dominant impression, so Floral; secondary family Woody, from patchouli and the woods. Read through search-engine copies of Yves Saint Laurent’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "Calabrian bergamot",
+        "orange blossom absolute",
+        "Indonesian patchouli",
+        "Ambrofix",
+        "woods"
+      ],
+      "description": "A modern floral for men: sparkling bergamot, a rich orange blossom absolute heart from Tunisia, and warm woods with Indonesian patchouli and musky Ambrofix.",
+      "official_url": "https://www.yslbeautyus.com/fragrance/mens-fragrances/myslf/myslf-eau-de-parfum/WW-51115YSL.html",
+      "sources": [
+        "https://www.yslbeautyus.com/fragrance/mens-fragrances/myslf/myslf-eau-de-parfum/WW-51115YSL.html",
+        "https://www.yslbeauty.co.uk/fragrances/fragrances-for-him/myslf/myslf-eau-de-parfum/WW-51115YSL.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/myslf-eau-de-parfum-with-fresh-accord-warm-woods-pimprod2040826?sku=2614198",
+        "file": "https://media.ulta.com/i/ulta/2614198",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.3 oz Eau de Parfum: the black bottle with the Cassandre logo set into the glass.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/ysl-myslf",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "gucci-bloom",
+      "name": "Gucci Bloom",
+      "brand": "Gucci",
+      "concentration": "Eau de Parfum",
+      "family": "floral",
+      "secondary_family": null,
+      "marketed_for": "women",
+      "marketed_for_note": "Sold as ‘Gucci Bloom For Her’ (LOOKFANTASTIC); Gucci’s own product page couldn’t be read.",
+      "classification": "A white floral of tuberose and jasmine with Rangoon creeper, so Floral; no second family stands out. Gucci’s site doesn’t answer automated visits and no search-engine copy of its page was available, so the notes come from LOOKFANTASTIC’s product page, and the official link goes to Gucci’s home page.",
+      "key_notes": [
+        "Rangoon creeper",
+        "jasmine",
+        "tuberose"
+      ],
+      "description": "A rich white floral: tuberose and jasmine, with Rangoon creeper adding a powdery edge.",
+      "official_url": "https://www.gucci.com/",
+      "sources": [
+        "https://www.gucci.com/",
+        "https://www.lookfantastic.com/p/gucci-bloom-for-her-eau-de-parfum-100ml/14680185/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/gucci-bloom-for-her-eau-de-parfum-100ml/14680185/",
+        "file": "https://static.thcdn.com/productimg/original/14680185-5205317372378560.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 100 ml Eau de Parfum: the pale-pink lacquered bottle reads ‘Gucci Bloom’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/gucci-bloom",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "givenchy-gentleman-society",
+      "name": "Gentleman Society",
+      "brand": "Givenchy",
+      "concentration": "Eau de Parfum",
+      "family": "floral",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Part of Givenchy’s men’s Gentleman line; stockists list it as an eau de parfum for men.",
+      "classification": "Givenchy describes a wild narcissus enhanced by a deep woody accord and classes it woody, floral and aromatic. The narcissus heart is its signature, so Floral by its dominant impression; secondary family Woody, from vetiver, cedarwood and sandalwood. Read through search-engine copies of Givenchy’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "sage",
+        "cardamom",
+        "narcissus",
+        "vetiver",
+        "cedarwood",
+        "sandalwood",
+        "vanilla"
+      ],
+      "description": "Wild narcissus over a deep woody accord: sage and cardamom, narcissus absolute with vetiver, on cedarwood, sandalwood and vanilla.",
+      "official_url": "https://www.givenchybeauty.com/int/en/p/gentleman-society-F10100192.html",
+      "sources": [
+        "https://www.givenchybeauty.com/int/en/p/gentleman-society-F10100192.html",
+        "https://www.lookfantastic.com/p/givenchy-gentleman-society-eau-de-parfum-100ml/14226310/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/givenchy-gentleman-society-eau-de-parfum-100ml/14226310/",
+        "file": "https://static.thcdn.com/productimg/original/14226310-1985318192090994.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 100 ml Eau de Parfum: the black bottle with the white 4G emblem.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/givenchy-gentleman-society",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "dior-jadore",
+      "name": "J’adore",
+      "brand": "Dior",
+      "concentration": "Eau de Parfum",
+      "family": "floral",
+      "secondary_family": null,
+      "marketed_for": "women",
+      "marketed_for_note": "Dior presents it as ‘the iconic women’s fragrance’.",
+      "classification": "Dior describes it as a floral perfume. Its official notes are all floral, so no secondary family is recorded.",
+      "key_notes": [
+        "ylang-ylang",
+        "Damascus rose",
+        "jasmine grandiflorum",
+        "jasmine sambac"
+      ],
+      "description": "A floral bouquet built on solar ylang-ylang and Damascus rose, with a duo of jasmine grandiflorum and jasmine sambac.",
+      "official_url": "https://www.dior.com/en_us/beauty/products/j%E2%80%99adore-eau-de-parfum-Y0998031.html",
+      "sources": [
+        "https://www.dior.com/en_us/beauty/products/j%E2%80%99adore-eau-de-parfum-Y0998031.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Myer",
+        "source": "https://www.myer.com.au/p/dior-jadore-eau-de-parfum-218893720--1",
+        "file": "https://myer-media.com.au/wcsstore/MyerCatalogAssetStore/images/15/151/1635/720/31/218893720/218893720_1_720x928.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Myer’s page for Dior J’adore Eau de Parfum: the gold-necked amphora bottle. The label isn’t legible at this size; the retailer’s page identifies the Eau de Parfum. The largest size the retailer serves is 720 × 928.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/dior-jadore",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "jean-paul-gaultier-fleur-du-male",
+      "name": "Fleur du Male",
+      "brand": "Jean Paul Gaultier",
+      "concentration": "Eau de Toilette",
+      "family": "floral",
+      "secondary_family": "amber",
+      "marketed_for": "men",
+      "marketed_for_note": "Jean Paul Gaultier files it under All Men’s Fragrances, in its Le Male range.",
+      "classification": "Jean Paul Gaultier describes it as ‘a floral amber fragrance’ (its compare table says Amber Floral). Classified Floral for its leading orange blossom, the note the name refers to; secondary family Amber, from the warm coumarin base.",
+      "key_notes": [
+        "petitgrain",
+        "orange blossom",
+        "fougère accord",
+        "coumarin"
+      ],
+      "description": "Bright petitgrain, then soft, enveloping orange blossom with a fougère accord, settling on warm coumarin.",
+      "official_url": "https://www.jeanpaulgaultier.com/us/en_US/p/range-le-male/fleur-du-male-eau-de-toilette-000000000065228018",
+      "sources": [
+        "https://www.jeanpaulgaultier.com/us/en_US/p/range-le-male/fleur-du-male-eau-de-toilette-000000000065228018"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Jean Paul Gaultier",
+        "source": "https://www.jeanpaulgaultier.com/us/en_US/p/range-le-male/fleur-du-male-eau-de-toilette-000000000065228018",
+        "file": "https://medias.jeanpaulgaultier.com/medias/sys_master/images/haf/h88/11030631743518/11030631677982/11030631677982.png",
+        "license": "© Jean Paul Gaultier. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Jean Paul Gaultier’s packshot of the 125 ml bottle: the white torso’s tag reads ‘Fleur du Male’. Listed as an online exclusive and out of stock when checked.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/jean-paul-gaultier-fleur-du-male",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "marc-jacobs-daisy",
+      "name": "Daisy",
+      "brand": "Marc Jacobs",
+      "concentration": "Eau de Toilette",
+      "family": "floral",
+      "secondary_family": null,
+      "marketed_for": "women",
+      "marketed_for_note": "Marc Jacobs lists it among its women’s fragrances.",
+      "classification": "Marc Jacobs describes it as fresh and feminine with violet petals, gardenia and jasmine. The official 50 mL and 100 mL pages list different base notes (musk and vanilla against sandalwood), so only the shared top and heart notes are kept and no secondary family is recorded.",
+      "key_notes": [
+        "wild strawberry",
+        "violet leaf",
+        "violet petals",
+        "jasmine"
+      ],
+      "description": "Fresh and bright: wild strawberry and violet leaf, then velvety violet petals and jasmine.",
+      "official_url": "https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html",
+      "sources": [
+        "https://www.marcjacobs.com/us-en/daisy-eau-de-toilette-50-ml/31655513027.html",
+        "https://marcjacobs.com/us-en/daisy-eau-de-toilette-100-ml/31655513034.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/daisy-eau-de-toilette-VP12556?sku=2151611",
+        "file": "https://media.ulta.com/i/ulta/2151611",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.3 oz Eau de Toilette: the bottle reads ‘Daisy Marc Jacobs’ under its white daisy cap.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/marc-jacobs-daisy",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "prada-lhomme",
+      "name": "L’Homme Prada",
+      "brand": "Prada",
+      "concentration": "Eau de Toilette",
+      "family": "floral",
+      "secondary_family": "amber",
+      "marketed_for": "men",
+      "marketed_for_note": "Prada presents it in its L’Homme collection of men’s colognes.",
+      "classification": "Judgement call, reviewed 2026-11-06. Prada states the family as Fougère Aromatic, which is outside ScentMatch’s six, so the rule falls back on the official notes: neroli, violet, geranium and iris lead them, and Prada builds the scent on ‘the association of iris and amber’. That makes Floral the most defensible primary family, with Amber secondary; Amber is the reasonable alternative reading. Woody is not, because cedarwood and patchouli appear only in the base. Prada’s sites refuse automated visits, so the notes were read from search-engine copies of its official pages.",
+      "key_notes": [
+        "neroli",
+        "violet",
+        "geranium",
+        "iris",
+        "pepper",
+        "amber",
+        "cedarwood",
+        "patchouli"
+      ],
+      "description": "Prada’s pairing of iris and amber, the house’s two emblematic ingredients, with neroli, violet, geranium and black pepper over cedar and patchouli.",
+      "official_url": "https://www.prada-beauty.com/fragrance/lhomme-prada/lhomme-prada-eau-de-toilette/MPL01352.html",
+      "sources": [
+        "https://www.prada-beauty.com/fragrance/lhomme-prada/lhomme-prada-eau-de-toilette/MPL01352.html",
+        "https://www.prada.com/us/en/p/lhomme-prada-edt-100-ml/2A1251_2HC0_F0Z99_P_ML100"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/lhomme-eau-de-toilette-pimprod2056031?sku=2651844",
+        "file": "https://media.ulta.com/i/ulta/2651844",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.3 oz Eau de Toilette: the bottle’s grey label reads ‘Prada Milano’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/prada-lhomme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "chloe-eau-de-parfum",
+      "name": "Chloé",
+      "brand": "Chloé",
+      "concentration": "Eau de Parfum",
+      "family": "floral",
+      "secondary_family": "woody",
+      "marketed_for": "women",
+      "marketed_for_note": "Chloé builds its signature fragrance on ‘the classic rose, the ultimate feminine scent’.",
+      "classification": "Chloé describes it as a classic rose. Secondary family from the cedar base.",
+      "key_notes": [
+        "peony",
+        "rose petals",
+        "magnolia",
+        "cedar",
+        "ambergris"
+      ],
+      "description": "The house’s signature rose: fresh peony, rose petals and magnolia over cedar and ambergris.",
+      "official_url": "https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50133819.html",
+      "sources": [
+        "https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50133819.html"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Chloé",
+        "source": "https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA50133819.html",
+        "file": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dw28cf3e22/images/all-images/CHCA50133819/_Vt5dsgETlCTFH4kdp0EBA_4d9401ae.jpeg",
+        "license": "© Chloé. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Chloé’s photograph from its Eau de Parfum page: the ribbed signature bottle with its ribbon.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/chloe-eau-de-parfum",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "chloe-nomade",
+      "name": "Nomade",
+      "brand": "Chloé",
+      "concentration": "Eau de Parfum",
+      "family": "woody",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Chloé presents it as a scent of ‘adventurous femininity’; Chloé sells its fragrances as women’s.",
+      "classification": "Chloé describes Nomade as ‘a woody fragrance with fresh, floral notes’, built on oak moss. Classified Woody; secondary family Floral, from freesia.",
+      "key_notes": [
+        "oak moss",
+        "mirabelle plum",
+        "freesia"
+      ],
+      "description": "Intense, mineral oak moss balanced by the sweetness of mirabelle plum and the brightness of freesia.",
+      "official_url": "https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA64994052.html",
+      "sources": [
+        "https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA64994052.html"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Chloé",
+        "source": "https://www.chloe.com/en-us/p/fragrances/eau-de-parfum/CHCA64994052.html",
+        "file": "https://www.chloe.com/dw/image/v2/BLMX_PRD/on/demandware.static/-/Sites-chloe-master/default/dw5aaccb04/images/all-images/CHCA64994052/TaisBFgSTN6ZojbQScV-Eg_e6798ad1.jpeg",
+        "license": "© Chloé. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Chloé’s photograph from the Nomade Eau de Parfum page: the rounded bottle with its gold cap and ribbon.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/chloe-nomade",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "chanel-bleu-de-chanel",
+      "name": "Bleu de Chanel",
+      "brand": "Chanel",
+      "concentration": "Eau de Parfum",
+      "family": "woody",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "men",
+      "marketed_for_note": "Chanel’s own pages title it ‘EDP for Men’.",
+      "classification": "Chanel classes the eau de parfum as aromatic-woody: a fresh citrus accord, ambery cedar and New Caledonian sandalwood, with tonka bean and vanilla. Cedar and sandalwood carry it, so Woody; secondary family Fresh/Citrus, from the citrus opening. Read through search-engine copies of Chanel’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "citrus accord",
+        "cedar",
+        "New Caledonian sandalwood",
+        "tonka bean",
+        "vanilla"
+      ],
+      "description": "Aromatic and woody: a fresh citrus accord, ambery cedar and New Caledonian sandalwood, deepened by tonka bean and vanilla.",
+      "official_url": "https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/",
+      "sources": [
+        "https://www.chanel.com/us/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/",
+        "https://www.chanel.com/in/fragrance/p/107360/bleu-de-chanel-eau-de-parfum-spray/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Myer",
+        "source": "https://www.myer.com.au/p/chanel-bleu-de-chanel-eau-de-parfum-spray",
+        "file": "https://myer-media.com.au/wcsstore/MyerCatalogAssetStore/images/15/151/1636/720/21/246538450_247251070/246538450_247251070_1_22_720x928.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Myer’s page for Bleu de Chanel Eau de Parfum Spray: the deep-blue bottle reads ‘Bleu de Chanel’ and ‘Eau de Parfum’. The largest size Myer serves is 720 × 928.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/chanel-bleu-de-chanel",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "dolce-gabbana-q",
+      "name": "Q by Dolce&Gabbana",
+      "brand": "Dolce&Gabbana",
+      "concentration": "Eau de Parfum",
+      "family": "woody",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "women",
+      "marketed_for_note": "Dolce&Gabbana files it under Perfumes for Her.",
+      "classification": "Dolce&Gabbana states its family as Woody Fruity: ‘fruity notes, enriched by a strong woody base’. Classified Woody (fruity is outside ScentMatch’s six); secondary family Fresh/Citrus, from Sicilian lemon.",
+      "key_notes": [
+        "Sicilian lemon",
+        "cherry",
+        "woody notes"
+      ],
+      "description": "Sicilian lemon and the sweet-sour of cherry over a strong woody base, under a crown-shaped cap.",
+      "official_url": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-eau-de-parfum---VP003BVP0009V000.html",
+      "sources": [
+        "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-eau-de-parfum---VP003BVP0009V000.html"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Dolce&Gabbana",
+        "source": "https://www.dolcegabbana.com/en-us/beauty/perfumes-for-her/q-by-dolceandgabbana/q-by-dolceandgabbana-eau-de-parfum---VP003BVP0009V000.html",
+        "file": "https://www.dolcegabbana.com/dw/image/v2/BKDB_PRD/on/demandware.static/-/Sites-15/default/dw66259751/images/zoom/VP003BVP000_9V000_0.jpg",
+        "license": "© Dolce&Gabbana. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Dolce&Gabbana’s photograph of the bottle: it reads ‘Q’ and ‘Dolce&Gabbana’ under the red-and-gold crown cap.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/dolce-gabbana-q",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "hermes-terre-dhermes",
+      "name": "Terre d’Hermès",
+      "brand": "Hermès",
+      "concentration": "Eau de Toilette",
+      "family": "woody",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "men",
+      "marketed_for_note": "Hermès lists it among its men’s fragrances.",
+      "classification": "Hermès describes it as a mineral, woody scent. Secondary family from grapefruit.",
+      "key_notes": [
+        "grapefruit",
+        "cedar",
+        "flint"
+      ],
+      "description": "A mineral, woody fragrance: cedar paired with grapefruit and a touch of flint.",
+      "official_url": "https://www.hermes.com/us/en/product/terre-d-hermes-eau-de-toilette-V107188V0/",
+      "sources": [
+        "https://www.hermes.com/us/en/product/terre-d-hermes-eau-de-toilette-V107188V0/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/hermes-terre-d-hermes-eau-de-toilette-50ml/13715526/",
+        "file": "https://static.thcdn.com/productimg/original/13715526-5505348412053031.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 50 ml Eau de Toilette: the bottle reads ‘Terre d’Hermès’. The concentration isn’t legible in the photograph (the Parfum shares this bottle); the retailer’s page identifies the Eau de Toilette.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/hermes-terre-dhermes",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "chanel-coco-mademoiselle-intense",
+      "name": "Coco Mademoiselle",
+      "brand": "Chanel",
+      "concentration": "Eau de Parfum Intense",
+      "family": "woody",
+      "secondary_family": "amber",
+      "marketed_for": "women",
+      "marketed_for_note": "Part of Chanel’s women’s Coco Mademoiselle line; stockists file it under Chanel women’s fragrance (Myer).",
+      "classification": "Chanel calls it ‘an ambery woody fragrance’ structured around an overdose of patchouli, warmed by an ambery accord of vanilla absolute and tonka bean. Patchouli dominates, so Woody (Chanel names both families); secondary family Amber, from vanilla and tonka. Read through search-engine copies of Chanel’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "citrus",
+        "rose",
+        "jasmine",
+        "patchouli",
+        "vanilla absolute",
+        "tonka bean"
+      ],
+      "description": "Coco Mademoiselle at full depth: an overdose of patchouli warmed by vanilla absolute and tonka bean, with rose, jasmine and a flash of citrus.",
+      "official_url": "https://www.chanel.com/us/fragrance/p/116630/coco-mademoiselle-eau-de-parfum-intense-spray/",
+      "sources": [
+        "https://www.chanel.com/us/fragrance/p/116630/coco-mademoiselle-eau-de-parfum-intense-spray/",
+        "https://www.chanel.com/ee/fragrance/p/116630/coco-mademoiselle-eau-de-parfum-intense-spray/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Myer",
+        "source": "https://www.myer.com.au/p/chanel-coco-mademoiselle-eau-de-parfum-intense-spray",
+        "file": "https://myer-media.com.au/wcsstore/MyerCatalogAssetStore/images/15/151/1636/720/21/583507900/583507900_1_20_720x928.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Myer’s page for Coco Mademoiselle Eau de Parfum Intense Spray: the amber bottle reads ‘Coco Mademoiselle’, ‘Chanel’ and ‘Eau de Parfum Intense’. The largest size Myer serves is 720 × 928.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/chanel-coco-mademoiselle-intense",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "burberry-hero",
+      "name": "Hero",
+      "brand": "Burberry",
+      "concentration": "Eau de Toilette",
+      "family": "woody",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "men",
+      "marketed_for_note": "Burberry titles and tags it Men on its product page.",
+      "classification": "Judgement call: Burberry names no family. It describes ‘a trio of cedarwood oils’, so Woody; secondary family Fresh/Citrus, from the bergamot that brightens it.",
+      "key_notes": [
+        "cedarwood",
+        "juniper",
+        "black pepper",
+        "bergamot"
+      ],
+      "description": "A trio of cedarwood oils, invigorated by juniper and black pepper and brightened with bergamot.",
+      "official_url": "https://us.burberry.com/burberry-hero-eau-de-toilette-100ml-p40818661",
+      "sources": [
+        "https://us.burberry.com/burberry-hero-eau-de-toilette-100ml-p40818661"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Burberry",
+        "source": "https://us.burberry.com/burberry-hero-eau-de-toilette-100ml-p40818661",
+        "file": "https://assets.burberry.com/is/image/Burberryltd/8612E57B-A2FA-40E5-8320-99349E996FB1",
+        "license": "© Burberry. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Burberry’s photograph of the 100 ml bottle: the label reads ‘Burberry Hero’.",
+        "modified": "Cut to the photograph’s grey studio panel, placed on a 4:5 frame, background levelled to white (its cast shadow kept), resized.",
+        "base": "/images/fragrances/burberry-hero",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff",
+        "cut": [
+          111,
+          0,
+          1889,
+          2000
+        ],
+        "box": [
+          564,
+          472,
+          1252,
+          1452
+        ]
+      }
+    },
+    {
+      "id": "guerlain-samsara",
+      "name": "Samsara",
+      "brand": "Guerlain",
+      "concentration": "Eau de Parfum",
+      "family": "woody",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Guerlain files it under women’s fragrances.",
+      "classification": "Guerlain describes jasmine and ylang-ylang over ‘the purest sandalwood’, used in quantities new to perfumery, and one of its pages calls it a woody oriental. Sandalwood is its core, so Woody; secondary family Floral, from jasmine. Read through search-engine copies of Guerlain’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "jasmine",
+        "ylang-ylang",
+        "sandalwood",
+        "iris",
+        "tonka bean",
+        "vanilla"
+      ],
+      "description": "Built on sandalwood: green, fruity jasmine grandiflorum and ylang-ylang, ending on iris, tonka bean and vanilla.",
+      "official_url": "https://www.guerlain.com/us/en-us/p/les-legendaires-samsara---eau-de-parfum-P014316.html",
+      "sources": [
+        "https://www.guerlain.com/us/en-us/p/les-legendaires-samsara---eau-de-parfum-P014316.html",
+        "https://guerlain.com/uk/en-uk/fragrance/womens-fragrances/samsara/samsara-eau-de-parfum"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/guerlain-les-legendaires-samsara-eau-de-parfum-75ml/13904173/",
+        "file": "https://static.thcdn.com/productimg/original/13904173-1485321326011162.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 75 ml Eau de Parfum: the inverted-heart bottle with its red ‘Samsara’ medallion.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/guerlain-samsara",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "ysl-y",
+      "name": "Y",
+      "brand": "Yves Saint Laurent",
+      "concentration": "Eau de Parfum",
+      "family": "woody",
+      "secondary_family": "fresh_citrus",
+      "marketed_for": "men",
+      "marketed_for_note": "Yves Saint Laurent files it under men’s fragrance.",
+      "classification": "Judgement call on the dominant character: Yves Saint Laurent states the family as Aromatic Fougère, outside ScentMatch’s six. Under a fresh opening of apple, ginger and bergamot and a heart of sage and geranium, the intensity of amber wood carries it, so Woody; secondary family Fresh/Citrus, from bergamot. Read through search-engine copies of Yves Saint Laurent’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "apple",
+        "ginger",
+        "bergamot",
+        "sage",
+        "geranium",
+        "amber wood"
+      ],
+      "description": "Fresh and dark at once: apple, ginger and bergamot, a heart of sage and geranium, against the intensity of amber wood.",
+      "official_url": "https://www.yslbeauty.ca/en/fragrance/men/y/y-eau-de-parfum/WW-50194YSL.html",
+      "sources": [
+        "https://www.yslbeauty.ca/en/fragrance/men/y/y-eau-de-parfum/WW-50194YSL.html",
+        "https://www.ulta.com/p/y-eau-de-parfum-pimprod2000239?sku=2534072"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/y-eau-de-parfum-pimprod2000239?sku=2534072",
+        "file": "https://media.ulta.com/i/ulta/2534072",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for Y Eau de Parfum: the deep-blue bottle with its Y-shaped band reads ‘Yves Saint Laurent’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/ysl-y",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "jean-paul-gaultier-le-male-le-parfum",
+      "name": "Le Male Le Parfum",
+      "brand": "Jean Paul Gaultier",
+      "concentration": "Eau de Parfum Intense",
+      "family": "amber",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Part of Jean Paul Gaultier’s men’s Le Male line.",
+      "classification": "Jean Paul Gaultier states the olfactive family as Amber Woody: cardamom, then lavender and iris, on vanilla. Warm and ambery, so Amber (the vanilla is a warm base, not a dessert accord); secondary family Woody, the second family it names. Read through search-engine copies of its pages, which load their text by script.",
+      "key_notes": [
+        "cardamom",
+        "lavender",
+        "iris",
+        "vanilla"
+      ],
+      "description": "Le Male’s intense, contrasting reinterpretation: spicy cardamom, lavender and iris, on vanilla.",
+      "official_url": "https://www.jeanpaulgaultier.com/us/en/p/range-le-male/le-male-le-parfum-eau-de-parfum-intense-000000000065156533",
+      "sources": [
+        "https://www.jeanpaulgaultier.com/us/en/p/range-le-male/le-male-le-parfum-eau-de-parfum-intense-000000000065156533",
+        "https://www.jeanpaulgaultier.com/us/en_US/p/range-le-male-le-parfum/le-male-le-parfum-eau-de-parfum-intense-000000000065241563"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/jean-paul-gaultier-le-male-parfum-eau-de-parfum-200ml/13971053/",
+        "file": "https://static.thcdn.com/productimg/original/13971053-1035321815991964.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for Le Male Le Parfum (200 ml), which describes it as the Eau de Parfum Intense: the black torso with its gold collar.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/jean-paul-gaultier-le-male-le-parfum",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "carolina-herrera-good-girl",
+      "name": "Good Girl",
+      "brand": "Carolina Herrera",
+      "concentration": "Eau de Parfum",
+      "family": "amber",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Carolina Herrera’s product page says ‘For: Her’.",
+      "classification": "Carolina Herrera states the family as Ambery, subfamily Ambery Floral. Classified Amber; secondary family Floral, from jasmine sambac and tuberose.",
+      "key_notes": [
+        "almond",
+        "jasmine sambac",
+        "tuberose",
+        "tonka bean",
+        "cocoa"
+      ],
+      "description": "Bright jasmine sambac and creamy tuberose contrasted with roasted tonka bean and cocoa, in the stiletto bottle.",
+      "official_url": "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum",
+      "sources": [
+        "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Carolina Herrera",
+        "source": "https://www.carolinaherrera.com/us/en/p-fragrance/good-girl-eau-de-parfum",
+        "file": "https://medias.carolinaherrera.com/medias/sys_master/images/h94/ha1/11055810379806/11055810314270/11055810314270.jpg",
+        "license": "© Carolina Herrera. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Carolina Herrera’s photograph of the midnight-blue stiletto bottle with its gold heel.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/carolina-herrera-good-girl",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "carolina-herrera-bad-boy",
+      "name": "Bad Boy",
+      "brand": "Carolina Herrera",
+      "concentration": "Eau de Toilette",
+      "family": "amber",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Carolina Herrera’s product page says ‘For: Him’.",
+      "classification": "Carolina Herrera states the family as Ambery, subfamily Aromatic Woody. Classified Amber; secondary family Woody, the subfamily, from cedarwood.",
+      "key_notes": [
+        "bergamot",
+        "pink pepper",
+        "white pepper",
+        "cedarwood",
+        "clary sage",
+        "tonka bean",
+        "cocoa"
+      ],
+      "description": "An ambery aromatic: fresh sage and peppers contrasted with warm tonka bean and cocoa, in the lightning-bolt bottle.",
+      "official_url": "https://www.carolinaherrera.com/us/en/p-fragrance/bad-boy",
+      "sources": [
+        "https://www.carolinaherrera.com/us/en/p-fragrance/bad-boy"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Carolina Herrera",
+        "source": "https://www.carolinaherrera.com/us/en/p-fragrance/bad-boy",
+        "file": "https://medias.carolinaherrera.com/medias/sys_master/images/hce/h38/10540685230110/10540685164574/10540685164574.jpg",
+        "license": "© Carolina Herrera. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Carolina Herrera’s photograph of the black lightning-bolt bottle on its gold base.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/carolina-herrera-bad-boy",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "mugler-alien",
+      "name": "Alien",
+      "brand": "Mugler",
+      "concentration": "Eau de Parfum",
+      "family": "amber",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Mugler lists it among its women’s fragrances.",
+      "classification": "Mugler lists the family as Amber Woody, with jasmine sambac, cashmeran wood and white amber as the key notes. The enveloping white amber leads its character, so Amber; secondary family Floral, from jasmine sambac. Read through search-engine copies of Mugler’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "jasmine sambac",
+        "cashmeran",
+        "white amber"
+      ],
+      "description": "A solar, woody amber: jasmine sambac from India, cashmeran wood and an enveloping white amber.",
+      "official_url": "https://www.mugler.com/fragrance/womens-fragrances/alien/alien-eau-de-parfum/M010401002.html",
+      "sources": [
+        "https://www.mugler.com/fragrance/womens-fragrances/alien/alien-eau-de-parfum/M010401002.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/alien-eau-de-parfum-xlsImpprod3920113?sku=2216797",
+        "file": "https://media.ulta.com/i/ulta/2216797",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 2.0 oz Eau de Parfum: the amethyst talisman bottle.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/mugler-alien",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "tom-ford-noir-extreme",
+      "name": "Noir Extreme",
+      "brand": "Tom Ford",
+      "concentration": "Eau de Parfum",
+      "family": "amber",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Tom Ford describes it as hinting at ‘the man beneath the bespoke suit’.",
+      "classification": "Tom Ford describes it as an amber woody fragrance. Classified Amber for its leading spices and amber; secondary family from sandalwood.",
+      "key_notes": [
+        "cardamom",
+        "sandalwood",
+        "amber"
+      ],
+      "description": "A lavish blend of rich spices and glowing citrus: aromatic cardamom, smooth sandalwood and the warmth of amber.",
+      "official_url": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+      "sources": [
+        "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Tom Ford",
+        "source": "https://www.tomfordbeauty.com/products/noir-extreme-eau-de-parfum",
+        "file": "https://cdn.shopify.com/s/files/1/0761/9690/5173/files/tf_sku_T2TL01_2000x2000_0.png",
+        "license": "© Tom Ford. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Tom Ford’s photograph of the 50 ml bottle: the label reads ‘Tom Ford Noir Extreme’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/tom-ford-noir-extreme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "guerlain-shalimar",
+      "name": "Shalimar",
+      "brand": "Guerlain",
+      "concentration": "Eau de Parfum",
+      "family": "amber",
+      "secondary_family": "gourmand",
+      "marketed_for": "women",
+      "marketed_for_note": "Guerlain lists it in its women’s fragrances.",
+      "classification": "Judgement call: Guerlain names vanilla as Shalimar’s key note within a base of balms and tonka bean, which places it in Amber. Secondary family from vanilla and the gourmand warmth of tonka bean.",
+      "key_notes": [
+        "bergamot",
+        "iris",
+        "jasmine",
+        "rose",
+        "vanilla",
+        "tonka bean"
+      ],
+      "description": "Bergamot and flowers, a powdery heart of iris, jasmine and rose, and a dry-down of vanilla, balms and tonka bean.",
+      "official_url": "https://www.guerlain.com/us/en-us/p/shalimar-eau-de-parfum-P011355.html",
+      "sources": [
+        "https://www.guerlain.com/us/en-us/p/shalimar-eau-de-parfum-P011355.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/guerlain-shalimar-eau-de-parfum-90ml/13904203/",
+        "file": "https://static.thcdn.com/productimg/original/13904203-5915321323407969.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 90 ml Eau de Parfum: the bottle reads ‘Shalimar’ under its blue fan stopper.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/guerlain-shalimar",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "ysl-la-nuit-de-lhomme",
+      "name": "La Nuit de L’Homme",
+      "brand": "Yves Saint Laurent",
+      "concentration": "Eau de Toilette",
+      "family": "amber",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Yves Saint Laurent files it under men’s perfume.",
+      "classification": "Judgement call on the dominant character: Yves Saint Laurent names cardamom, cedar and coumarin as its key notes and calls it warm and spicy. The spicy warmth leads, so Amber; secondary family Woody, from cedar. Read through search-engine copies of Yves Saint Laurent’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "cardamom",
+        "bergamot",
+        "lavender",
+        "cedar",
+        "vetiver",
+        "coumarin"
+      ],
+      "description": "Sensual contrasts: spicy cardamom and bergamot over cedar and lavender, warmed by coumarin and vetiver.",
+      "official_url": "https://www.yslbeauty.com.au/fragrance/mens-perfume/la-nuit-de-l-homme/la-nuit-de-l-homme-eau-de-toilette/426YSL.html",
+      "sources": [
+        "https://www.yslbeauty.com.au/fragrance/mens-perfume/la-nuit-de-l-homme/la-nuit-de-l-homme-eau-de-toilette/426YSL.html",
+        "https://www.yslbeautyus.com/new-now/gift-sets/fragrance-sets-for-men/la-nuit-de-lhomme-eau-de-toilette-gift-set/WW-51538YSL.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/la-nuit-de-lhomme-eau-de-toilette-xlsImpprod1610131?sku=2211462",
+        "file": "https://media.ulta.com/i/ulta/2211462",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for La Nuit de L’Homme Eau de Toilette: the dark bottle reads ‘La Nuit de L’Homme’ and ‘Yves Saint Laurent’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/ysl-la-nuit-de-lhomme",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "ysl-opium",
+      "name": "Opium",
+      "brand": "Yves Saint Laurent",
+      "concentration": "Eau de Parfum",
+      "family": "amber",
+      "secondary_family": null,
+      "marketed_for": "women",
+      "marketed_for_note": "YSL Beauty titles it a women’s perfume.",
+      "classification": "Yves Saint Laurent’s UK page titles it with an amber accord and myrrh. Notes follow the US page; the international page leads instead with myrrh, patchouli and vanilla, so no secondary family is recorded.",
+      "key_notes": [
+        "mandarin",
+        "bergamot",
+        "myrrh",
+        "jasmine",
+        "amber",
+        "opoponax"
+      ],
+      "description": "Mandarin and bergamot, a heart of myrrh and jasmine, and a deep amber accord with opoponax.",
+      "official_url": "https://www.yslbeautyus.com/shop-all-ysl-beauty-products/opium-eau-de-parfum-spray/231YSL.html",
+      "sources": [
+        "https://www.yslbeautyus.com/shop-all-ysl-beauty-products/opium-eau-de-parfum-spray/231YSL.html",
+        "https://www.yslbeauty.co.uk/fragrances/fragrances-for-her/opium/opium-eau-de-parfum-spray/231YSL.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/yves-saint-laurent-opium-eau-de-parfum-90ml/11791420/",
+        "file": "https://static.thcdn.com/productimg/original/11791420-5935232857322147.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 90 ml Eau de Parfum: the amber bottle’s medallion reads ‘Opium’ and ‘Yves Saint Laurent’.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/ysl-opium",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "ysl-black-opium",
+      "name": "Black Opium",
+      "brand": "Yves Saint Laurent",
+      "concentration": "Eau de Parfum",
+      "family": "gourmand",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "YSL Beauty titles it a women’s perfume.",
+      "classification": "Judgement call: Yves Saint Laurent names coffee, white flowers and vanilla as the key notes. Two of the three are edible accords, so Gourmand, with Floral as the secondary family.",
+      "key_notes": [
+        "pear",
+        "green mandarin",
+        "orange flower",
+        "jasmine sambac",
+        "vanilla",
+        "black coffee",
+        "patchouli"
+      ],
+      "description": "Coffee, white flowers and vanilla: pear and green mandarin, orange flower and jasmine sambac, over vanilla, black coffee and patchouli.",
+      "official_url": "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html",
+      "sources": [
+        "https://www.yslbeautyus.com/fragrance/womens-fragrances/black-opium/black-opium-eau-de-parfum/252YSL.html",
+        "https://www.yslbeauty.co.uk/in-the-now/what-makes-black-opium-eau-de-parfum-so-thrilling.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/black-opium-eau-de-parfum-xlsImpprod12951153?sku=2292759",
+        "file": "https://media.ulta.com/i/ulta/2292759",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.0 oz Eau de Parfum: the glittering black bottle reads ‘Black Opium’ and ‘Yves Saint Laurent’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/ysl-black-opium",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "armani-stronger-with-you-intensely",
+      "name": "Stronger With You Intensely",
+      "brand": "Emporio Armani",
+      "concentration": "Eau de Parfum",
+      "family": "gourmand",
+      "secondary_family": "amber",
+      "marketed_for": "men",
+      "marketed_for_note": "Armani files it under men’s fragrance.",
+      "classification": "Judgement call on the dominant character: Armani’s US page files it as warm and spicy and its UK page as ambery woody, but its own gift-set copy calls it ‘a gourmand fragrance’ built on a chestnut accord. With pink pepper and lavender over amber wood and vanilla, the sweet chestnut and vanilla are the dominant impression, so Gourmand; secondary family Amber, from amber wood. Read through search-engine copies of Armani’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "pink pepper",
+        "lavender",
+        "chestnut accord",
+        "amber wood",
+        "vanilla"
+      ],
+      "description": "Warm and sweet: pink pepper and lavender over a gourmand chestnut accord, amber wood and vanilla.",
+      "official_url": "https://www.giorgioarmanibeauty-usa.com/fragrances/stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+      "sources": [
+        "https://www.giorgioarmanibeauty-usa.com/fragrances/stronger-with-you-intensely-eau-de-parfum/ww-00180-arm.html",
+        "https://www.armanibeauty.co.uk/perfume/mens-perfumes/stronger-with-you/emporio-armani-stronger-with-you-intensely/ww-00180-arm.html",
+        "https://www.giorgioarmanibeauty-usa.com/fragrances/mens-cologne/stronger-with-you/stronger-with-you-intensely-eau-de-parfum-holiday-gift-set/ww-01085-arm.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/emporio-armani-stronger-with-you-intensely-eau-de-parfum-pimprod2045709?sku=2628035",
+        "file": "https://media.ulta.com/i/ulta/2628035",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.4 oz Eau de Parfum: the amber-glass bottle reads ‘Stronger With You Intensely’ and ‘Emporio Armani’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/armani-stronger-with-you-intensely",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "lancome-la-vie-est-belle",
+      "name": "La Vie Est Belle",
+      "brand": "Lancôme",
+      "concentration": "Eau de Parfum",
+      "family": "gourmand",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Lancôme files it under women’s perfume.",
+      "classification": "Lancôme groups it with its warm florals and bills it as an iris gourmand (quoted by stockists). Praline and vanilla, edible accords, are its signature sweetness and its dominant impression, so Gourmand; secondary family Floral, from iris, orange blossom and jasmine sambac.",
+      "key_notes": [
+        "pear",
+        "blackcurrant",
+        "iris",
+        "orange blossom",
+        "jasmine sambac",
+        "patchouli",
+        "vanilla",
+        "praline"
+      ],
+      "description": "Iris with the sweetness of praline and vanilla: pear and blackcurrant, iris, orange blossom and jasmine sambac, over patchouli, tonka bean, vanilla and praline.",
+      "official_url": "https://www.lancome.co.uk/perfume/women-s-perfume/la-vie-est-belle/la-vie-est-belle-eau-de-parfum/313013-LAC.html",
+      "sources": [
+        "https://www.lancome.co.uk/perfume/women-s-perfume/la-vie-est-belle/la-vie-est-belle-eau-de-parfum/313013-LAC.html",
+        "https://www.lancome-usa.com/fragrance/fragrance-by-collection/la-vie-est-belle/",
+        "https://www.nationalpharmacies.com.au/product/lancome-la-vie-est-belle-eau-de-parfum/"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/la-vie-est-belle-eau-de-parfum-xlsImpprod4570079?sku=2276224",
+        "file": "https://media.ulta.com/i/ulta/2276224",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.4 oz Eau de Parfum: the ‘smile’ bottle with its grey ribbon.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/lancome-la-vie-est-belle",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "azzaro-the-most-wanted-intense",
+      "name": "The Most Wanted",
+      "brand": "Azzaro",
+      "concentration": "Eau de Parfum Intense",
+      "family": "gourmand",
+      "secondary_family": "amber",
+      "marketed_for": "men",
+      "marketed_for_note": "Azzaro presents it as a fragrance for men.",
+      "classification": "Judgement call on the dominant character: Azzaro classes The Most Wanted as a fougère woody ambery fragrance. The Eau de Parfum Intense is cardamom over a toffee accord on amberwood (Ulta, from Azzaro’s copy); the toffee heart is the dominant impression, so Gourmand; secondary family Amber, from amberwood. Not the Parfum, which leads with ginger and woods.",
+      "key_notes": [
+        "cardamom",
+        "toffee accord",
+        "amberwood"
+      ],
+      "description": "Warm and spicy: cardamom over a toffee accord, on a base of amber woods.",
+      "official_url": "https://www.azzaro.com/en/fragrances/azzaro-the-most-wanted/eau-de-parfum-intense",
+      "sources": [
+        "https://www.azzaro.com/en/fragrances/azzaro-the-most-wanted/eau-de-parfum-intense",
+        "https://www.ulta.com/p/most-wanted-eau-de-parfum-intense-pimprod2023922?sku=2579633"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/most-wanted-eau-de-parfum-intense-pimprod2023922?sku=2579633",
+        "file": "https://media.ulta.com/i/ulta/2579633",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.4 oz Eau de Parfum Intense: the black bottle with its faceted cap reads ‘Azzaro’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/azzaro-the-most-wanted-intense",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "mugler-angel",
+      "name": "Angel",
+      "brand": "Mugler",
+      "concentration": "Eau de Parfum",
+      "family": "gourmand",
+      "secondary_family": "amber",
+      "marketed_for": "women",
+      "marketed_for_note": "Mugler lists it among its women’s fragrances.",
+      "classification": "Mugler classes it as an amber gourmand. Both families map onto ScentMatch’s six, so the rule takes the one its leading official notes match: praline and caramel are edible accords (the survey’s Gourmand answer is ‘Coffee, chocolate or caramel’), so Gourmand, with Amber secondary.",
+      "key_notes": [
+        "Calabrian bergamot",
+        "praline",
+        "caramel",
+        "red fruits",
+        "patchouli",
+        "vanilla"
+      ],
+      "description": "Calabrian bergamot, a praline and caramel heart with red fruits, and a base of patchouli leaf warmed by vanilla absolute.",
+      "official_url": "https://www.mugler.com/fragrance/angel-eau-de-parfum-perfume/M010101003.html",
+      "sources": [
+        "https://www.mugler.com/fragrance/angel-eau-de-parfum-perfume/M010101003.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/angel-eau-de-parfum-xlsImpprod3920101?sku=2602835",
+        "file": "https://media.ulta.com/i/ulta/2602835",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for the 3.4 oz Eau de Parfum: the refillable blue star bottle.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/mugler-angel",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "mugler-a-men",
+      "name": "A*Men",
+      "brand": "Mugler",
+      "concentration": "Eau de Toilette",
+      "family": "gourmand",
+      "secondary_family": "amber",
+      "marketed_for": "men",
+      "marketed_for_note": "Mugler lists it among its men’s fragrances.",
+      "classification": "Mugler calls it an amber gourmand built on coffee and patchouli. Both families map onto ScentMatch’s six; toasted coffee and bourbon vanilla are edible accords and lead its character, so Gourmand; secondary family Amber. Read through search-engine copies of Mugler’s pages, as its site refuses automated visits.",
+      "key_notes": [
+        "lavender",
+        "coffee",
+        "patchouli",
+        "bourbon vanilla"
+      ],
+      "description": "Lavender over toasted arabica coffee, on patchouli and bourbon vanilla.",
+      "official_url": "https://www.mugler.com/fragrance/mens-fragrances/a-men/a-men-eau-de-toilette/M020101024.html",
+      "sources": [
+        "https://www.mugler.com/fragrance/mens-fragrances/a-men/a-men-eau-de-toilette/M020101024.html"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "LOOKFANTASTIC",
+        "source": "https://www.lookfantastic.com/p/mugler-a-men-eau-de-toilette-rubber-natural-spray-refillable-100ml/12737259/",
+        "file": "https://static.thcdn.com/productimg/original/12737259-8474913533839756.jpg",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From LOOKFANTASTIC’s page for the 100 ml Eau de Toilette in its rubber flask: the black flask with the blue star.",
+        "modified": "Placed on a 4:5 frame of its own background, background levelled to white, resized.",
+        "base": "/images/fragrances/mugler-a-men",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    },
+    {
+      "id": "burberry-goddess",
+      "name": "Goddess",
+      "brand": "Burberry",
+      "concentration": "Eau de Parfum",
+      "family": "gourmand",
+      "secondary_family": "floral",
+      "marketed_for": "women",
+      "marketed_for_note": "Burberry titles it ‘Eau de Parfum for Women’ and tags it Women.",
+      "classification": "Burberry calls Goddess ‘a unique gourmand fragrance’, so Gourmand; secondary family Floral, from lavender.",
+      "key_notes": [
+        "vanilla",
+        "lavender"
+      ],
+      "description": "A gourmand led by a powerful trio of vanillas and enriched with luminous lavender; Burberry’s first refillable perfume.",
+      "official_url": "https://us.burberry.com/burberry-goddess-eau-de-parfum-for-women-100ml-p40835981",
+      "sources": [
+        "https://us.burberry.com/burberry-goddess-eau-de-parfum-for-women-100ml-p40835981"
+      ],
+      "image": {
+        "kind": "official",
+        "credit": "Burberry",
+        "source": "https://us.burberry.com/burberry-goddess-eau-de-parfum-for-women-100ml-p40835981",
+        "file": "https://assets.burberry.com/is/image/Burberryltd/69BD3315-EAFC-4CCB-9DA0-81C0D1F2D33D",
+        "license": "© Burberry. No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "Burberry’s photograph of the 100 ml bottle: the gold medallion on the glass reads ‘Burberry Goddess’.",
+        "modified": "Cut to the photograph’s grey studio panel, placed on a 4:5 frame, background levelled to white (its cast shadow kept), resized.",
+        "base": "/images/fragrances/burberry-goddess",
+        "width": 800,
+        "height": 1000,
+        "background": "#ffffff",
+        "cut": [
+          111,
+          0,
+          1889,
+          2000
+        ],
+        "box": [
+          556,
+          428,
+          1228,
+          1420
+        ]
+      }
+    },
+    {
+      "id": "rabanne-1-million-lucky",
+      "name": "1 Million Lucky",
+      "brand": "Rabanne",
+      "concentration": "Eau de Toilette",
+      "family": "gourmand",
+      "secondary_family": "woody",
+      "marketed_for": "men",
+      "marketed_for_note": "Rabanne files it in its men’s 1 Million line.",
+      "classification": "Judgement call on the dominant character: Rabanne describes plum and grapefruit over a hazelnut and honey heart and a woody amber base (Ulta, quoting it, gives the family as green woody). The hazelnut and honey heart is the dominant impression, so Gourmand; secondary family Woody, from cedarwood and the woody base.",
+      "key_notes": [
+        "plum",
+        "grapefruit",
+        "hazelnut",
+        "honey",
+        "cedarwood",
+        "patchouli"
+      ],
+      "description": "A lighter 1 Million: plum and grapefruit, a hazelnut and honey heart, on cedarwood and patchouli.",
+      "official_url": "https://www.rabanne.com/ww/en/fragrance/c/frag-men-onemillion?id=one_million_lucky",
+      "sources": [
+        "https://www.rabanne.com/ww/en/fragrance/c/frag-men-onemillion?id=one_million_lucky",
+        "https://www.ulta.com/p/1-million-lucky-eau-de-toilette-xlsImpprod18151073?sku=2528697"
+      ],
+      "image": {
+        "kind": "retailer",
+        "credit": "Ulta Beauty",
+        "source": "https://www.ulta.com/p/1-million-lucky-eau-de-toilette-xlsImpprod18151073?sku=2528697",
+        "file": "https://media.ulta.com/i/ulta/2528697",
+        "license": "© its owner (the maker or the retailer). No reuse licence has been granted; shown for this non-commercial academic project.",
+        "license_url": null,
+        "verified": "From Ulta’s page for 1 Million Lucky Eau de Toilette: the gold ingot bottle reads ‘1 Million Lucky’ and ‘paco rabanne’.",
+        "modified": "Transparent background flattened to white, placed on a 4:5 frame, resized.",
+        "base": "/images/fragrances/rabanne-1-million-lucky",
+        "width": 1200,
+        "height": 1500,
+        "background": "#ffffff"
+      }
+    }
+  ]
+}

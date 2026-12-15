@@ -1,0 +1,196 @@
+- generic [ref=f17e2]:
+  - link "Skip to content" [ref=f17e3] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f17e4]:
+    - banner [ref=f17e5]:
+      - generic [ref=f17e6]:
+        - link "ScentMatch, home" [ref=f17e7] [cursor=pointer]:
+          - /url: "#/"
+          - text: ScentMatch
+        - generic [ref=f17e8]:
+          - button "Take the quiz" [ref=f17e9] [cursor=pointer]
+          - button "Menu" [ref=f17e10] [cursor=pointer]
+    - main [ref=f17e13]:
+      - region [ref=f17e14]:
+        - generic [ref=f17e16]:
+          - heading "The scent of what you already love." [level=1] [ref=f17e17]
+          - paragraph [ref=f17e18]: Twelve questions about evenings, desserts, weather and colour. No perfume vocabulary. Then your profile across six fragrance families, and real fragrances to discover.
+          - generic [ref=f17e19]:
+            - button "Begin the quiz" [ref=f17e20] [cursor=pointer]
+            - link "Explore the six families" [ref=f17e23] [cursor=pointer]:
+              - /url: "#families"
+      - region [ref=f17e24]:
+        - heading "The six fragrance families" [level=2] [ref=f17e25]
+        - article [ref=f17e26]:
+          - generic [ref=f17e27]:
+            - heading "Fresh/Citrus" [level=3] [ref=f17e28]
+            - paragraph [ref=f17e30]: Bright, zesty and clean.
+            - paragraph [ref=f17e31]: "The sparkle of peel: bergamot, lemon and grapefruit, often lifted with green herbs. Scents that feel like opening a window."
+            - paragraph [ref=f17e32]:
+              - generic [ref=f17e33]: Think of
+              - generic [ref=f17e34]: Bergamot · Lemon · Grapefruit · Neroli
+            - link "Fresh/Citrus fragrances" [ref=f17e35] [cursor=pointer]:
+              - /url: "#/catalogue/fresh_citrus"
+            - paragraph [ref=f17e38]:
+              - generic [ref=f17e39]:
+                - generic [ref=f17e40]: Plate 01 / 06
+                - text: A lemon, a lime and a cut half on wet slate under citrus leaves, in dappled light.
+              - generic [ref=f17e41]: "3D illustration, not a fragrance. Lemon and Lime 01 photoscans: Poly Haven, CC0. Leaves, cut face and dew modelled for ScentMatch."
+        - article [ref=f17e42]:
+          - generic [ref=f17e43]:
+            - heading "Aquatic" [level=3] [ref=f17e44]
+            - paragraph [ref=f17e46]: Airy, watery and open.
+            - paragraph [ref=f17e47]: Sea air, rain and cool water. Transparent and mineral, more about an atmosphere than any single ingredient.
+            - paragraph [ref=f17e48]:
+              - generic [ref=f17e49]: Think of
+              - generic [ref=f17e50]: Sea air · Rain · Salt · Lotus
+            - link "Aquatic fragrances" [ref=f17e51] [cursor=pointer]:
+              - /url: "#/catalogue/aquatic"
+            - paragraph [ref=f17e54]:
+              - generic [ref=f17e55]:
+                - generic [ref=f17e56]: Plate 02 / 06
+                - text: "Under a clear river: stones on a bed of pebbles, caustics, light from the surface."
+              - generic [ref=f17e57]: "3D illustration, not a fragrance. Large Pebbles texture: Poly Haven, CC0. Stones, water and light modelled for ScentMatch."
+        - article [ref=f17e58]:
+          - generic [ref=f17e59]:
+            - heading "Floral" [level=3] [ref=f17e60]
+            - paragraph [ref=f17e62]: Petals and blossom, soft or heady.
+            - paragraph [ref=f17e63]: "From fresh-cut stems to rich, heady blooms: rose, jasmine, tuberose and orange blossom."
+            - paragraph [ref=f17e64]:
+              - generic [ref=f17e65]: Think of
+              - generic [ref=f17e66]: Rose · Jasmine · Tuberose · Orange blossom
+            - link "Floral fragrances" [ref=f17e67] [cursor=pointer]:
+              - /url: "#/catalogue/floral"
+            - paragraph [ref=f17e70]:
+              - generic [ref=f17e71]:
+                - generic [ref=f17e72]: Plate 03 / 06
+                - text: A single rose resting on still, dark water.
+              - generic [ref=f17e73]: 3D illustration, not a fragrance. Modelled for ScentMatch.
+        - article [ref=f17e74]:
+          - generic [ref=f17e75]:
+            - heading "Woody" [level=3] [ref=f17e76]
+            - paragraph [ref=f17e78]: Dry, earthy and grounded.
+            - paragraph [ref=f17e79]: "Cedar, sandalwood and vetiver: the warmth of polished wood and the cool of a forest floor."
+            - paragraph [ref=f17e80]:
+              - generic [ref=f17e81]: Think of
+              - generic [ref=f17e82]: Cedar · Sandalwood · Vetiver · Moss
+            - link "Woody fragrances" [ref=f17e83] [cursor=pointer]:
+              - /url: "#/catalogue/woody"
+            - paragraph [ref=f17e86]:
+              - generic [ref=f17e87]:
+                - generic [ref=f17e88]: Plate 04 / 06
+                - text: A section of cedar log, split wood, shavings and a bead of resin on walnut.
+              - generic [ref=f17e89]: "3D illustration, not a fragrance. TreeEnd003 and Wood063 textures: ambientCG, CC0. Japanese Cedar Bark and Black Walnut Veneer 02 textures: Poly Haven, CC0. Modelled for ScentMatch."
+        - article [ref=f17e90]:
+          - generic [ref=f17e91]:
+            - heading "Amber" [level=3] [ref=f17e92]
+            - paragraph [ref=f17e94]: Warm, resinous and glowing.
+            - paragraph [ref=f17e95]: Resins, spices and incense with a golden, enveloping warmth that settles close to the skin.
+            - paragraph [ref=f17e96]:
+              - generic [ref=f17e97]: Think of
+              - generic [ref=f17e98]: Resin · Incense · Spice · Myrrh
+            - link "Amber fragrances" [ref=f17e99] [cursor=pointer]:
+              - /url: "#/catalogue/amber"
+            - paragraph [ref=f17e102]:
+              - generic [ref=f17e103]:
+                - generic [ref=f17e104]: Plate 05 / 06
+                - text: Raw amber chipped to clear facets, lit from behind, inclusions held in the resin.
+              - generic [ref=f17e105]: 3D illustration, not a fragrance. Modelled for ScentMatch.
+        - article [ref=f17e106]:
+          - generic [ref=f17e107]:
+            - heading "Gourmand" [level=3] [ref=f17e108]
+            - paragraph [ref=f17e110]: Sweet, edible and comforting.
+            - paragraph [ref=f17e111]: "Vanilla, cacao, coffee and caramel: notes you could almost taste, cosy and close."
+            - paragraph [ref=f17e112]:
+              - generic [ref=f17e113]: Think of
+              - generic [ref=f17e114]: Vanilla · Cacao · Coffee · Caramel
+            - link "Gourmand fragrances" [ref=f17e115] [cursor=pointer]:
+              - /url: "#/catalogue/gourmand"
+            - paragraph [ref=f17e118]:
+              - generic [ref=f17e119]:
+                - generic [ref=f17e120]: Plate 06 / 06
+                - text: Dark chocolate, vanilla pods, cocoa and coffee beans, caramel.
+              - generic [ref=f17e121]: "3D illustration, not a fragrance. Scratches003, SurfaceImperfections013 and Fingerprints001 textures: ambientCG, CC0. Modelled for ScentMatch."
+      - region [ref=f17e122]:
+        - generic [ref=f17e123]:
+          - heading "How ScentMatch works" [level=2] [ref=f17e124]
+          - list [ref=f17e125]:
+            - listitem [ref=f17e126]:
+              - heading "01 Twelve everyday questions." [level=3] [ref=f17e133]
+              - paragraph [ref=f17e134]: An evening, a dessert, the weather, a colour. Every answer is pictured, and none of them needs a perfume word.
+            - listitem [ref=f17e135]:
+              - generic [ref=f17e137]:
+                - generic [ref=f17e138]: Hot coffee or chai
+                - list [ref=f17e148]:
+                  - listitem [ref=f17e149]: Fresh/Citrus
+                  - listitem [ref=f17e150]: Aquatic
+                  - listitem [ref=f17e151]: Floral
+                  - listitem [ref=f17e152]: Woody
+                  - listitem [ref=f17e153]: Amber
+                  - listitem [ref=f17e154]: Gourmand
+              - heading "02 Each answer nudges six families." [level=3] [ref=f17e155]
+              - paragraph [ref=f17e156]: ScentMatch learned those nudges from 86 real survey responses, by comparing what people chose with the scents they like most. Twenty more are held back, unseen, to test it fairly.
+            - listitem [ref=f17e157]:
+              - generic [aria-hidden] [ref=f17e160]:
+                - generic [ref=f17e195]:
+                  - generic [ref=f17e196]: "01"
+                  - generic [ref=f17e197]: Fresh/Citrus
+                - generic [ref=f17e198]:
+                  - generic [ref=f17e199]: "02"
+                  - generic [ref=f17e200]: Aquatic
+                - generic [ref=f17e201]:
+                  - generic [ref=f17e202]: "03"
+                  - generic [ref=f17e203]: Floral
+                - generic [ref=f17e204]:
+                  - generic [ref=f17e205]: "04"
+                  - generic [ref=f17e206]: Woody
+                - generic [ref=f17e207]:
+                  - generic [ref=f17e208]: "05"
+                  - generic [ref=f17e209]: Amber
+                - generic [ref=f17e210]:
+                  - generic [ref=f17e211]: "06"
+                  - generic [ref=f17e212]: Gourmand
+              - heading "03 Your profile, drawn as a rose." [level=3] [ref=f17e213]
+              - paragraph [ref=f17e214]: All six families in a fixed order. Each wedge’s area shows its share of your estimated profile, and you see the answers that shaped it.
+            - listitem [ref=f17e215]:
+              - heading "04 Then, real fragrances." [level=3] [ref=f17e218]
+              - paragraph [ref=f17e219]: One to start with and up to three more from your strongest families, each a real fragrance with its sources listed. Chosen by family, not predicted.
+          - link "The method, honestly" [ref=f17e220] [cursor=pointer]:
+            - /url: "#/about"
+      - region [ref=f17e223]:
+        - generic [ref=f17e224]:
+          - heading "Find where you sit among six families." [level=2] [ref=f17e225]
+          - generic [ref=f17e226]:
+            - paragraph [ref=f17e227]: Twelve questions. Nothing is stored. Real fragrances at the end.
+            - button "Begin the quiz" [ref=f17e228] [cursor=pointer]
+    - contentinfo [ref=f17e231]:
+      - generic [ref=f17e232]:
+        - generic [ref=f17e233]:
+          - paragraph [ref=f17e234]: ScentMatch
+          - generic [ref=f17e235]:
+            - generic [ref=f17e236]:
+              - heading "Explore" [level=2] [ref=f17e237]
+              - list [ref=f17e238]:
+                - listitem [ref=f17e239]:
+                  - link "The six families" [ref=f17e240] [cursor=pointer]:
+                    - /url: "#families"
+                - listitem [ref=f17e241]:
+                  - link "How it works" [ref=f17e242] [cursor=pointer]:
+                    - /url: "#how"
+                - listitem [ref=f17e243]:
+                  - link "The catalogue" [ref=f17e244] [cursor=pointer]:
+                    - /url: "#/catalogue"
+                - listitem [ref=f17e245]:
+                  - button "Take the quiz" [ref=f17e246] [cursor=pointer]
+            - generic [ref=f17e247]:
+              - heading "About" [level=2] [ref=f17e248]
+              - list [ref=f17e249]:
+                - listitem [ref=f17e250]:
+                  - link "The method, honestly" [ref=f17e251] [cursor=pointer]:
+                    - /url: "#/about"
+                - listitem [ref=f17e252]:
+                  - link "Credits" [ref=f17e253] [cursor=pointer]:
+                    - /url: "#/credits"
+        - generic [ref=f17e254]:
+          - paragraph [ref=f17e255]: ScentMatch is an academic project. Its model learned from 86 real survey responses and estimates a fragrance-family profile; it does not predict whether you will like a particular perfume.
+          - paragraph [ref=f17e256]: "Fragrances are marketed by their makers, not by ScentMatch; each photograph is credited on its fragrance’s page. The bottle and the six family worlds are 3D illustrations; their sources and licences are on the credits page. Typeface: General Sans by Indian Type Foundry."

@@ -1,0 +1,297 @@
+/* The consultation: one question, four pictured answers (DESIGN.md → Layout → Quiz). Tokens from tokens.css. */
+
+.quiz { display: flex; flex-direction: column; min-height: 100svh; }
+
+/* ---------- top bar: wordmark, progress, exit ---------- */
+.quiz-top {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s6);
+  min-height: calc(var(--header-h) + env(safe-area-inset-top));
+  padding-top: env(safe-area-inset-top);
+}
+.quiz-progress { display: flex; align-items: center; gap: var(--s4); justify-self: center; width: min(100%, 440px); }
+.quiz-progress .t-label { flex: none; }
+.ticks { display: grid; flex: 1; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 4px; }
+.ticks li { position: relative; height: 2px; overflow: hidden; background: var(--rule-lit); border-radius: 2px; }
+.ticks li::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--ivory);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--duration-slow) var(--ease-smooth-out), background-color var(--duration-quick) var(--ease-color);
+}
+.ticks .done::after { transform: scaleX(1); }
+.ticks .current::after { transform: scaleX(1); background: var(--champagne); }
+.quiz-exit { justify-self: end; justify-content: center; min-width: 44px; }
+@media (max-width: 639px) {
+  .quiz-top { grid-template-columns: auto auto; row-gap: 0; }
+  .quiz-progress { grid-column: 1 / -1; grid-row: 2; width: 100%; padding-bottom: var(--s3); }
+}
+
+/* ---------- question and answers ---------- */
+.quiz-body { flex: 1; display: grid; align-content: start; gap: var(--s8); padding-top: var(--s8); padding-bottom: var(--s8); }
+.question-title { max-width: 22ch; font-size: clamp(1.875rem, 1.2rem + 2.4vw, 3.25rem); line-height: 1.04; }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); }
+
+.tile { position: relative; display: grid; gap: var(--s3); align-content: start; cursor: pointer; user-select: none; }
+.tile input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.tile-visual {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--chocolate);
+  outline: 1px solid transparent;
+  outline-offset: 4px;
+  transition: outline-color var(--duration-quick) var(--ease-color), opacity var(--duration-fast) var(--ease-color), transform var(--duration-press) ease-out;
+}
+.tile-photo { position: absolute; inset: 0; }
+.tile-photo img { transition: transform var(--duration-very-slow) var(--ease-smooth-out); }
+.tile-drawn { position: absolute; inset: 0; display: grid; place-items: center; }
+.tile-drawn svg { width: 62%; height: 62%; overflow: visible; fill: none; stroke: var(--ivory); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.tile-drawn svg .fill { fill: var(--chocolate); }
+.tile-drawn svg .fill.solid { fill: var(--ivory); stroke: none; }
+.tile-drawn.swatch { grid-template-columns: 5fr 3fr 2fr; place-items: stretch; }
+.swatch i:nth-child(1) { background: var(--c1); }
+.swatch i:nth-child(2) { background: var(--c2); }
+.swatch i:nth-child(3) { background: var(--c3); }
+.swatch-cool { --c1: var(--swatch-cool-1); --c2: var(--swatch-cool-2); --c3: var(--swatch-cool-3); }
+.swatch-earth { --c1: var(--swatch-earth-1); --c2: var(--swatch-earth-2); --c3: var(--swatch-earth-3); }
+.swatch-warm { --c1: var(--swatch-warm-1); --c2: var(--swatch-warm-2); --c3: var(--swatch-warm-3); }
+.swatch-soft { --c1: var(--swatch-soft-1); --c2: var(--swatch-soft-2); --c3: var(--swatch-soft-3); }
+
+.tile-check {
+  position: absolute;
+  top: var(--s3);
+  right: var(--s3);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--espresso);
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity var(--duration-quick) var(--ease-out), transform var(--duration-fast) var(--ease-smooth-out);
+}
+.tile-check .icon { width: 16px; height: 16px; stroke-width: 2; }
+
+.tile-caption { display: flex; align-items: baseline; gap: var(--s3); font-size: 0.9375rem; line-height: 1.35; transition: color var(--duration-quick) var(--ease-color); }
+.tile-letter { flex: none; width: 1.2em; color: var(--text-mute); font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.tile-text { min-width: 0; overflow-wrap: break-word; }
+
+/* Selected: a champagne frame, a gold check, the picture leans in; the others step back. */
+.tile:has(input:checked) .tile-visual { outline: 2px solid var(--champagne); }
+.tile:has(input:checked) .tile-check { opacity: 1; transform: none; }
+.tile:has(input:checked) .tile-photo img { transform: scale(1.05); }
+.tile:has(input:checked) .tile-caption { color: var(--champagne); }
+.tile:has(input:checked) .tile-letter { color: var(--champagne); }
+.tiles:has(input:checked) .tile:not(:has(input:checked)) .tile-visual { opacity: 0.55; }
+.tile:active .tile-visual { transform: scale(0.98); }
+.tile:has(input:focus-visible) .tile-visual { outline: 2px solid var(--champagne); box-shadow: 0 0 0 6px var(--espresso), 0 0 0 8px var(--champagne); }
+@media (hover: hover) and (pointer: fine) {
+  .tile:hover .tile-visual { outline-color: var(--rule-strong); opacity: 1; }
+  .tile:hover .tile-photo img { transform: scale(1.04); }
+}
+.q-answers .field-error { margin-top: var(--s4); }
+
+/* ---------- before the questions: which fragrances to discover ---------- */
+/* Three campaign plates (DESIGN.md → Layout → Quiz → The collection step). Each is its collection's still life in two
+   lights; choosing one brings its key light up and pushes in, the others fall back into shadow. Phones: wide bands. */
+.q-lead { margin-top: var(--s4); max-width: 40ch; }
+.quiz-body.is-collection { gap: var(--s6); }
+.plates { display: grid; gap: 2px; margin-inline: calc(var(--pad) * -1); }
+.plate { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(8.75rem, 19svh, 11rem); overflow: hidden; background: var(--night); cursor: pointer; user-select: none; }
+.plate input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.plate-media { position: absolute; inset: 0; z-index: -1; transition: filter var(--duration-very-slow) var(--ease-out); }
+.plate-frame { position: absolute; inset: 0; transition: opacity var(--duration-very-slow) var(--ease-out), transform var(--duration-cinematic) var(--ease-cinematic); }
+.plate-frame img { object-position: 100% 55%; }
+.plate-frame.is-lit { opacity: 0; }
+.plate-text { display: grid; gap: var(--s2); max-width: 54%; padding: var(--s4) var(--pad); }
+/* A champagne hairline draws in above the chosen name. */
+.plate-text::before { content: ''; width: var(--s8); height: 1px; margin-bottom: var(--s1); background: var(--champagne); transform: scaleX(0); transform-origin: left; transition: transform var(--duration-very-slow) var(--ease-smooth-out); }
+.plate-name { display: grid; font-weight: 300; font-size: clamp(1.625rem, 1.15rem + 2.2vw, 2.25rem); line-height: 1; letter-spacing: -0.03em; color: var(--ivory); text-wrap: balance; }
+.plate-name > span { transition: color var(--duration-quick) var(--ease-color); }
+.plate-name .soft { color: var(--ivory-soft); }
+.plate-note { color: var(--ivory-soft); font-size: var(--fs-caption); line-height: 1.5; }
+.plate-count { color: var(--ivory-soft); font-size: var(--fs-label); font-weight: 500; line-height: 1.2; letter-spacing: 0.14em; text-transform: uppercase; }
+.plate-count .num { color: var(--ivory); }
+/* "Chosen": the words beside the light, shared by the plates and the chapters (never a disc or a frame). */
+.chosen-tag { display: inline-flex; align-items: center; gap: var(--s2); color: var(--champagne); font-size: var(--fs-label); font-weight: 500; line-height: 1.2; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; opacity: 0; transform: translateY(calc(var(--distance-micro) * -1)); transition: opacity var(--duration-fast) var(--ease-out), transform var(--duration-slow) var(--ease-smooth-out); }
+.chosen-tag .icon { width: 14px; height: 14px; stroke-width: 2; }
+:is(.plate, .row, .line-tile):has(input:checked) .chosen-tag { opacity: 1; transform: none; }
+.plate .chosen-tag { position: absolute; top: var(--s4); right: var(--pad); }
+
+.plate:has(input:checked) .plate-frame.is-lit { opacity: 1; }
+.plate:has(input:checked) .plate-frame { transform: scale(1.04); }
+.plate:has(input:checked) .plate-text::before { transform: scaleX(1); }
+.plate:has(input:checked) .plate-name > span:not(.soft) { color: var(--champagne); }
+.plates[data-chosen] .plate:not(:has(input:checked)) .plate-media { filter: brightness(0.5) saturate(0.85); }
+.plate:has(input:focus-visible) { outline: 2px solid var(--champagne); outline-offset: -6px; }
+@media (hover: hover) and (pointer: fine) {
+  .plate:hover .plate-frame.is-lit { opacity: 0.5; }
+  .plate:hover:has(input:checked) .plate-frame.is-lit { opacity: 1; }
+  .plates[data-chosen] .plate:hover .plate-media { filter: none; }
+}
+.quiz-notes { display: grid; gap: var(--s4); align-content: start; }
+
+/* Three tall plates side by side; Everything, the whole collection, a little wider. */
+@media (min-width: 760px) {
+  .plates { grid-template-columns: 1fr 1fr 1.22fr; gap: 3px; }
+  .plate { align-items: end; min-height: clamp(26rem, 58svh, 40rem); }
+  .plate-frame img { object-position: 50% 42%; }
+  .plate-text { max-width: none; padding: var(--s6); }
+  .plate .chosen-tag { top: var(--s6); left: var(--s6); right: auto; }
+}
+/* Wide windows: the question holds a left column; the plates fill the height and run off the right edge. */
+@media (min-width: 1100px) {
+  .quiz-body.is-collection { grid-template-columns: minmax(18rem, 0.9fr) minmax(0, 2.4fr); grid-template-rows: auto 1fr; column-gap: var(--s12); align-content: stretch; padding-bottom: 0; }
+  .is-collection .q-text { grid-column: 1; grid-row: 1; }
+  .is-collection .quiz-notes { grid-column: 1; grid-row: 2; align-self: end; padding-bottom: var(--s8); }
+  .is-collection .q-answers { grid-column: 2; grid-row: 1 / -1; align-self: stretch; display: grid; margin-right: calc(var(--pad) * -1); }
+  .is-collection .plates { margin-inline: 0; height: 100%; }
+  .plate { min-height: max(30rem, calc(100svh - var(--header-h) - 76px - var(--s12))); }
+  .is-collection .q-answers .field-error { margin: var(--s4) var(--pad) var(--s4) 0; }
+}
+
+/* ---------- the art-directed questions (DESIGN.md → Layout → Quiz → Chapters) ---------- */
+/* One rendered set per question; each answer is a change of its light. The stage crossfades between the set at rest,
+   the answer under the pointer and the chosen answer. */
+.stage { position: relative; overflow: hidden; background: var(--night); margin-inline: calc(var(--pad) * -1); aspect-ratio: 4 / 3; max-height: 42svh; }
+.stage-frame { position: absolute; inset: 0; opacity: 0; transform: scale(1.025); transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-cinematic) var(--ease-cinematic); }
+.stage-frame.is-on { opacity: 1; transform: none; }
+.is-chapter .quiz-notes { max-width: 52ch; }
+.is-chapter .q-answers .field-error { margin-top: var(--s4); }
+@media (min-width: 960px) { .quiz-body.is-chapter { gap: var(--s8); padding-top: var(--s8); } }
+
+/* Q7, the room: the answers as a list, each with a sliver of its own light. */
+.rows { display: grid; border-top: 1px solid var(--rule-lit); }
+.row { position: relative; display: grid; grid-template-columns: 3.5rem 1.2em minmax(0, 1fr) auto; align-items: center; gap: var(--s4); min-height: 76px; padding-block: var(--s3); border-bottom: 1px solid var(--rule-lit); cursor: pointer; user-select: none; }
+.row input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.row-thumb { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: var(--night); transition: opacity var(--duration-fast) var(--ease-color); }
+/* The chosen row: a champagne hairline draws along its foot, as above a chosen plate's name. */
+.row::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--champagne); transform: scaleX(0); transform-origin: left; transition: transform var(--duration-very-slow) var(--ease-smooth-out); }
+.row:has(input:checked)::after { transform: scaleX(1); }
+.row-thumb .photo { width: 100%; height: 100%; }
+.row-thumb img { object-position: 64% 60%; }
+.row-text { min-width: 0; font-size: 1rem; line-height: 1.35; overflow-wrap: break-word; transition: color var(--duration-quick) var(--ease-color); }
+.row:has(input:checked) :is(.row-text, .tile-letter) { color: var(--champagne); }
+.rows:has(input:checked) .row:not(:has(input:checked)) .row-thumb { opacity: 0.55; }
+.row:has(input:focus-visible) { outline: 2px solid var(--champagne); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .row:hover .row-thumb { opacity: 1; } .row:hover .row-text { color: var(--ivory); } }
+@media (min-width: 960px) {
+  .quiz-body.is-room { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-rows: auto 1fr; column-gap: var(--s16); align-content: stretch; }
+  .is-room .q-text { grid-column: 1; grid-row: 1; }
+  .is-room .q-answers { grid-column: 1; grid-row: 2; align-self: start; }
+  /* The museum label sits on the room's dark ceiling, as the homepage sets its labels on a world's dark side. */
+  .is-room .quiz-notes { grid-column: 2; grid-row: 1; z-index: 1; align-self: start; justify-self: end; max-width: 34ch; margin: var(--s6) var(--s6) 0 0; }
+  .is-room .stage { grid-column: 2; grid-row: 1 / -1; margin: 0 calc(var(--pad) * -1) 0 0; aspect-ratio: auto; max-height: none; min-height: 32rem; }
+  .row-text { font-size: 1.0625rem; }
+}
+
+/* Q9, the reach: a gauge. Phones read it down the page; wider screens across, under the wide frame. */
+.gauge { position: relative; display: grid; padding-left: 2rem; }
+.gauge-track { position: absolute; left: calc(0.5rem - 0.5px); top: 32px; bottom: 32px; width: 1px; background: var(--rule-lit); }
+.gauge-fill { position: absolute; inset: 0; background: var(--gold); transform: scaleY(max(0, calc(var(--at) / 3))); transform-origin: top; transition: transform var(--duration-very-slow) var(--ease-smooth-out); }
+.stop { position: relative; display: grid; grid-template-columns: 1rem minmax(0, 1fr); align-items: center; gap: var(--s4); min-height: 64px; margin-left: -2rem; cursor: pointer; user-select: none; }
+.stop input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.stop-dot { position: relative; z-index: 1; justify-self: center; width: 0.875rem; height: 0.875rem; border: 1px solid var(--rule-strong); border-radius: 50%; background: var(--night); transition: background-color var(--duration-quick) var(--ease-color), border-color var(--duration-quick) var(--ease-color), transform var(--duration-fast) var(--ease-smooth-out); }
+.stop.is-passed .stop-dot { border-color: var(--gold); background: var(--gold); transform: scale(0.6); }
+.stop-text { display: block; font-size: 1rem; line-height: 1.35; transition: color var(--duration-quick) var(--ease-color); }
+.stop:has(input:checked) .stop-dot { border-color: var(--champagne); background: var(--champagne); transform: scale(1.3); }
+.stop:has(input:checked) :is(.stop-text, .tile-letter) { color: var(--champagne); }
+.stop:has(input:focus-visible) .stop-text { outline: 2px solid var(--champagne); outline-offset: 6px; }
+@media (hover: hover) and (pointer: fine) { .stop:hover .stop-dot { border-color: var(--ivory-soft); } }
+/* Tablets: the wide frame at its own proportion (never cropped), the gauge across beneath it. */
+@media (min-width: 760px) and (max-width: 959px) {
+  .is-reach .stage { margin-inline: 0; aspect-ratio: 1600 / 690; max-height: none; }
+  .gauge { grid-template-columns: repeat(4, minmax(0, 1fr)); padding-left: 0; }
+  .gauge-track { left: 12.5%; right: 12.5%; top: calc(0.4375rem - 0.5px); bottom: auto; width: auto; height: 1px; }
+  .gauge-fill { transform: scaleX(max(0, calc(var(--at) / 3))); transform-origin: left; }
+  .stop { grid-template-columns: 1fr; justify-items: center; align-items: start; gap: var(--s4); min-height: 0; margin-left: 0; padding: 0 var(--s3) var(--s2); text-align: center; }
+  .stop-text { max-width: 22ch; }
+}
+/* Wide screens: the frame uncropped on the left, the gauge running down beside it, the label beneath the gauge. */
+@media (min-width: 960px) {
+  .quiz-body.is-reach { grid-template-columns: minmax(0, 2.2fr) minmax(15rem, 1fr); grid-template-rows: auto auto 1fr; column-gap: var(--s12); align-content: start; }
+  .is-reach .q-text { grid-column: 1 / -1; grid-row: 1; }
+  .is-reach .stage { grid-column: 1; grid-row: 2 / span 2; margin-inline: 0; aspect-ratio: 1600 / 690; max-height: none; align-self: start; }
+  .is-reach .q-answers { grid-column: 2; grid-row: 2; align-self: start; }
+  .is-reach .quiz-notes { grid-column: 2; grid-row: 3; align-self: end; }
+  .stop-text { font-size: 1.0625rem; }
+}
+
+/* Q12, the line: four frames of one ledge, joined edge to edge; the chosen frame's own light comes up. */
+.is-line .question-title { max-width: 30ch; }
+.line { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s6) 2px; }
+/* Square frames: the ledge's dark front face is cropped away below the bottles. */
+.line-media { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: var(--night); transition: filter var(--duration-very-slow) var(--ease-out); }
+.line-frame img { object-position: 50% 50%; }
+.line-frame { position: absolute; inset: 0; transition: opacity var(--duration-very-slow) var(--ease-out); }
+.line-frame.is-lit { opacity: 0; }
+.line-tile .tile-caption { padding-right: var(--s2); }
+.line-media .chosen-tag { position: absolute; top: var(--s3); left: var(--s3); z-index: 1; }
+/* A champagne hairline draws above the chosen frame's words. */
+.line-tile .tile-caption { position: relative; }
+.line-tile .tile-caption::before { content: ''; position: absolute; left: 0; top: calc(var(--s3) * -0.5 - 1px); width: var(--s8); height: 1px; background: var(--champagne); transform: scaleX(0); transform-origin: left; transition: transform var(--duration-very-slow) var(--ease-smooth-out); }
+.line-tile:has(input:checked) .tile-caption::before { transform: scaleX(1); }
+.line-tile:has(input:checked) .line-frame.is-lit { opacity: 1; }
+.line[data-chosen] .line-tile:not(:has(input:checked)) .line-media { filter: brightness(0.62); }
+.line-tile:has(input:focus-visible) .line-media { outline: 2px solid var(--champagne); outline-offset: -4px; }
+@media (hover: hover) and (pointer: fine) {
+  .line-tile:hover .line-frame.is-lit { opacity: 0.45; }
+  .line-tile:hover:has(input:checked) .line-frame.is-lit { opacity: 1; }
+  .line[data-chosen] .line-tile:hover .line-media { filter: none; }
+}
+@media (min-width: 1200px) {
+  .quiz-body.is-line { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s12); }
+  .is-line .q-text { grid-column: 1; grid-row: 1; }
+  .is-line .q-answers { grid-column: 1 / -1; grid-row: 2; }
+  .is-line .quiz-notes { grid-column: 2; grid-row: 1; align-self: end; max-width: 34ch; }
+}
+@media (min-width: 960px), (min-width: 760px) and (orientation: landscape) {
+  .line { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0; }
+  .line-media { max-height: 42svh; width: 100%; }
+}
+
+/* ---------- navigation ---------- */
+.quiz-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  background: var(--ground-bar);
+  border-top: 1px solid var(--rule);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.quiz-nav-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 76px; }
+.quiz-nav .btn-primary { min-width: 200px; justify-content: space-between; }
+@media (max-width: 639px) { .quiz-nav .btn-primary { flex: 1; max-width: 240px; min-width: 0; } }
+@media (max-width: 959px) { html:has(.quiz) { scroll-padding-bottom: 96px; } }
+
+/* Portrait tablets keep two by two, a little wider than tall; landscape windows set all four in a row. */
+@media (min-width: 640px) and (orientation: portrait) { .tiles { gap: var(--s6) var(--s4); } .tile-visual { aspect-ratio: 5 / 4; } }
+@media (min-width: 960px), (min-width: 760px) and (orientation: landscape) {
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); }
+  .tile-visual { aspect-ratio: 4 / 5; max-height: 46svh; width: 100%; }
+}
+@media (min-width: 960px) {
+  .quiz-body { gap: var(--s12); padding-top: var(--s12); }
+  .tile-caption { font-size: 1rem; }
+}
+/* Short desktop windows: every answer's words stay above the sticky bar. */
+@media (min-width: 960px) and (max-height: 860px) {
+  .quiz-body { gap: var(--s8); padding-top: var(--s8); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticks li::after, .tile-check { transition-property: opacity, background-color; }
+  .tile:has(input:checked) .tile-photo img, .tile:hover .tile-photo img { transform: none; }
+  /* The light still changes (a short crossfade); nothing pushes in or travels. */
+  .plate:has(input:checked) .plate-frame, .stage-frame { transform: none; }
+  .gauge-fill { transition-duration: var(--duration-quick); }
+}

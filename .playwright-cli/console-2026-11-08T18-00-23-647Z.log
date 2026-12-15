@@ -1,0 +1,41 @@
+[     872ms] [LOG] Customer Dashboard Pro: Loaded app-embed.liquid 1 @ https://vilhelmparfumerie.com/:929
+[    1040ms] [INFO] k-web-pixel-version 4 @ https://vilhelmparfumerie.com/web-pixels/strict/app/web-pixel-3334078797@3fe25e975c30cd2a9af38a04798704c0.js:0
+[    1061ms] [LOG] Checking Booking Data {id: sh-bc5194dc-F0ED-4456-BB3B-3EDBBF47D853, name: page_viewed, data: Object, type: standard, timestamp: 2026-11-08T18:00:24.612Z} @ https://vilhelmparfumerie.com/web-pixels/strict/app/web-pixel-4682481997@363f6a33e52d88c41df81d232f6396cb.js:0
+[    1084ms] [LOG] Be Yours theme (9.5.1) by RoarTheme | Learn more at https://roartheme.co @ https://vilhelmparfumerie.com/cdn/shop/t/114/assets/global.js?v=169614546135014995321792603333:11
+[    1089ms] [LOG] ✅ Found shopify-element-wrapper: JSHandle@node @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:70
+[    1090ms] [LOG] 🗑 Dialog removed @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:76
+[    1090ms] [LOG] 🔗 Button link updated @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:89
+[    1090ms] [LOG] ✅ Found shopify-element-wrapper: JSHandle@node @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:70
+[    1090ms] [LOG] ✅ Found shopify-element-wrapper: JSHandle@node @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:70
+[    1090ms] [LOG] 🗑 Dialog removed @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:76
+[    1090ms] [LOG] 🔗 Button link updated @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:89
+[    1090ms] [LOG] ✅ Found shopify-element-wrapper: JSHandle@node @ https://cdn.shopify.com/extensions/01a1b5e9-2fa1-7b24-aa6f-517af0afee06/customer-dashboard-pro-586/assets/themeConfig.js:70
+[    1101ms] [LOG] %c
+🏆 Trusted by 14,000+ Shopify merchants
+⭐ 1,500+ reviews
+💡 Drive Sales with Pre-order and Restock Alerts
+
+Learn more at:
+https://apps.shopify.com/pre-order-pro?utm_source=storefront-console&utm_medium=display&utm_campaign=console-banner&utm_content=learn-more&utm_term=vilhelmparfumerie.com font-size:14px; @ webpack:///./storefront/assets/globo.preorder.js?:139
+[    1117ms] [LOG] bootstap @ https://cdn.shopify.com/extensions/01a1ac05-1cb1-7a7e-a63c-8fdf8c5dad8b/gift-box-builder-1-514/assets/easy-bundle-min.js:0
+[    1132ms] [LOG] hasComingSoon false @ webpack:///./storefront/assets/handles/main.js?:29
+[    1211ms] [ERROR] Access to fetch at 'https://wt.omnisendlink.com/REST/inShop/v1/getSettings?shopHostname=vilhelmparfumerie.com&shopType=shopify&shopID=26919272527&responseType=json' from origin 'https://vilhelmparfumerie.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://vilhelmparfumerie.com/:0
+[    1211ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://wt.omnisendlink.com/REST/inShop/v1/getSettings?shopHostname=vilhelmparfumerie.com&shopType=shopify&shopID=26919272527&responseType=json:0
+[    1211ms] TypeError: Failed to fetch
+    at window2.fetch (https://vilhelmparfumerie.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js:1:7379)
+    at https://vilhelmparfumerie.com/cdn/wpm/b43600932w1bbca933p2f8a9c65m024fd2f2m.js:1:91852
+    at window._omnisend.t.getSettings (https://omnisnippet1.com/inshop/launcher-v2.js?v=2026-11-08T18:4:50885)
+    at window._omnisend.t.setBrandSettings (https://omnisnippet1.com/inshop/launcher-v2.js?v=2026-11-08T18:4:51324)
+    at https://omnisnippet1.com/inshop/launcher-v2.js?v=2026-11-08T18:4:51602
+    at https://omnisnippet1.com/inshop/launcher-v2.js?v=2026-11-08T18:4:51625
+[    1407ms] [WARNING] In a sandboxed environment, addEventListener may not behave as expected. @ https://vilhelmparfumerie.com/cdn/wpm/s43600932w1bbca933p2f8a9c65m024fd2f2m.js:0
+[    1460ms] [ERROR] Framing 'https://shop.app/' violates the following Content Security Policy directive: "frame-ancestors 'self' https://shop.app https://admin.shopify.com". The request has been blocked.
+ @ :0
+[    1461ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    1560ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://wekre6r5lsxxzzbnlltsbyfm6i0dcqrs.lambda-url.eu-central-1.on.aws/:0
+[    1718ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://wekre6r5lsxxzzbnlltsbyfm6i0dcqrs.lambda-url.eu-central-1.on.aws/:0
+[    2398ms] [LOG] Stories container inserted relative to: #instafeed @ https://cdn.shopify.com/proxy/21ca383326a548ef8675828ef56808299a407020163f40c1ef83ca0929bf781b/bucket.useifsapp.com/theme-files-min/js/ifs-script-tag-min.js?v=1&shop=vilhelmparfumerie.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA:3092
+[    2733ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://cdn.shopify.com/proxy/21ca383326a548ef8675828ef56808299a407020163f40c1ef83ca0929bf781b/bucket.useifsapp.com/theme-files-min/js/ifs-stories-chunk.js?v=1&shop=vilhelmparfumerie.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA:0
+[    2733ms] [ERROR] Refused to execute script from 'https://cdn.shopify.com/proxy/21ca383326a548ef8675828ef56808299a407020163f40c1ef83ca0929bf781b/bucket.useifsapp.com/theme-files-min/js/ifs-stories-chunk.js?v=1&shop=vilhelmparfumerie.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA' because its MIME type ('') is not executable, and strict MIME type checking is enabled. @ https://vilhelmparfumerie.com/:0
+[    2733ms] [ERROR] Error loading Instagram stories: Error: Unable to load widget chunk: stories
+    at K.onerror (https://cdn.shopify.com/proxy/21ca383326a548ef8675828ef56808299a407020163f40c1ef83ca0929bf781b/bucket.useifsapp.com/theme-files-min/js/ifs-script-tag-min.js?v=1&shop=vilhelmparfumerie.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA:3093:80992) @ https://cdn.shopify.com/proxy/21ca383326a548ef8675828ef56808299a407020163f40c1ef83ca0929bf781b/bucket.useifsapp.com/theme-files-min/js/ifs-script-tag-min.js?v=1&shop=vilhelmparfumerie.myshopify.com&sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA:3092

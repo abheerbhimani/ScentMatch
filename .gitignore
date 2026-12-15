@@ -11,3 +11,19 @@ data/raw/
 *Form Responses*
 *(Responses)*
 *responses_raw*
+
+# Generated from data/catalogue/fragrances.json by backend/catalogue.py
+data/scentmatch.db
+data/scentmatch.tmp
+
+# Product photographs as downloaded from makers' pages: no redistribution licence (data/catalogue/IMAGE_AUDIT.md)
+data/catalogue/photo-sources/
+
+# General Sans (ITF Free Font License): self-hosting is allowed, redistribution through public
+# repositories is not. Download it from Fontshare into frontend/public/fonts/ (see its README).
+frontend/public/fonts/*.woff2
+# Bodoni Moda is SIL OFL 1.1: redistributable, so it is committed with its licence (OFL-BodoniModa.txt).
+!frontend/public/fonts/BodoniModa-*.woff2
+
+# The stills studio's full-size PNG renders (rebuilt by frontend/scripts/stills; only the encoded images ship)
+frontend/scripts/stills/out/

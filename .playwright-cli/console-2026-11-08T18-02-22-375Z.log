@@ -1,0 +1,13 @@
+[     972ms] [INFO] k-web-pixel-version 4 @ https://ormaie.com/web-pixels/strict/app/web-pixel-3499360596@3fe25e975c30cd2a9af38a04798704c0.js:0
+[     984ms] [LOG] [stoq-pixel] initialized, shop: ormaie-north-america.myshopify.com @ https://ormaie.com/web-pixels/strict/app/web-pixel-5196185940@7e65b544378ebc36007f7fe78c135798.js:1
+[    1011ms] [LOG] [stoq-pixel] sessionId set (rank 3): 9c4c5fc0... @ https://ormaie.com/web-pixels/strict/app/web-pixel-5196185940@7e65b544378ebc36007f7fe78c135798.js:1
+[    1015ms] [LOG] %c
+🌍 Trusted by 60,000+ global merchants
+🏷️ Increase conversions by showing product variants as swatches
+⚡ Color swatch & image swatch · Group Products as Variants · Product combos
+
+Learn more: font-size:14px;color:#1F2937;line-height:1.7 @ https://cdn.shopify.com/extensions/01a19c86-a872-745f-827f-ba6860dcc4ff/glo-color-swatch-273/assets/globo.swatch.bundle.plugin.js:0
+[    1015ms] [LOG] %chttps://apps.shopify.com/globo-color-swatches?utm_source=storefront-console&utm_medium=console&utm_campaign=gigf&utm_content=learn-more&utm_term=ormaie.com font-size:14px;color:#166534;text-decoration:underline @ https://cdn.shopify.com/extensions/01a19c86-a872-745f-827f-ba6860dcc4ff/glo-color-swatch-273/assets/globo.swatch.bundle.plugin.js:0
+[    1036ms] [LOG] [stoq-pixel] initialized {cart_token: , page_url: https://ormaie.com/, page_type: index, shop_domain: ormaie-north-america.myshopify.com, market_id: 652574882} @ https://ormaie.com/web-pixels/strict/app/web-pixel-5196185940@7e65b544378ebc36007f7fe78c135798.js:2
+[    1041ms] [WARNING] Klaviyo tracking is disabled. To enable, set the cookie "__kla_off" to false. {is_robot: true, __kla_off: } @ https://static-tracking.klaviyo.com/onsite/js/fender_analytics.3f1e7049d903d.js?cb=2:0
+[    1074ms] [LOG] [stoq-pixel] bundle_ready {page_url: https://ormaie.com/, page_type: index, shop_domain: ormaie-north-america.myshopify.com, market_id: 652574882, cart_token: } @ https://ormaie.com/web-pixels/strict/app/web-pixel-5196185940@7e65b544378ebc36007f7fe78c135798.js:2

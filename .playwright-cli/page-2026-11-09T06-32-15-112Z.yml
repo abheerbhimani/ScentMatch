@@ -1,0 +1,999 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - banner [ref=f3e4]:
+      - generic [ref=f3e5]:
+        - link "getlayers — home" [ref=f3e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e7]: getlayers
+        - generic [ref=f3e14]:
+          - button "Search the library (⌘K)" [ref=f3e15] [cursor=pointer]:
+            - generic [ref=f3e19]: ⌘K
+          - navigation "Primary" [ref=f3e20]:
+            - link "Library" [ref=f3e22] [cursor=pointer]:
+              - /url: /templates
+            - link "Tools New" [ref=f3e24] [cursor=pointer]:
+              - /url: /tools
+              - text: Tools
+              - generic [ref=f3e25]: New
+            - link "Pricing" [ref=f3e26] [cursor=pointer]:
+              - /url: /pricing
+            - link "Docs" [ref=f3e27] [cursor=pointer]:
+              - /url: /docs
+            - link "Affiliate" [ref=f3e28] [cursor=pointer]:
+              - /url: /programs/affiliate
+            - link "Contact" [ref=f3e29] [cursor=pointer]:
+              - /url: /contact
+          - navigation "Products" [ref=f3e30]:
+            - link "MCP" [ref=f3e31] [cursor=pointer]:
+              - /url: /mcp
+            - link "Figma New" [ref=f3e34] [cursor=pointer]:
+              - /url: /figma
+              - text: Figma
+              - generic [ref=f3e41]: New
+        - link "Sign in" [ref=f3e43] [cursor=pointer]:
+          - /url: /sign-in
+    - region [ref=f3e48]:
+      - generic [ref=f3e49]:
+        - figure [ref=f3e50]:
+          - img "Herbier Blanc" [ref=f3e51]
+        - generic [ref=f3e52]:
+          - link "Templates" [ref=f3e53] [cursor=pointer]:
+            - /url: /templates
+          - heading "Herbier Blanc" [level=2] [ref=f3e54]
+          - paragraph [ref=f3e55]: "A small Lyon perfume house in paper and crimson: a bottle gathered out of mist, a sealed letter, a handwritten note."
+    - main [ref=f3e56]:
+      - region [ref=f3e58]:
+        - generic [ref=f3e59]: 59 templates · new layers weekly
+        - heading "Immersive website prompts" [level=1] [ref=f3e64]
+        - generic [ref=f3e66]:
+          - tablist "Library categories" [ref=f3e67]:
+            - tab "Templates" [ref=f3e68] [cursor=pointer]
+            - tab "3D Scenes" [ref=f3e69] [cursor=pointer]
+            - tab "Sections" [ref=f3e70] [cursor=pointer]
+            - tab "Backgrounds" [ref=f3e71] [cursor=pointer]
+            - tab "Gradients" [ref=f3e72] [cursor=pointer]
+            - tab "Favourites" [ref=f3e74] [cursor=pointer]
+          - button "Pricing All" [ref=f3e79] [cursor=pointer]:
+            - generic [ref=f3e85]: Pricing
+            - generic [ref=f3e86]: All
+        - group "Filters" [ref=f3e89]:
+          - generic [ref=f3e90]:
+            - generic [ref=f3e91]:
+              - generic [ref=f3e92]: Tone
+              - generic [ref=f3e93]:
+                - button "Dark 36" [ref=f3e95] [cursor=pointer]:
+                  - text: Dark
+                  - generic [ref=f3e98]: "36"
+                - button "Light 23" [ref=f3e100] [cursor=pointer]:
+                  - text: Light
+                  - generic [ref=f3e104]: "23"
+            - generic [ref=f3e105]:
+              - generic [ref=f3e106]: Industry
+              - generic [ref=f3e107]:
+                - button "AI / Tech 14" [ref=f3e109] [cursor=pointer]:
+                  - text: AI / Tech
+                  - generic [ref=f3e112]: "14"
+                - button "Agency / Studio 20" [ref=f3e114] [cursor=pointer]:
+                  - text: Agency / Studio
+                  - generic [ref=f3e117]: "20"
+                - button "SaaS 7" [ref=f3e119] [cursor=pointer]:
+                  - text: SaaS
+                  - generic [ref=f3e122]: "7"
+                - button "Portfolio 11" [ref=f3e124] [cursor=pointer]:
+                  - text: Portfolio
+                  - generic [ref=f3e128]: "11"
+                - button "Fintech 5" [ref=f3e130] [cursor=pointer]:
+                  - text: Fintech
+                  - generic [ref=f3e133]: "5"
+                - button "Health / Science 4" [ref=f3e135] [cursor=pointer]:
+                  - text: Health / Science
+                  - generic [ref=f3e138]: "4"
+                - button "E-commerce 10" [ref=f3e140] [cursor=pointer]:
+                  - text: E-commerce
+                  - generic [ref=f3e144]: "10"
+                - button "Hospitality / Travel 4" [ref=f3e146] [cursor=pointer]:
+                  - text: Hospitality / Travel
+                  - generic [ref=f3e149]: "4"
+                - button "Sports / Education 4" [ref=f3e151] [cursor=pointer]:
+                  - text: Sports / Education
+                  - generic [ref=f3e154]: "4"
+        - paragraph [ref=f3e155]
+        - generic [ref=f3e156]:
+          - heading "Try for free" [level=2] [ref=f3e157]
+          - generic [ref=f3e158]:
+            - article [ref=f3e161] [cursor=pointer]:
+              - generic [ref=f3e162]:
+                - img "Soda" [ref=f3e163]
+                - button "Like this layer" [ref=f3e164]: "403"
+              - generic [ref=f3e168]:
+                - heading [level=3] [ref=f3e171]:
+                  - link "Soda" [ref=f3e172]:
+                    - /url: /layer/soda
+                - generic [ref=f3e173]: Free
+            - article [ref=f3e176] [cursor=pointer]:
+              - generic [ref=f3e177]:
+                - img "Kimi" [ref=f3e178]
+                - img "Figma file available"
+                - button "Like this layer" [ref=f3e179]: "387"
+              - generic [ref=f3e183]:
+                - heading [level=3] [ref=f3e186]:
+                  - link "Kimi" [ref=f3e187]:
+                    - /url: /layer/kimi
+                - generic [ref=f3e188]: Free
+            - article [ref=f3e191] [cursor=pointer]:
+              - generic [ref=f3e192]:
+                - img "Lumora" [ref=f3e193]
+                - button "Like this layer" [ref=f3e194]: "374"
+              - generic [ref=f3e198]:
+                - heading [level=3] [ref=f3e201]:
+                  - link "Lumora" [ref=f3e202]:
+                    - /url: /layer/lumora
+                - generic [ref=f3e203]: Free
+            - article [ref=f3e206] [cursor=pointer]:
+              - generic [ref=f3e207]:
+                - img "Laocoon" [ref=f3e208]
+                - button "Like this layer" [ref=f3e209]: "253"
+              - generic [ref=f3e213]:
+                - heading [level=3] [ref=f3e216]:
+                  - link "Laocoon" [ref=f3e217]:
+                    - /url: /layer/laocoon
+                - generic [ref=f3e218]: Free
+            - article [ref=f3e221] [cursor=pointer]:
+              - generic [ref=f3e222]:
+                - img "Baseline" [ref=f3e223]
+                - button "Like this layer" [ref=f3e224]: "232"
+              - generic [ref=f3e228]:
+                - heading [level=3] [ref=f3e231]:
+                  - link "Baseline" [ref=f3e232]:
+                    - /url: /layer/baseline
+                - generic [ref=f3e233]: Free
+        - heading "59 templates" [level=2] [ref=f3e234]
+        - generic [ref=f3e235]:
+          - article [ref=f3e237] [cursor=pointer]:
+            - generic [ref=f3e238]:
+              - img "Lumière" [ref=f3e239]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e240]: "325"
+            - generic [ref=f3e243]:
+              - generic [ref=f3e244]:
+                - heading [level=3] [ref=f3e247]:
+                  - link "Lumière" [ref=f3e248]:
+                    - /url: /layer/lumi-re
+                - button "See pricing — Premium prompt" [ref=f3e249]:
+                  - generic [ref=f3e253]: Premium
+              - generic [ref=f3e254]: E-commerce
+          - article [ref=f3e256] [cursor=pointer]:
+            - generic [ref=f3e257]:
+              - img "Relay" [ref=f3e258]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e259]: "305"
+            - generic [ref=f3e262]:
+              - generic [ref=f3e263]:
+                - heading [level=3] [ref=f3e266]:
+                  - link "Relay" [ref=f3e267]:
+                    - /url: /layer/relay
+                - button "See pricing — Premium prompt" [ref=f3e268]:
+                  - generic [ref=f3e272]: Premium
+              - generic [ref=f3e273]: SaaS
+          - generic [ref=f3e282]:
+            - heading "New layers land every week" [level=2] [ref=f3e283]
+            - paragraph [ref=f3e284]: Subscribe to the email digest so you never miss an update.
+            - generic [ref=f3e285]:
+              - textbox "Email address" [ref=f3e290]:
+                - /placeholder: you@email.com
+              - button "Subscribe" [ref=f3e291] [cursor=pointer]
+            - paragraph [ref=f3e296]: By subscribing, you agree to receive our weekly email digest.
+          - article [ref=f3e298] [cursor=pointer]:
+            - generic [ref=f3e299]:
+              - img "AI Studio" [ref=f3e300]
+              - button "Like this layer" [ref=f3e301]: "283"
+            - generic [ref=f3e304]:
+              - generic [ref=f3e305]:
+                - heading [level=3] [ref=f3e308]:
+                  - link "AI Studio" [ref=f3e309]:
+                    - /url: /layer/ai-studio
+                - button "See pricing — Premium prompt" [ref=f3e310]:
+                  - generic [ref=f3e314]: Premium
+              - generic [ref=f3e315]: AI / Tech
+          - article [ref=f3e317] [cursor=pointer]:
+            - generic [ref=f3e318]:
+              - img "Artefakt" [ref=f3e319]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e320]: "264"
+            - generic [ref=f3e323]:
+              - generic [ref=f3e324]:
+                - heading [level=3] [ref=f3e327]:
+                  - link "Artefakt" [ref=f3e328]:
+                    - /url: /layer/artefakt
+                - button "See pricing — Premium prompt" [ref=f3e329]:
+                  - generic [ref=f3e333]: Premium
+              - generic [ref=f3e334]: E-commerce
+          - article [ref=f3e336] [cursor=pointer]:
+            - generic [ref=f3e337]:
+              - img "Brewns" [ref=f3e338]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e339]: "255"
+            - generic [ref=f3e342]:
+              - generic [ref=f3e343]:
+                - heading [level=3] [ref=f3e346]:
+                  - link "Brewns" [ref=f3e347]:
+                    - /url: /layer/brewns
+                - button "See pricing — Premium prompt" [ref=f3e348]:
+                  - generic [ref=f3e352]: Premium
+              - generic [ref=f3e353]: Hospitality / Travel
+          - article [ref=f3e355] [cursor=pointer]:
+            - generic [ref=f3e356]:
+              - img "Held-Mint" [ref=f3e357]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e358]: "253"
+            - generic [ref=f3e361]:
+              - generic [ref=f3e362]:
+                - heading [level=3] [ref=f3e365]:
+                  - link "Held-Mint" [ref=f3e366]:
+                    - /url: /layer/held-mint
+                - button "See pricing — Premium prompt" [ref=f3e367]:
+                  - generic [ref=f3e371]: Premium
+              - generic [ref=f3e372]: Fintech
+          - article [ref=f3e374] [cursor=pointer]:
+            - generic [ref=f3e375]:
+              - img "House" [ref=f3e376]
+              - button "Like this layer" [ref=f3e377]: "248"
+            - generic [ref=f3e380]:
+              - generic [ref=f3e381]:
+                - heading [level=3] [ref=f3e384]:
+                  - link "House" [ref=f3e385]:
+                    - /url: /layer/house
+                - button "See pricing — Premium prompt" [ref=f3e386]:
+                  - generic [ref=f3e390]: Premium
+              - generic [ref=f3e391]: Agency / Studio
+          - article [ref=f3e393] [cursor=pointer]:
+            - generic [ref=f3e394]:
+              - img "Flora" [ref=f3e395]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e396]: "242"
+            - generic [ref=f3e399]:
+              - generic [ref=f3e400]:
+                - heading [level=3] [ref=f3e403]:
+                  - link "Flora" [ref=f3e404]:
+                    - /url: /layer/flora
+                - button "See pricing — Premium prompt" [ref=f3e405]:
+                  - generic [ref=f3e409]: Premium
+              - generic [ref=f3e410]: Fintech
+          - link [ref=f3e412] [cursor=pointer]:
+            - /url: https://textura.agency/contact
+            - generic [ref=f3e423]:
+              - heading "Hire the team behind GetLayers" [level=3] [ref=f3e424]
+              - paragraph [ref=f3e425]: Want us to build an immersive, one-of-a-kind project for you?
+              - generic [ref=f3e426]:
+                - text: Visit textura.agency
+                - generic [aria-hidden] [ref=f3e427]: ↗
+          - article [ref=f3e429] [cursor=pointer]:
+            - generic [ref=f3e430]:
+              - img "Vesper" [ref=f3e431]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e432]: "237"
+            - generic [ref=f3e435]:
+              - generic [ref=f3e436]:
+                - heading [level=3] [ref=f3e439]:
+                  - link "Vesper" [ref=f3e440]:
+                    - /url: /layer/vesper
+                - button "See pricing — Premium prompt" [ref=f3e441]:
+                  - generic [ref=f3e445]: Premium
+              - generic [ref=f3e446]: SaaS
+          - article [ref=f3e448] [cursor=pointer]:
+            - generic [ref=f3e449]:
+              - img "Kumo" [ref=f3e450]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e451]: "220"
+            - generic [ref=f3e454]:
+              - generic [ref=f3e455]:
+                - heading [level=3] [ref=f3e458]:
+                  - link "Kumo" [ref=f3e459]:
+                    - /url: /layer/kumo
+                - button "See pricing — Premium prompt" [ref=f3e460]:
+                  - generic [ref=f3e464]: Premium
+              - generic [ref=f3e465]: Agency / Studio
+          - article [ref=f3e467] [cursor=pointer]:
+            - generic [ref=f3e468]:
+              - img "Wanderlust" [ref=f3e469]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e470]: "218"
+            - generic [ref=f3e473]:
+              - generic [ref=f3e474]:
+                - heading [level=3] [ref=f3e477]:
+                  - link "Wanderlust" [ref=f3e478]:
+                    - /url: /layer/wanderlust
+                - button "See pricing — Premium prompt" [ref=f3e479]:
+                  - generic [ref=f3e483]: Premium
+              - generic [ref=f3e484]: Hospitality / Travel
+          - article [ref=f3e486] [cursor=pointer]:
+            - generic [ref=f3e487]:
+              - img "Halden" [ref=f3e488]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e489]: "213"
+            - generic [ref=f3e492]:
+              - generic [ref=f3e493]:
+                - heading [level=3] [ref=f3e496]:
+                  - link "Halden" [ref=f3e497]:
+                    - /url: /layer/halden
+                - button "See pricing — Premium prompt" [ref=f3e498]:
+                  - generic [ref=f3e502]: Premium
+              - generic [ref=f3e503]: E-commerce
+          - article [ref=f3e505] [cursor=pointer]:
+            - generic [ref=f3e506]:
+              - img "Herbier Blanc" [ref=f3e507]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e508]: "212"
+            - generic [ref=f3e511]:
+              - generic [ref=f3e512]:
+                - heading [level=3] [ref=f3e515]:
+                  - link "Herbier Blanc" [ref=f3e516]:
+                    - /url: /layer/herbier-blanc
+                - button "See pricing — Premium prompt" [ref=f3e517]:
+                  - generic [ref=f3e521]: Premium
+              - generic [ref=f3e522]: E-commerce
+          - link "Go Full Stack Unlock every premium layer, the full source, and all future drops. Upgrade" [ref=f3e524] [cursor=pointer]:
+            - /url: /pricing
+            - generic [ref=f3e532]:
+              - heading "Go Full Stack" [level=3] [ref=f3e533]
+              - paragraph [ref=f3e534]: Unlock every premium layer, the full source, and all future drops.
+              - generic [ref=f3e535]: Upgrade
+          - article [ref=f3e538] [cursor=pointer]:
+            - generic [ref=f3e539]:
+              - img "Prisma" [ref=f3e540]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e541]: "211"
+            - generic [ref=f3e544]:
+              - generic [ref=f3e545]:
+                - heading [level=3] [ref=f3e548]:
+                  - link "Prisma" [ref=f3e549]:
+                    - /url: /layer/prisma
+                - button "See pricing — Premium prompt" [ref=f3e550]:
+                  - generic [ref=f3e554]: Premium
+              - generic [ref=f3e555]: AI / Tech
+          - article [ref=f3e557] [cursor=pointer]:
+            - generic [ref=f3e558]:
+              - img "Longplay" [ref=f3e559]
+              - button "Like this layer" [ref=f3e560]: "206"
+            - generic [ref=f3e563]:
+              - generic [ref=f3e564]:
+                - heading [level=3] [ref=f3e567]:
+                  - link "Longplay" [ref=f3e568]:
+                    - /url: /layer/longplay
+                - button "See pricing — Premium prompt" [ref=f3e569]:
+                  - generic [ref=f3e573]: Premium
+              - generic [ref=f3e574]: Agency / Studio
+          - article [ref=f3e576] [cursor=pointer]:
+            - generic [ref=f3e577]:
+              - img "Stride" [ref=f3e578]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e579]: "206"
+            - generic [ref=f3e582]:
+              - generic [ref=f3e583]:
+                - heading [level=3] [ref=f3e586]:
+                  - link "Stride" [ref=f3e587]:
+                    - /url: /layer/stride
+                - button "See pricing — Premium prompt" [ref=f3e588]:
+                  - generic [ref=f3e592]: Premium
+              - generic [ref=f3e593]: Fintech
+          - article [ref=f3e595] [cursor=pointer]:
+            - generic [ref=f3e596]:
+              - img "Nexus" [ref=f3e597]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e598]: "203"
+            - generic [ref=f3e601]:
+              - generic [ref=f3e602]:
+                - heading [level=3] [ref=f3e605]:
+                  - link "Nexus" [ref=f3e606]:
+                    - /url: /layer/nexus
+                - button "See pricing — Premium prompt" [ref=f3e607]:
+                  - generic [ref=f3e611]: Premium
+              - generic [ref=f3e612]: AI / Tech
+          - article [ref=f3e614] [cursor=pointer]:
+            - generic [ref=f3e615]:
+              - img "Seed" [ref=f3e616]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e617]: "196"
+            - generic [ref=f3e620]:
+              - generic [ref=f3e621]:
+                - heading [level=3] [ref=f3e624]:
+                  - link "Seed" [ref=f3e625]:
+                    - /url: /layer/seed
+                - button "See pricing — Premium prompt" [ref=f3e626]:
+                  - generic [ref=f3e630]: Premium
+              - generic "hero · threejs · nextjs" [ref=f3e631]: hero
+          - article [ref=f3e633] [cursor=pointer]:
+            - generic [ref=f3e634]:
+              - img "New Era" [ref=f3e635]
+              - button "Like this layer" [ref=f3e636]: "196"
+            - generic [ref=f3e639]:
+              - generic [ref=f3e640]:
+                - heading [level=3] [ref=f3e643]:
+                  - link "New Era" [ref=f3e644]:
+                    - /url: /layer/new-era
+                - button "See pricing — Premium prompt" [ref=f3e645]:
+                  - generic [ref=f3e649]: Premium
+              - generic [ref=f3e650]: Health / Science
+          - article [ref=f3e652] [cursor=pointer]:
+            - generic [ref=f3e653]:
+              - img "Ridgeline" [ref=f3e654]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e655]: "181"
+            - generic [ref=f3e658]:
+              - generic [ref=f3e659]:
+                - heading [level=3] [ref=f3e662]:
+                  - link "Ridgeline" [ref=f3e663]:
+                    - /url: /layer/ridgeline
+                - button "See pricing — Premium prompt" [ref=f3e664]:
+                  - generic [ref=f3e668]: Premium
+              - generic "landing page · nextjs" [ref=f3e669]: landing page
+          - article [ref=f3e671] [cursor=pointer]:
+            - generic [ref=f3e672]:
+              - img "AI Creator" [ref=f3e673]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e674]: "174"
+            - generic [ref=f3e677]:
+              - generic [ref=f3e678]:
+                - heading [level=3] [ref=f3e681]:
+                  - link "AI Creator" [ref=f3e682]:
+                    - /url: /layer/ai-creator
+                - button "See pricing — Premium prompt" [ref=f3e683]:
+                  - generic [ref=f3e687]: Premium
+              - generic [ref=f3e688]: AI / Tech
+          - article [ref=f3e690] [cursor=pointer]:
+            - generic [ref=f3e691]:
+              - img "Northwall" [ref=f3e692]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e693]: "165"
+            - generic [ref=f3e696]:
+              - generic [ref=f3e697]:
+                - heading [level=3] [ref=f3e700]:
+                  - link "Northwall" [ref=f3e701]:
+                    - /url: /layer/northwall
+                - button "See pricing — Premium prompt" [ref=f3e702]:
+                  - generic [ref=f3e706]: Premium
+              - generic [ref=f3e707]: Agency / Studio
+          - article [ref=f3e709] [cursor=pointer]:
+            - generic [ref=f3e710]:
+              - img "Codescan" [ref=f3e711]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e712]: "163"
+            - generic [ref=f3e715]:
+              - generic [ref=f3e716]:
+                - heading [level=3] [ref=f3e719]:
+                  - link "Codescan" [ref=f3e720]:
+                    - /url: /layer/codescan
+                - button "See pricing — Premium prompt" [ref=f3e721]:
+                  - generic [ref=f3e725]: Premium
+              - generic [ref=f3e726]: Agency / Studio
+          - article [ref=f3e728] [cursor=pointer]:
+            - generic [ref=f3e729]:
+              - img "Dantora" [ref=f3e730]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e731]: "159"
+            - generic [ref=f3e734]:
+              - generic [ref=f3e735]:
+                - heading [level=3] [ref=f3e738]:
+                  - link "Dantora" [ref=f3e739]:
+                    - /url: /layer/dantora
+                - button "See pricing — Premium prompt" [ref=f3e740]:
+                  - generic [ref=f3e744]: Premium
+              - generic [ref=f3e745]: Health / Science
+          - article [ref=f3e747] [cursor=pointer]:
+            - generic [ref=f3e748]:
+              - img "Auralis" [ref=f3e749]
+              - button "Like this layer" [ref=f3e750]: "154"
+            - generic [ref=f3e753]:
+              - generic [ref=f3e754]:
+                - heading [level=3] [ref=f3e757]:
+                  - link "Auralis" [ref=f3e758]:
+                    - /url: /layer/auralis
+                - button "See pricing — Premium prompt" [ref=f3e759]:
+                  - generic [ref=f3e763]: Premium
+              - generic [ref=f3e764]: Agency / Studio
+          - article [ref=f3e766] [cursor=pointer]:
+            - generic [ref=f3e767]:
+              - img "Creative Director" [ref=f3e768]
+              - button "Like this layer" [ref=f3e769]: "151"
+            - generic [ref=f3e772]:
+              - generic [ref=f3e773]:
+                - heading [level=3] [ref=f3e776]:
+                  - link "Creative Director" [ref=f3e777]:
+                    - /url: /layer/creative-director
+                - button "See pricing — Premium prompt" [ref=f3e778]:
+                  - generic [ref=f3e782]: Premium
+              - generic [ref=f3e783]: Portfolio
+          - article [ref=f3e785] [cursor=pointer]:
+            - generic [ref=f3e786]:
+              - img "Aerra" [ref=f3e787]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e788]: "141"
+            - generic [ref=f3e791]:
+              - generic [ref=f3e792]:
+                - heading [level=3] [ref=f3e795]:
+                  - link "Aerra" [ref=f3e796]:
+                    - /url: /layer/aerra
+                - button "See pricing — Premium prompt" [ref=f3e797]:
+                  - generic [ref=f3e801]: Premium
+              - generic [ref=f3e802]: Hospitality / Travel
+          - article [ref=f3e804] [cursor=pointer]:
+            - generic [ref=f3e805]:
+              - img "Clarix" [ref=f3e806]
+              - button "Like this layer" [ref=f3e807]: "132"
+            - generic [ref=f3e810]:
+              - generic [ref=f3e811]:
+                - heading [level=3] [ref=f3e814]:
+                  - link "Clarix" [ref=f3e815]:
+                    - /url: /layer/clarix
+                - button "See pricing — Premium prompt" [ref=f3e816]:
+                  - generic [ref=f3e820]: Premium
+              - generic [ref=f3e821]: AI / Tech
+          - article [ref=f3e823] [cursor=pointer]:
+            - generic [ref=f3e824]:
+              - img "Lumea" [ref=f3e825]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e826]: "131"
+            - generic [ref=f3e829]:
+              - generic [ref=f3e830]:
+                - heading [level=3] [ref=f3e833]:
+                  - link "Lumea" [ref=f3e834]:
+                    - /url: /layer/lumea
+                - button "See pricing — Premium prompt" [ref=f3e835]:
+                  - generic [ref=f3e839]: Premium
+              - generic [ref=f3e840]: Agency / Studio
+          - article [ref=f3e842] [cursor=pointer]:
+            - generic [ref=f3e843]:
+              - img "Altitude" [ref=f3e844]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e845]: "128"
+            - generic [ref=f3e848]:
+              - generic [ref=f3e849]:
+                - heading [level=3] [ref=f3e852]:
+                  - link "Altitude" [ref=f3e853]:
+                    - /url: /layer/altitude
+                - button "See pricing — Premium prompt" [ref=f3e854]:
+                  - generic [ref=f3e858]: Premium
+              - generic [ref=f3e859]: Hospitality / Travel
+          - article [ref=f3e861] [cursor=pointer]:
+            - generic [ref=f3e862]:
+              - img "Forma" [ref=f3e863]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e864]: "125"
+            - generic [ref=f3e867]:
+              - generic [ref=f3e868]:
+                - heading [level=3] [ref=f3e871]:
+                  - link "Forma" [ref=f3e872]:
+                    - /url: /layer/forma
+                - button "See pricing — Premium prompt" [ref=f3e873]:
+                  - generic [ref=f3e877]: Premium
+              - generic [ref=f3e878]: Agency / Studio
+          - article [ref=f3e880] [cursor=pointer]:
+            - generic [ref=f3e881]:
+              - img "Evolve" [ref=f3e882]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e883]: "122"
+            - generic [ref=f3e886]:
+              - generic [ref=f3e887]:
+                - heading [level=3] [ref=f3e890]:
+                  - link "Evolve" [ref=f3e891]:
+                    - /url: /layer/evolve
+                - button "See pricing — Premium prompt" [ref=f3e892]:
+                  - generic [ref=f3e896]: Premium
+              - generic [ref=f3e897]: AI / Tech
+          - article [ref=f3e899] [cursor=pointer]:
+            - generic [ref=f3e900]:
+              - img "Fromzero" [ref=f3e901]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e902]: "120"
+            - generic [ref=f3e905]:
+              - generic [ref=f3e906]:
+                - heading [level=3] [ref=f3e909]:
+                  - link "Fromzero" [ref=f3e910]:
+                    - /url: /layer/fromzero
+                - button "See pricing — Premium prompt" [ref=f3e911]:
+                  - generic [ref=f3e915]: Premium
+              - generic [ref=f3e916]: Agency / Studio
+          - article [ref=f3e918] [cursor=pointer]:
+            - generic [ref=f3e919]:
+              - img "Vexon" [ref=f3e920]
+              - button "Like this layer" [ref=f3e921]: "117"
+            - generic [ref=f3e924]:
+              - generic [ref=f3e925]:
+                - heading [level=3] [ref=f3e928]:
+                  - link "Vexon" [ref=f3e929]:
+                    - /url: /layer/vexon
+                - button "See pricing — Premium prompt" [ref=f3e930]:
+                  - generic [ref=f3e934]: Premium
+              - generic [ref=f3e935]: AI / Tech
+          - article [ref=f3e937] [cursor=pointer]:
+            - generic [ref=f3e938]:
+              - img "Noema" [ref=f3e939]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e940]: "114"
+            - generic [ref=f3e943]:
+              - generic [ref=f3e944]:
+                - heading [level=3] [ref=f3e947]:
+                  - link "Noema" [ref=f3e948]:
+                    - /url: /layer/noema
+                - button "See pricing — Premium prompt" [ref=f3e949]:
+                  - generic [ref=f3e953]: Premium
+              - generic [ref=f3e954]: Agency / Studio
+          - generic [ref=f3e963]:
+            - heading "New layers land every week" [level=2] [ref=f3e964]
+            - paragraph [ref=f3e965]: Subscribe to the email digest so you never miss an update.
+            - generic [ref=f3e966]:
+              - textbox "Email address" [ref=f3e971]:
+                - /placeholder: you@email.com
+              - button "Subscribe" [ref=f3e972] [cursor=pointer]
+            - paragraph [ref=f3e977]: By subscribing, you agree to receive our weekly email digest.
+          - article [ref=f3e979] [cursor=pointer]:
+            - generic [ref=f3e980]:
+              - img "Helion" [ref=f3e981]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e982]: "113"
+            - generic [ref=f3e985]:
+              - generic [ref=f3e986]:
+                - heading [level=3] [ref=f3e989]:
+                  - link "Helion" [ref=f3e990]:
+                    - /url: /layer/helion
+                - button "See pricing — Premium prompt" [ref=f3e991]:
+                  - generic [ref=f3e995]: Premium
+              - generic [ref=f3e996]: Agency / Studio
+          - article [ref=f3e998] [cursor=pointer]:
+            - generic [ref=f3e999]:
+              - img "Negantropy" [ref=f3e1000]
+              - button "Like this layer" [ref=f3e1001]: "111"
+            - generic [ref=f3e1004]:
+              - generic [ref=f3e1005]:
+                - heading [level=3] [ref=f3e1008]:
+                  - link "Negantropy" [ref=f3e1009]:
+                    - /url: /layer/negantropy
+                - button "See pricing — Premium prompt" [ref=f3e1010]:
+                  - generic [ref=f3e1014]: Premium
+              - generic [ref=f3e1015]: Health / Science
+          - article [ref=f3e1017] [cursor=pointer]:
+            - generic [ref=f3e1018]:
+              - img "Lumen" [ref=f3e1019]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1020]: "109"
+            - generic [ref=f3e1023]:
+              - generic [ref=f3e1024]:
+                - heading [level=3] [ref=f3e1027]:
+                  - link "Lumen" [ref=f3e1028]:
+                    - /url: /layer/lumen
+                - button "See pricing — Premium prompt" [ref=f3e1029]:
+                  - generic [ref=f3e1033]: Premium
+              - generic [ref=f3e1034]: Fintech
+          - article [ref=f3e1036] [cursor=pointer]:
+            - generic [ref=f3e1037]:
+              - img "GringX" [ref=f3e1038]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1039]: "105"
+            - generic [ref=f3e1042]:
+              - generic [ref=f3e1043]:
+                - heading [level=3] [ref=f3e1046]:
+                  - link "GringX" [ref=f3e1047]:
+                    - /url: /layer/gring-x
+                - button "See pricing — Premium prompt" [ref=f3e1048]:
+                  - generic [ref=f3e1052]: Premium
+              - generic [ref=f3e1053]: AI / Tech
+          - article [ref=f3e1055] [cursor=pointer]:
+            - generic [ref=f3e1056]:
+              - img "Stride Nine" [ref=f3e1057]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1058]: "103"
+            - generic [ref=f3e1061]:
+              - generic [ref=f3e1062]:
+                - heading [level=3] [ref=f3e1065]:
+                  - link "Stride Nine" [ref=f3e1066]:
+                    - /url: /layer/stride-nine
+                - button "See pricing — Premium prompt" [ref=f3e1067]:
+                  - generic [ref=f3e1071]: Premium
+              - generic [ref=f3e1072]: Sports / Education
+          - link [ref=f3e1074] [cursor=pointer]:
+            - /url: https://textura.agency/contact
+            - generic [ref=f3e1085]:
+              - heading "Hire the team behind GetLayers" [level=3] [ref=f3e1086]
+              - paragraph [ref=f3e1087]: Want us to build an immersive, one-of-a-kind project for you?
+              - generic [ref=f3e1088]:
+                - text: Visit textura.agency
+                - generic [aria-hidden] [ref=f3e1089]: ↗
+          - article [ref=f3e1091] [cursor=pointer]:
+            - generic [ref=f3e1092]:
+              - img "Voxelia" [ref=f3e1093]
+              - button "Like this layer" [ref=f3e1094]: "99"
+            - generic [ref=f3e1097]:
+              - generic [ref=f3e1098]:
+                - heading [level=3] [ref=f3e1101]:
+                  - link "Voxelia" [ref=f3e1102]:
+                    - /url: /layer/voxelia
+                - button "See pricing — Premium prompt" [ref=f3e1103]:
+                  - generic [ref=f3e1107]: Premium
+              - generic [ref=f3e1108]: Sports / Education
+          - article [ref=f3e1110] [cursor=pointer]:
+            - generic [ref=f3e1111]:
+              - img "Stackside" [ref=f3e1112]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1113]: "96"
+            - generic [ref=f3e1116]:
+              - generic [ref=f3e1117]:
+                - heading [level=3] [ref=f3e1120]:
+                  - link "Stackside" [ref=f3e1121]:
+                    - /url: /layer/stackside
+                - button "See pricing — Premium prompt" [ref=f3e1122]:
+                  - generic [ref=f3e1126]: Premium
+              - generic [ref=f3e1127]: Fintech
+          - article [ref=f3e1129] [cursor=pointer]:
+            - generic [ref=f3e1130]:
+              - img "Creative Studio" [ref=f3e1131]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1132]: "96"
+            - generic [ref=f3e1135]:
+              - generic [ref=f3e1136]:
+                - heading [level=3] [ref=f3e1139]:
+                  - link "Creative Studio" [ref=f3e1140]:
+                    - /url: /layer/creative-studio
+                - button "See pricing — Premium prompt" [ref=f3e1141]:
+                  - generic [ref=f3e1145]: Premium
+              - generic [ref=f3e1146]: Agency / Studio
+          - article [ref=f3e1148] [cursor=pointer]:
+            - generic [ref=f3e1149]:
+              - img "Dringle" [ref=f3e1150]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1151]: "93"
+            - generic [ref=f3e1154]:
+              - generic [ref=f3e1155]:
+                - heading [level=3] [ref=f3e1158]:
+                  - link "Dringle" [ref=f3e1159]:
+                    - /url: /layer/dringle
+                - button "See pricing — Premium prompt" [ref=f3e1160]:
+                  - generic [ref=f3e1164]: Premium
+              - generic [ref=f3e1165]: Agency / Studio
+          - article [ref=f3e1167] [cursor=pointer]:
+            - generic [ref=f3e1168]:
+              - img "Neural Monitor" [ref=f3e1169]
+              - button "Like this layer" [ref=f3e1170]: "86"
+            - generic [ref=f3e1173]:
+              - generic [ref=f3e1174]:
+                - heading [level=3] [ref=f3e1177]:
+                  - link "Neural Monitor" [ref=f3e1178]:
+                    - /url: /layer/neural-monitor
+                - button "See pricing — Premium prompt" [ref=f3e1179]:
+                  - generic [ref=f3e1183]: Premium
+              - generic [ref=f3e1184]: Health / Science
+          - link "Skip the redaction Premium prompts unlock the moment you upgrade — copy, paste, ship. Upgrade" [ref=f3e1186] [cursor=pointer]:
+            - /url: /pricing
+            - generic [ref=f3e1194]:
+              - heading "Skip the redaction" [level=3] [ref=f3e1195]
+              - paragraph [ref=f3e1196]: Premium prompts unlock the moment you upgrade — copy, paste, ship.
+              - generic [ref=f3e1197]: Upgrade
+          - article [ref=f3e1200] [cursor=pointer]:
+            - generic [ref=f3e1201]:
+              - img "Cortex" [ref=f3e1202]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1203]: "84"
+            - generic [ref=f3e1206]:
+              - generic [ref=f3e1207]:
+                - heading [level=3] [ref=f3e1210]:
+                  - link "Cortex" [ref=f3e1211]:
+                    - /url: /layer/cortex
+                - button "See pricing — Premium prompt" [ref=f3e1212]:
+                  - generic [ref=f3e1216]: Premium
+              - generic [ref=f3e1217]: AI / Tech
+          - article [ref=f3e1219] [cursor=pointer]:
+            - generic [ref=f3e1220]:
+              - img "Halcyon" [ref=f3e1221]
+              - button "Like this layer" [ref=f3e1222]: "83"
+            - generic [ref=f3e1225]:
+              - generic [ref=f3e1226]:
+                - heading [level=3] [ref=f3e1229]:
+                  - link "Halcyon" [ref=f3e1230]:
+                    - /url: /layer/halcyon
+                - button "See pricing — Premium prompt" [ref=f3e1231]:
+                  - generic [ref=f3e1235]: Premium
+              - generic [ref=f3e1236]: E-commerce
+          - article [ref=f3e1238] [cursor=pointer]:
+            - generic [ref=f3e1239]:
+              - img "Clair" [ref=f3e1240]
+              - img "Figma file available"
+              - button "Like this layer" [ref=f3e1241]: "81"
+            - generic [ref=f3e1244]:
+              - generic [ref=f3e1245]:
+                - heading [level=3] [ref=f3e1248]:
+                  - link "Clair" [ref=f3e1249]:
+                    - /url: /layer/clair
+                - button "See pricing — Premium prompt" [ref=f3e1250]:
+                  - generic [ref=f3e1254]: Premium
+              - generic [ref=f3e1255]: AI / Tech
+          - article [ref=f3e1257] [cursor=pointer]:
+            - generic [ref=f3e1258]:
+              - img "Ascend" [ref=f3e1259]
+              - button "Like this layer" [ref=f3e1260]: "193"
+            - generic [ref=f3e1263]:
+              - generic [ref=f3e1264]:
+                - heading [level=3] [ref=f3e1267]:
+                  - link "Ascend" [ref=f3e1268]:
+                    - /url: /layer/ascend
+                - generic [ref=f3e1269]: Free
+              - generic [ref=f3e1270]: SaaS
+          - article [ref=f3e1272] [cursor=pointer]:
+            - generic [ref=f3e1273]:
+              - img "Loopstack" [ref=f3e1274]
+              - button "Like this layer" [ref=f3e1275]: "175"
+            - generic [ref=f3e1278]:
+              - generic [ref=f3e1279]:
+                - heading [level=3] [ref=f3e1282]:
+                  - link "Loopstack" [ref=f3e1283]:
+                    - /url: /layer/loopstack
+                - generic [ref=f3e1284]: Free
+              - generic "hero" [ref=f3e1285]
+          - article [ref=f3e1287] [cursor=pointer]:
+            - generic [ref=f3e1288]:
+              - img "Marcus Vane" [ref=f3e1289]
+              - button "Like this layer" [ref=f3e1290]: "173"
+            - generic [ref=f3e1293]:
+              - generic [ref=f3e1294]:
+                - heading [level=3] [ref=f3e1297]:
+                  - link "Marcus Vane" [ref=f3e1298]:
+                    - /url: /layer/marcus-vane
+                - generic [ref=f3e1299]: Free
+              - generic [ref=f3e1300]: Portfolio
+          - article [ref=f3e1302] [cursor=pointer]:
+            - generic [ref=f3e1303]:
+              - img "Flowstate" [ref=f3e1304]
+              - button "Like this layer" [ref=f3e1305]: "147"
+            - generic [ref=f3e1308]:
+              - generic [ref=f3e1309]:
+                - heading [level=3] [ref=f3e1312]:
+                  - link "Flowstate" [ref=f3e1313]:
+                    - /url: /layer/flowstate
+                - generic [ref=f3e1314]: Free
+              - generic [ref=f3e1315]: SaaS
+          - article [ref=f3e1317] [cursor=pointer]:
+            - generic [ref=f3e1318]:
+              - img "Gravity" [ref=f3e1319]
+              - button "Like this layer" [ref=f3e1320]: "117"
+            - generic [ref=f3e1323]:
+              - generic [ref=f3e1324]:
+                - heading [level=3] [ref=f3e1327]:
+                  - link "Gravity" [ref=f3e1328]:
+                    - /url: /layer/gravity-webgl
+                - generic [ref=f3e1329]: Free
+              - generic [ref=f3e1330]: Agency / Studio
+          - article [ref=f3e1332] [cursor=pointer]:
+            - generic [ref=f3e1333]:
+              - img "Kai Nomura" [ref=f3e1334]
+              - button "Like this layer" [ref=f3e1335]: "62"
+            - generic [ref=f3e1338]:
+              - generic [ref=f3e1339]:
+                - heading [level=3] [ref=f3e1342]:
+                  - link "Kai Nomura" [ref=f3e1343]:
+                    - /url: /layer/artist
+                - generic [ref=f3e1344]: Free
+              - generic [ref=f3e1345]: Portfolio
+        - separator [ref=f3e1346]
+    - contentinfo [ref=f3e1347]:
+      - generic [ref=f3e1348]:
+        - generic [ref=f3e1349]:
+          - generic [ref=f3e1350]:
+            - generic [ref=f3e1351]: getlayers
+            - paragraph [ref=f3e1357]: Build cinematic websites in minuteswith GetLayers.
+            - generic [ref=f3e1359]:
+              - heading "Fresh prompts, every Friday." [level=2] [ref=f3e1360]
+              - paragraph [ref=f3e1361]: Join the getlayers digest — new prompts and AI design news, once a week.
+              - generic [ref=f3e1362]:
+                - textbox "Email address" [ref=f3e1367]:
+                  - /placeholder: you@email.com
+                - button "Subscribe" [ref=f3e1368] [cursor=pointer]
+              - paragraph [ref=f3e1373]: By subscribing, you agree to receive our weekly email digest.
+          - generic [ref=f3e1374]:
+            - navigation "Product" [ref=f3e1375]:
+              - paragraph [ref=f3e1376]: Product
+              - list [ref=f3e1377]:
+                - listitem [ref=f3e1378]:
+                  - link "Templates" [ref=f3e1380] [cursor=pointer]:
+                    - /url: /templates
+                - listitem [ref=f3e1382]:
+                  - link "3D Scenes" [ref=f3e1384] [cursor=pointer]:
+                    - /url: /3d-scenes
+                - listitem [ref=f3e1386]:
+                  - link "Sections" [ref=f3e1388] [cursor=pointer]:
+                    - /url: /sections
+                - listitem [ref=f3e1390]:
+                  - link "Backgrounds" [ref=f3e1392] [cursor=pointer]:
+                    - /url: /backgrounds
+                - listitem [ref=f3e1394]:
+                  - link "Gradients" [ref=f3e1396] [cursor=pointer]:
+                    - /url: /gradients
+                - listitem [ref=f3e1398]:
+                  - link "Tools" [ref=f3e1400] [cursor=pointer]:
+                    - /url: /tools
+                - listitem [ref=f3e1402]:
+                  - link "Docs" [ref=f3e1404] [cursor=pointer]:
+                    - /url: /docs
+                - listitem [ref=f3e1406]:
+                  - link "MCP" [ref=f3e1408] [cursor=pointer]:
+                    - /url: /mcp
+                - listitem [ref=f3e1410]:
+                  - link "Figma" [ref=f3e1412] [cursor=pointer]:
+                    - /url: /figma
+                - listitem [ref=f3e1414]:
+                  - link "Pricing" [ref=f3e1416] [cursor=pointer]:
+                    - /url: /pricing
+            - navigation "Company" [ref=f3e1418]:
+              - paragraph [ref=f3e1419]: Company
+              - list [ref=f3e1420]:
+                - listitem [ref=f3e1421]:
+                  - link "About" [ref=f3e1423] [cursor=pointer]:
+                    - /url: /about
+                - listitem [ref=f3e1425]:
+                  - link "Affiliate" [ref=f3e1427] [cursor=pointer]:
+                    - /url: /programs/affiliate
+                - listitem [ref=f3e1429]:
+                  - link "Contact us" [ref=f3e1431] [cursor=pointer]:
+                    - /url: /contact
+                - listitem [ref=f3e1433]:
+                  - link "Privacy Policy" [ref=f3e1435] [cursor=pointer]:
+                    - /url: /privacy-policy
+                - listitem [ref=f3e1437]:
+                  - link "Terms of Use" [ref=f3e1439] [cursor=pointer]:
+                    - /url: /terms-of-use
+                - listitem [ref=f3e1441]:
+                  - link "Cookie Policy" [ref=f3e1443] [cursor=pointer]:
+                    - /url: /cookies-policy
+                - listitem [ref=f3e1445]:
+                  - link "Affiliate Terms" [ref=f3e1447] [cursor=pointer]:
+                    - /url: /affiliate-terms
+                - listitem [ref=f3e1449]:
+                  - button "Cookie preferences" [ref=f3e1451] [cursor=pointer]
+            - navigation "Social" [ref=f3e1452]:
+              - paragraph [ref=f3e1453]: Social
+              - list [ref=f3e1454]:
+                - listitem [ref=f3e1455]:
+                  - link "textura.us" [ref=f3e1457] [cursor=pointer]:
+                    - /url: https://instagram.com/textura.us
+                - listitem [ref=f3e1465]:
+                  - link "textura.eu" [ref=f3e1467] [cursor=pointer]:
+                    - /url: https://instagram.com/textura.eu
+                - listitem [ref=f3e1475]:
+                  - link "Facebook" [ref=f3e1477] [cursor=pointer]:
+                    - /url: https://www.facebook.com/textura.agency
+                - listitem [ref=f3e1485]:
+                  - link "Pinterest" [ref=f3e1487] [cursor=pointer]:
+                    - /url: https://www.pinterest.com/texturaagency/
+                - listitem [ref=f3e1495]:
+                  - link "Dzianis on X" [ref=f3e1497] [cursor=pointer]:
+                    - /url: https://x.com/thedzianis
+                - listitem [ref=f3e1505]:
+                  - link "Dzianis on LinkedIn" [ref=f3e1507] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/in/denkravchu/
+            - navigation "Contact" [ref=f3e1515]:
+              - paragraph [ref=f3e1516]: Contact
+              - list [ref=f3e1517]:
+                - listitem [ref=f3e1518]:
+                  - link "team@getlayers.ai" [ref=f3e1520] [cursor=pointer]:
+                    - /url: mailto:team@getlayers.ai
+                - listitem [ref=f3e1526]:
+                  - link "den@getlayers.ai" [ref=f3e1528] [cursor=pointer]:
+                    - /url: mailto:den@getlayers.ai
+                - listitem [ref=f3e1534]:
+                  - link "textura.agency — opens in a new tab" [ref=f3e1536] [cursor=pointer]:
+                    - /url: https://www.textura.agency
+                    - generic [aria-hidden] [ref=f3e1537]: ©
+                    - generic [ref=f3e1538]: textura.agency
+        - paragraph [ref=f3e1543]:
+          - text: © 2026 getlayers ·
+          - link "textura.agency — opens in a new tab" [ref=f3e1544] [cursor=pointer]:
+            - /url: https://www.textura.agency
+            - text: textura.agency
+        - generic [aria-hidden]:
+          - generic: g
+          - generic: e
+          - generic: t
+          - generic: l
+          - generic: a
+          - generic: "y"
+          - generic: e
+          - generic: r
+          - generic: s
+  - alert [ref=f3e1545]

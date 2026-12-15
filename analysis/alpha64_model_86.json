@@ -1,0 +1,940 @@
+{
+  "method": "METHODOLOGY.md §3, alpha frozen at 64; not re-tuned",
+  "alpha": 64,
+  "fit_file": "data/survey/train_augmented.csv",
+  "fit_file_sha256": "f272e1e89cdcab23de289f4308f13d7218e7fec20641405e261dcf3d883f9bd1",
+  "n_rows": 86,
+  "raw_rows": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    49,
+    51,
+    52,
+    53,
+    54,
+    55,
+    58,
+    59,
+    62,
+    64,
+    65,
+    67,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "family_order": [
+    "Fresh/Citrus",
+    "Aquatic",
+    "Floral",
+    "Woody",
+    "Amber",
+    "Gourmand"
+  ],
+  "target_counts": {
+    "Fresh/Citrus": 14,
+    "Aquatic": 17,
+    "Floral": 17,
+    "Woody": 12,
+    "Amber": 18,
+    "Gourmand": 8
+  },
+  "priors": {
+    "Fresh/Citrus": 0.16279069767441862,
+    "Aquatic": 0.19767441860465115,
+    "Floral": 0.19767441860465115,
+    "Woody": 0.13953488372093023,
+    "Amber": 0.20930232558139536,
+    "Gourmand": 0.09302325581395349
+  },
+  "counts": {
+    "q01": {
+      "Somewhere warm and dimly lit indoors": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 0,
+        "Floral": 4,
+        "Woody": 0,
+        "Amber": 5,
+        "Gourmand": 2
+      },
+      "On a rooftop or balcony with open air": {
+        "Fresh/Citrus": 10,
+        "Aquatic": 8,
+        "Floral": 8,
+        "Woody": 6,
+        "Amber": 6,
+        "Gourmand": 2
+      },
+      "A busy cafe or somewhere with food and people": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 2,
+        "Floral": 2,
+        "Woody": 1,
+        "Amber": 5,
+        "Gourmand": 3
+      },
+      "Walking outside somewhere green after rain": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 7,
+        "Floral": 3,
+        "Woody": 5,
+        "Amber": 2,
+        "Gourmand": 1
+      }
+    },
+    "q02": {
+      "Fresh fruit": {
+        "Fresh/Citrus": 4,
+        "Aquatic": 2,
+        "Floral": 8,
+        "Woody": 3,
+        "Amber": 2,
+        "Gourmand": 0
+      },
+      "Vanilla or caramel something": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 6,
+        "Floral": 2,
+        "Woody": 3,
+        "Amber": 8,
+        "Gourmand": 3
+      },
+      "Dark chocolate": {
+        "Fresh/Citrus": 7,
+        "Aquatic": 6,
+        "Floral": 6,
+        "Woody": 4,
+        "Amber": 5,
+        "Gourmand": 4
+      },
+      "Lemon tart or sorbet": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 3,
+        "Floral": 1,
+        "Woody": 2,
+        "Amber": 3,
+        "Gourmand": 1
+      }
+    },
+    "q03": {
+      "Fresh laundry or clean sheets": {
+        "Fresh/Citrus": 6,
+        "Aquatic": 5,
+        "Floral": 7,
+        "Woody": 2,
+        "Amber": 1,
+        "Gourmand": 1
+      },
+      "Coffee, baking or vanilla": {
+        "Fresh/Citrus": 5,
+        "Aquatic": 1,
+        "Floral": 5,
+        "Woody": 3,
+        "Amber": 12,
+        "Gourmand": 5
+      },
+      "Sea air or a swimming pool": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 4,
+        "Floral": 0,
+        "Woody": 0,
+        "Amber": 3,
+        "Gourmand": 1
+      },
+      "Cut grass, rain or forest": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 7,
+        "Floral": 5,
+        "Woody": 7,
+        "Amber": 2,
+        "Gourmand": 1
+      }
+    },
+    "q04": {
+      "Cool and crisp": {
+        "Fresh/Citrus": 13,
+        "Aquatic": 13,
+        "Floral": 11,
+        "Woody": 9,
+        "Amber": 16,
+        "Gourmand": 8
+      },
+      "Hot and sunny": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 2,
+        "Floral": 2,
+        "Woody": 1,
+        "Amber": 2,
+        "Gourmand": 0
+      },
+      "Cold and grey": {
+        "Fresh/Citrus": 0,
+        "Aquatic": 0,
+        "Floral": 3,
+        "Woody": 2,
+        "Amber": 0,
+        "Gourmand": 0
+      },
+      "Warm and humid": {
+        "Fresh/Citrus": 0,
+        "Aquatic": 2,
+        "Floral": 1,
+        "Woody": 0,
+        "Amber": 0,
+        "Gourmand": 0
+      }
+    },
+    "q05": {
+      "Hot coffee or chai": {
+        "Fresh/Citrus": 7,
+        "Aquatic": 8,
+        "Floral": 12,
+        "Woody": 4,
+        "Amber": 4,
+        "Gourmand": 3
+      },
+      "Iced citrus soda or lemonade": {
+        "Fresh/Citrus": 6,
+        "Aquatic": 6,
+        "Floral": 4,
+        "Woody": 4,
+        "Amber": 10,
+        "Gourmand": 4
+      },
+      "Sparkling water": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 3,
+        "Floral": 0,
+        "Woody": 4,
+        "Amber": 3,
+        "Gourmand": 1
+      },
+      "Something spiced": {
+        "Fresh/Citrus": 0,
+        "Aquatic": 0,
+        "Floral": 1,
+        "Woody": 0,
+        "Amber": 1,
+        "Gourmand": 0
+      }
+    },
+    "q06": {
+      "Crisp cotton or linen": {
+        "Fresh/Citrus": 8,
+        "Aquatic": 11,
+        "Floral": 12,
+        "Woody": 5,
+        "Amber": 7,
+        "Gourmand": 3
+      },
+      "Smooth cool glass or metal": {
+        "Fresh/Citrus": 3,
+        "Aquatic": 1,
+        "Floral": 0,
+        "Woody": 0,
+        "Amber": 5,
+        "Gourmand": 3
+      },
+      "Something velvety or rich": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 3,
+        "Floral": 4,
+        "Woody": 3,
+        "Amber": 3,
+        "Gourmand": 0
+      },
+      "Soft warm wool or wood": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 2,
+        "Floral": 1,
+        "Woody": 4,
+        "Amber": 3,
+        "Gourmand": 2
+      }
+    },
+    "q07": {
+      "That you seem warm and approachable": {
+        "Fresh/Citrus": 5,
+        "Aquatic": 7,
+        "Floral": 13,
+        "Woody": 8,
+        "Amber": 13,
+        "Gourmand": 3
+      },
+      "That you seem calm and put together": {
+        "Fresh/Citrus": 5,
+        "Aquatic": 8,
+        "Floral": 1,
+        "Woody": 2,
+        "Amber": 2,
+        "Gourmand": 2
+      },
+      "That you seem interesting or unusual": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 1,
+        "Floral": 2,
+        "Woody": 2,
+        "Amber": 2,
+        "Gourmand": 1
+      },
+      "Nothing particular, you'd rather not stand out": {
+        "Fresh/Citrus": 3,
+        "Aquatic": 1,
+        "Floral": 1,
+        "Woody": 0,
+        "Amber": 1,
+        "Gourmand": 2
+      }
+    },
+    "q08": {
+      "Slightly sweet": {
+        "Fresh/Citrus": 9,
+        "Aquatic": 12,
+        "Floral": 12,
+        "Woody": 6,
+        "Amber": 8,
+        "Gourmand": 3
+      },
+      "Definitely sweet": {
+        "Fresh/Citrus": 3,
+        "Aquatic": 1,
+        "Floral": 3,
+        "Woody": 0,
+        "Amber": 8,
+        "Gourmand": 3
+      },
+      "Fairly dry": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 4,
+        "Floral": 2,
+        "Woody": 3,
+        "Amber": 1,
+        "Gourmand": 1
+      },
+      "Definitely dry and sharp": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 0,
+        "Floral": 0,
+        "Woody": 3,
+        "Amber": 1,
+        "Gourmand": 1
+      }
+    },
+    "q09": {
+      "Noticeable but subtle": {
+        "Fresh/Citrus": 10,
+        "Aquatic": 12,
+        "Floral": 10,
+        "Woody": 9,
+        "Amber": 7,
+        "Gourmand": 2
+      },
+      "Clearly noticeable": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 3,
+        "Floral": 2,
+        "Woody": 1,
+        "Amber": 7,
+        "Gourmand": 4
+      },
+      "Barely there, only if someone is close": {
+        "Fresh/Citrus": 0,
+        "Aquatic": 1,
+        "Floral": 3,
+        "Woody": 2,
+        "Amber": 0,
+        "Gourmand": 1
+      },
+      "Something people comment on": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 1,
+        "Floral": 2,
+        "Woody": 0,
+        "Amber": 4,
+        "Gourmand": 1
+      }
+    },
+    "q10": {
+      "Afternoon": {
+        "Fresh/Citrus": 2,
+        "Aquatic": 2,
+        "Floral": 2,
+        "Woody": 0,
+        "Amber": 1,
+        "Gourmand": 0
+      },
+      "Evening": {
+        "Fresh/Citrus": 4,
+        "Aquatic": 7,
+        "Floral": 4,
+        "Woody": 5,
+        "Amber": 6,
+        "Gourmand": 0
+      },
+      "Late at night": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 2,
+        "Floral": 3,
+        "Woody": 0,
+        "Amber": 3,
+        "Gourmand": 0
+      },
+      "Early morning": {
+        "Fresh/Citrus": 7,
+        "Aquatic": 6,
+        "Floral": 8,
+        "Woody": 7,
+        "Amber": 8,
+        "Gourmand": 8
+      }
+    },
+    "q11": {
+      "Pinks and soft pastels": {
+        "Fresh/Citrus": 4,
+        "Aquatic": 0,
+        "Floral": 7,
+        "Woody": 0,
+        "Amber": 4,
+        "Gourmand": 1
+      },
+      "Whites, blues and pale greys": {
+        "Fresh/Citrus": 8,
+        "Aquatic": 13,
+        "Floral": 7,
+        "Woody": 9,
+        "Amber": 11,
+        "Gourmand": 6
+      },
+      "Golds, deep reds and ambers": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 3,
+        "Floral": 0,
+        "Woody": 1,
+        "Amber": 2,
+        "Gourmand": 0
+      },
+      "Greens and browns": {
+        "Fresh/Citrus": 1,
+        "Aquatic": 1,
+        "Floral": 3,
+        "Woody": 2,
+        "Amber": 1,
+        "Gourmand": 1
+      }
+    },
+    "q12": {
+      "Something new but not extreme": {
+        "Fresh/Citrus": 3,
+        "Aquatic": 4,
+        "Floral": 9,
+        "Woody": 7,
+        "Amber": 10,
+        "Gourmand": 1
+      },
+      "Mostly familiar with a small twist": {
+        "Fresh/Citrus": 6,
+        "Aquatic": 6,
+        "Floral": 5,
+        "Woody": 2,
+        "Amber": 4,
+        "Gourmand": 4
+      },
+      "The most unusual option available": {
+        "Fresh/Citrus": 0,
+        "Aquatic": 2,
+        "Floral": 1,
+        "Woody": 1,
+        "Amber": 0,
+        "Gourmand": 1
+      },
+      "Something familiar that I know works": {
+        "Fresh/Citrus": 5,
+        "Aquatic": 5,
+        "Floral": 2,
+        "Woody": 2,
+        "Amber": 4,
+        "Gourmand": 2
+      }
+    }
+  },
+  "log_weights": {
+    "q01": {
+      "Somewhere warm and dimly lit indoors": {
+        "Fresh/Citrus": -0.08019936154712387,
+        "Aquatic": -0.17185025692665915,
+        "Floral": 0.1028806631780439,
+        "Woody": -0.17185025692665915,
+        "Amber": 0.14534005014510343,
+        "Gourmand": 0.11778303565638346
+      },
+      "On a rooftop or balcony with open air": {
+        "Fresh/Citrus": 0.18734554543843063,
+        "Aquatic": 0.004514680354526834,
+        "Floral": 0.004514680354526834,
+        "Woody": 0.02843793532053341,
+        "Amber": -0.11538207411884523,
+        "Gourmand": -0.19587452319865803
+      },
+      "A busy cafe or somewhere with food and people": {
+        "Fresh/Citrus": -0.10617484795038444,
+        "Aquatic": -0.05105517080028418,
+        "Floral": -0.05105517080028418,
+        "Woody": -0.09168428268902208,
+        "Amber": 0.11936456374184282,
+        "Gourmand": 0.21024014647830191
+      },
+      "Walking outside somewhere green after rain": {
+        "Fresh/Citrus": -0.09633110893843219,
+        "Aquatic": 0.16845366501758965,
+        "Floral": -0.0591376326948566,
+        "Woody": 0.17268533004408074,
+        "Amber": -0.13277582024252474,
+        "Gourmand": -0.11666758657251787
+      }
+    },
+    "q02": {
+      "Fresh fruit": {
+        "Fresh/Citrus": 0.06496872118722599,
+        "Aquatic": -0.11318695190729039,
+        "Floral": 0.23006497169930146,
+        "Woody": 0.02967576814611654,
+        "Amber": -0.12079962919580907,
+        "Gourmand": -0.259957524436926
+      },
+      "Vanilla or caramel something": {
+        "Fresh/Citrus": -0.21537413991537643,
+        "Aquatic": 0.08113432571566015,
+        "Floral": -0.16025446276527608,
+        "Woody": -0.017391742711869107,
+        "Amber": 0.16124097405228288,
+        "Gourmand": 0.1010408545133098
+      },
+      "Dark chocolate": {
+        "Fresh/Citrus": 0.10848064299406987,
+        "Aquatic": -0.01730574709759245,
+        "Floral": -0.01730574709759245,
+        "Woody": -0.03533936644530897,
+        "Amber": -0.08827480103640158,
+        "Gourmand": 0.10848064299407006
+      },
+      "Lemon tart or sorbet": {
+        "Fresh/Citrus": 0.003752349618550372,
+        "Aquatic": 0.040945825862125994,
+        "Floral": -0.09577468395450546,
+        "Woody": 0.030239885189718176,
+        "Amber": 0.030239885189718176,
+        "Gourmand": -0.016584128015535295
+      }
+    },
+    "q03": {
+      "Fresh laundry or clean sheets": {
+        "Fresh/Citrus": 0.15935779218442087,
+        "Aquatic": 0.03758831764585147,
+        "Floral": 0.1449231676073954,
+        "Woody": -0.09337407077745839,
+        "Amber": -0.22346660090513099,
+        "Gourmand": -0.14019808398271194
+      },
+      "Coffee, baking or vanilla": {
+        "Fresh/Citrus": -0.003012050469991721,
+        "Aquatic": -0.31891823526871516,
+        "Floral": -0.0619412777011815,
+        "Woody": -0.10536051565782616,
+        "Amber": 0.2446646873680901,
+        "Gourmand": 0.21468684129598628
+      },
+      "Sea air or a swimming pool": {
+        "Fresh/Citrus": 0.03042059670071172,
+        "Aquatic": 0.12954891026020524,
+        "Floral": -0.14518200984449797,
+        "Woody": -0.14518200984449783,
+        "Amber": 0.05690813227187958,
+        "Gourmand": 0.010084119066626008
+      },
+      "Cut grass, rain or forest": {
+        "Fresh/Citrus": -0.21537413991537643,
+        "Aquatic": 0.13336234520631943,
+        "Floral": 0.02602749524477545,
+        "Woody": 0.2717512503795867,
+        "Amber": -0.1678671400537949,
+        "Gourmand": -0.15175890638378786
+      }
+    },
+    "q04": {
+      "Cool and crisp": {
+        "Fresh/Citrus": 0.07098094371233754,
+        "Aquatic": -0.03211694419367951,
+        "Floral": -0.11329356739862206,
+        "Woody": -0.04191089561563671,
+        "Amber": 0.04697219741967209,
+        "Gourmand": 0.1127954941453445
+      },
+      "Hot and sunny": {
+        "Fresh/Citrus": -0.026132140276847942,
+        "Aquatic": 0.028987536873252406,
+        "Floral": 0.028987536873252406,
+        "Woody": -0.011641575015485755,
+        "Amber": 0.021374859584733612,
+        "Gourmand": -0.11778303565638339
+      },
+      "Cold and grey": {
+        "Fresh/Citrus": -0.07522342123758752,
+        "Aquatic": -0.07522342123758752,
+        "Floral": 0.13757266155119757,
+        "Woody": 0.12686672087878983,
+        "Amber": -0.07522342123758752,
+        "Gourmand": -0.07522342123758752
+      },
+      "Warm and humid": {
+        "Fresh/Citrus": -0.04580953603129422,
+        "Aquatic": 0.1009610364983415,
+        "Floral": 0.03026603694085964,
+        "Woody": -0.04580953603129422,
+        "Amber": -0.04580953603129422,
+        "Gourmand": -0.04580953603129422
+      }
+    },
+    "q05": {
+      "Hot coffee or chai": {
+        "Fresh/Citrus": 0.04785602117763514,
+        "Aquatic": 0.02393276621162836,
+        "Floral": 0.20098521032557115,
+        "Woody": -0.09596398826174371,
+        "Amber": -0.20479441264601314,
+        "Gourmand": -0.05802384011637738
+      },
+      "Iced citrus soda or lemonade": {
+        "Fresh/Citrus": 0.028737609767356946,
+        "Aquatic": -0.037925034300328044,
+        "Floral": -0.15135347520619707,
+        "Woody": -0.05595865364804449,
+        "Amber": 0.13154529465289322,
+        "Gourmand": 0.08786135579133425
+      },
+      "Sparkling water": {
+        "Fresh/Citrus": -0.08019936154712387,
+        "Aquatic": 0.040945825862125994,
+        "Floral": -0.17185025692665915,
+        "Woody": 0.1982754847361963,
+        "Amber": 0.030239885189718176,
+        "Gourmand": -0.016584128015535295
+      },
+      "Something spiced": {
+        "Fresh/Citrus": -0.03077165866675366,
+        "Aquatic": -0.03077165866675366,
+        "Floral": 0.04530391430540017,
+        "Woody": -0.03077165866675366,
+        "Amber": 0.04122595332195126,
+        "Gourmand": -0.03077165866675366
+      }
+    },
+    "q06": {
+      "Crisp cotton or linen": {
+        "Fresh/Citrus": 0.028170876966696224,
+        "Aquatic": 0.08406586675987311,
+        "Floral": 0.1254776578174259,
+        "Woody": -0.09697823690502186,
+        "Amber": -0.1211979507564524,
+        "Gourmand": -0.1335313926245225
+      },
+      "Smooth cool glass or metal": {
+        "Fresh/Citrus": 0.08119877716645509,
+        "Aquatic": -0.09577468395450546,
+        "Floral": -0.17185025692665915,
+        "Woody": -0.17185025692665915,
+        "Amber": 0.14534005014510343,
+        "Gourmand": 0.23621563288156255
+      },
+      "Something velvety or rich": {
+        "Fresh/Citrus": -0.034962162562139854,
+        "Aquatic": 0.0022313136814355906,
+        "Floral": 0.06416615099735352,
+        "Woody": 0.07906852347569303,
+        "Amber": -0.008474626990972121,
+        "Gourmand": -0.2105647691073495
+      },
+      "Soft warm wool or wood": {
+        "Fresh/Citrus": -0.09327144311447658,
+        "Aquatic": -0.03815176596437629,
+        "Floral": -0.10884676552185822,
+        "Woody": 0.18520340316884362,
+        "Amber": 0.017167803622365498,
+        "Gourmand": 0.10471095408903057
+      }
+    },
+    "q07": {
+      "That you seem warm and approachable": {
+        "Fresh/Citrus": -0.1765229775817914,
+        "Aquatic": -0.12811735485143735,
+        "Floral": 0.13833503704489128,
+        "Woody": 0.07115376025629064,
+        "Amber": 0.10977553386694304,
+        "Gourmand": -0.1604388455444469
+      },
+      "That you seem calm and put together": {
+        "Fresh/Citrus": 0.12004804228723547,
+        "Aquatic": 0.2180887806525857,
+        "Floral": -0.19585814251148798,
+        "Woody": -0.06984357336726432,
+        "Amber": -0.13277582024252474,
+        "Gourmand": 0.017699577099400857
+      },
+      "That you seem interesting or unusual": {
+        "Fresh/Citrus": -0.039925462409183855,
+        "Aquatic": -0.055500784816565445,
+        "Floral": 0.015194214740916532,
+        "Woody": 0.07051378432765813,
+        "Amber": 0.007581537452397753,
+        "Gourmand": 0.023689771122404665
+      },
+      "Nothing particular, you'd rather not stand out": {
+        "Fresh/Citrus": 0.13526599843673087,
+        "Aquatic": -0.0417074626842296,
+        "Floral": -0.0417074626842296,
+        "Woody": -0.11778303565638351,
+        "Amber": -0.04578542366767868,
+        "Gourmand": 0.17185025692665923
+      }
+    },
+    "q08": {
+      "Slightly sweet": {
+        "Fresh/Citrus": 0.04532312740104658,
+        "Aquatic": 0.0897595752153467,
+        "Floral": 0.0897595752153467,
+        "Woody": -0.06336961393258937,
+        "Amber": -0.10904935568762879,
+        "Gourmand": -0.16924947522660183
+      },
+      "Definitely sweet": {
+        "Fresh/Citrus": 0.00521287018853299,
+        "Aquatic": -0.17176059093242732,
+        "Floral": -0.03504008111579607,
+        "Woody": -0.2478361639045812,
+        "Amber": 0.2204298454426136,
+        "Gourmand": 0.16022972590364054
+      },
+      "Fairly dry": {
+        "Fresh/Citrus": -0.08019936154712387,
+        "Aquatic": 0.1028806631780439,
+        "Floral": -0.02507968439702343,
+        "Woody": 0.11778303565638346,
+        "Amber": -0.0998526449379544,
+        "Gourmand": -0.016584128015535295
+      },
+      "Definitely dry and sharp": {
+        "Fresh/Citrus": 0.002038736689848309,
+        "Aquatic": -0.08961215868968704,
+        "Floral": -0.08961215868968704,
+        "Woody": 0.20002113389335563,
+        "Amber": -0.01761454670098232,
+        "Gourmand": 0.0656539702214368
+      }
+    },
+    "q09": {
+      "Noticeable but subtle": {
+        "Fresh/Citrus": 0.0955379961853079,
+        "Aquatic": 0.0897595752153467,
+        "Floral": 0.005146691751769001,
+        "Woody": 0.11973045594077908,
+        "Amber": -0.15691603335853183,
+        "Gourmand": -0.2876820724517809
+      },
+      "Clearly noticeable": {
+        "Fresh/Citrus": -0.08435491789171638,
+        "Aquatic": -0.047161441648140824,
+        "Floral": -0.11318695190729039,
+        "Woody": -0.15381606379602836,
+        "Amber": 0.16044180723936569,
+        "Gourmand": 0.2539882266653083
+      },
+      "Barely there, only if someone is close": {
+        "Fresh/Citrus": -0.10379679368164355,
+        "Aquatic": -0.027721220709489826,
+        "Floral": 0.10899928910714175,
+        "Woody": 0.09829334843473399,
+        "Amber": -0.10379679368164355,
+        "Gourmand": 0.051469335229480426
+      },
+      "Something people comment on": {
+        "Fresh/Citrus": 0.03042059670071172,
+        "Aquatic": -0.0691064368723441,
+        "Floral": 0.0015885626851379615,
+        "Woody": -0.14518200984449783,
+        "Amber": 0.11611330743408811,
+        "Gourmand": 0.010084119066626008
+      }
+    },
+    "q10": {
+      "Afternoon": {
+        "Fresh/Citrus": 0.07180581286356605,
+        "Aquatic": 0.04297377884799211,
+        "Floral": 0.04297377884799211,
+        "Woody": -0.10379679368164367,
+        "Amber": -0.0317991816929386,
+        "Gourmand": -0.10379679368164367
+      },
+      "Evening": {
+        "Fresh/Citrus": -0.016000341346441075,
+        "Aquatic": 0.09946079353063808,
+        "Floral": -0.0661956668658901,
+        "Woody": 0.10369245855712919,
+        "Amber": 0.02919915469226235,
+        "Gourmand": -0.3409265869705933
+      },
+      "Late at night": {
+        "Fresh/Citrus": -0.039925462409183855,
+        "Aquatic": 0.015194214740916532,
+        "Floral": 0.08121972500006601,
+        "Woody": -0.13157635778871932,
+        "Amber": 0.07051378432765834,
+        "Gourmand": -0.1315763577887192
+      },
+      "Early morning": {
+        "Fresh/Citrus": -0.009302392662313561,
+        "Aquatic": -0.13508878275397587,
+        "Floral": -0.03322564762832028,
+        "Woody": 0.05552814190995052,
+        "Amber": -0.05498213441735306,
+        "Gourmand": 0.32850406697203605
+      }
+    },
+    "q11": {
+      "Pinks and soft pastels": {
+        "Fresh/Citrus": 0.10178269430994238,
+        "Aquatic": -0.2231435513142097,
+        "Floral": 0.21724382918702168,
+        "Woody": -0.2231435513142097,
+        "Amber": 0.038151765964376326,
+        "Gourmand": -0.06787742240308585
+      },
+      "Whites, blues and pale greys": {
+        "Fresh/Citrus": -0.04203338170655231,
+        "Aquatic": 0.09503823129156712,
+        "Floral": -0.17141416060476156,
+        "Woody": 0.08524427986960971,
+        "Amber": -0.012316593405586872,
+        "Gourmand": 0.08524427986960971
+      },
+      "Golds, deep reds and ambers": {
+        "Fresh/Citrus": -0.012145898302108228,
+        "Aquatic": 0.10899928910714175,
+        "Floral": -0.10379679368164355,
+        "Woody": 0.0023446669592540547,
+        "Amber": 0.03536110155947348,
+        "Gourmand": -0.10379679368164367
+      },
+      "Greens and browns": {
+        "Fresh/Citrus": -0.039925462409183855,
+        "Aquatic": -0.055500784816565445,
+        "Floral": 0.08121972500006601,
+        "Woody": 0.07051378432765813,
+        "Amber": -0.059578745800014404,
+        "Gourmand": 0.023689771122404665
+      }
+    },
+    "q12": {
+      "Something new but not extreme": {
+        "Fresh/Citrus": -0.1730353612177857,
+        "Aquatic": -0.15135347520619707,
+        "Floral": 0.1112256351102244,
+        "Woody": 0.15269189036359837,
+        "Amber": 0.13154529465289322,
+        "Gourmand": -0.27081826639977613
+      },
+      "Mostly familiar with a small twist": {
+        "Fresh/Citrus": 0.10284558192107866,
+        "Aquatic": 0.03618293785339377,
+        "Floral": -0.018923892617490706,
+        "Woody": -0.14988628104080085,
+        "Amber": -0.09068110587859209,
+        "Gourmand": 0.16196932794505617
+      },
+      "The most unusual option available": {
+        "Fresh/Citrus": -0.07522342123758752,
+        "Aquatic": 0.07154715129204826,
+        "Floral": 0.0008521517345662729,
+        "Woody": 0.03091803940331009,
+        "Amber": -0.07522342123758752,
+        "Gourmand": 0.08004270767353636
+      },
+      "Something familiar that I know works": {
+        "Fresh/Citrus": 0.12004804228723547,
+        "Aquatic": 0.061118815056045744,
+        "Floral": -0.1251631429540059,
+        "Woody": -0.06984357336726432,
+        "Amber": -0.010638398205055643,
+        "Gourmand": 0.017699577099400857
+      }
+    }
+  },
+  "score": "score(t) = log pi(t) + sum_q log_weights[q][a_q][t] (0 for unseen answers); p = softmax(score)"
+}

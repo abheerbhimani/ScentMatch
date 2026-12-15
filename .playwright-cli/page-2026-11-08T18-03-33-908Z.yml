@@ -1,0 +1,215 @@
+- generic [active] [ref=f145e1]:
+  - generic [ref=f145e3]:
+    - link "Skip to content" [ref=f145e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=f145e5]:
+      - generic [ref=f145e6]:
+        - button [ref=f145e7] [cursor=pointer]:
+          - img "Menu icon" [ref=f145e8]
+          - text: Menu
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - button "Close menu":
+                    - generic: Menu
+                - generic:
+                  - search:
+                    - generic:
+                      - img "Search icon"
+                      - searchbox "Search"
+                - generic:
+                  - link "Account":
+                    - /url: /eu_en/login
+                  - link "Wishlist":
+                    - /url: /eu_en/my-account/wishlist
+        - button "Open Minicart" [ref=f145e9] [cursor=pointer]: Cart (0)
+        - link "Byredo Company Logo" [ref=f145e10] [cursor=pointer]:
+          - /url: /eu_en
+    - main [ref=f145e14]:
+      - generic [ref=f145e15]:
+        - generic [ref=f145e17]:
+          - generic [ref=f145e18]:
+            - generic [ref=f145e19]:
+              - generic [ref=f145e20]:
+                - 'button "Unmute sound: Homepage Holiday 26 | Hero 1 Video | Desktop" [ref=f145e21] [cursor=pointer]':
+                  - img "Sound off icon" [ref=f145e22]
+                - 'button "Pause video: Homepage Holiday 26 | Hero 1 Video | Desktop" [ref=f145e23] [cursor=pointer]':
+                  - img "Pause icon" [ref=f145e24]
+              - link "Video campaign of a family in holiday mood and setting" [ref=f145e25] [cursor=pointer]:
+                - /url: https://www.byredo.com/eu_en/holiday-campaign
+                - generic "Byredo Homepage video" [ref=f145e27]
+            - link "Holiday Selection" [ref=f145e29] [cursor=pointer]:
+              - /url: https://www.byredo.com/eu_en/c/holiday-selection
+              - img "A couple in a red wall standing" [ref=f145e31]
+          - progressbar "Video progress" [ref=f145e42]
+        - link [ref=f145e50] [cursor=pointer]:
+          - /url: https://www.byredo.com/eu_en/holiday-campaign
+          - generic [ref=f145e51]:
+            - heading "Discover the campaign" [level=5] [ref=f145e52]
+            - heading "A MIDWINTER’S TALE" [level=4] [ref=f145e53]
+            - button "Discover" [ref=f145e54]
+    - contentinfo [ref=f145e55]:
+      - generic [ref=f145e56]:
+        - generic [ref=f145e57]:
+          - link "Byredo Company Logo" [ref=f145e58] [cursor=pointer]:
+            - /url: /eu_en
+            - img "Byredo Company Logo" [ref=f145e59]
+          - generic [ref=f145e60]:
+            - paragraph [ref=f145e61]: Stay in the know
+            - paragraph [ref=f145e62]: Receive personalized email updates, launch annoucement, and exclusive access based on your interests.
+            - generic [ref=f145e66]:
+              - generic [ref=f145e67]: Email address *
+              - textbox "Email address *" [ref=f145e68]
+              - button "Submit newsletter" [ref=f145e69] [cursor=pointer]:
+                - img "Right arrow icon" [ref=f145e70]
+            - generic [ref=f145e71]:
+              - text: By clicking Send, I agree to receive commercial communications from Byredo through any channel including news about new launches, exclusive offers, inspirations and event details, in accordance with the
+              - link "Terms of Use" [ref=f145e72] [cursor=pointer]:
+                - /url: /eu_en/terms-of-use
+              - text: and the
+              - link "Privacy Policy" [ref=f145e73] [cursor=pointer]:
+                - /url: /eu_en/privacy-policy
+              - text: .
+            - generic [ref=f145e74]:
+              - text: This site is protected by reCAPTCHA and the Google
+              - link "Privacy Policy" [ref=f145e75] [cursor=pointer]:
+                - /url: https://policies.google.com/privacy
+              - text: and
+              - link "Terms of Service" [ref=f145e76] [cursor=pointer]:
+                - /url: https://policies.google.com/terms
+              - text: apply.
+        - region "Footer navigation" [ref=f145e77]:
+          - navigation "Customer services" [ref=f145e78]:
+            - heading "Customer services" [level=2] [ref=f145e79]
+            - list [ref=f145e80]:
+              - listitem [ref=f145e81]:
+                - button "Live Chat Assistance" [ref=f145e82] [cursor=pointer]
+              - listitem [ref=f145e83]:
+                - link "Contact" [ref=f145e84] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/help
+              - listitem [ref=f145e85]:
+                - link "FAQ" [ref=f145e86] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/frequently-asked-questions
+              - listitem [ref=f145e87]:
+                - link "Shipping" [ref=f145e88] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/shipping
+              - listitem [ref=f145e89]:
+                - link "Returns" [ref=f145e90] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/returns
+              - listitem [ref=f145e91]:
+                - link "Track My Order" [ref=f145e92] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/track-my-order
+              - listitem [ref=f145e93]:
+                - link "Manage your preferences" [ref=f145e94] [cursor=pointer]:
+                  - /url: https://byredo-privacy.my.onetrust.com/ui/#/preferences/multipage/login/64d6cbb4-c636-4244-81e4-aff7c7d4d7b1?language=en
+              - listitem [ref=f145e95]:
+                - link "Request a withdrawal" [ref=f145e96] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/withdrawal
+          - navigation "Legal" [ref=f145e97]:
+            - heading "Legal" [level=2] [ref=f145e98]
+            - list [ref=f145e99]:
+              - listitem [ref=f145e100]:
+                - link "Terms & conditions" [ref=f145e101] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/terms-and-conditions
+              - listitem [ref=f145e102]:
+                - link "Privacy policy" [ref=f145e103] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/privacy-policy
+              - listitem [ref=f145e104]:
+                - link "Cookie policy" [ref=f145e105] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/cookie-policy
+              - listitem [ref=f145e106]:
+                - link "Terms of use" [ref=f145e107] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/terms-of-use
+              - listitem [ref=f145e108]:
+                - link "Accessibility Statement" [ref=f145e109] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/accessibility
+              - listitem [ref=f145e110]:
+                - link "Level access accessibility" [ref=f145e111] [cursor=pointer]:
+                  - /url: https://www.levelaccess.com/a/byredo?utm_source=byredohomepage&utm_medium=iconlarge&utm_term=eachannelpage&utm_content=header&utm_campaign=byredo
+              - listitem [ref=f145e112]:
+                - button "Cookies Settings" [ref=f145e113] [cursor=pointer]
+              - listitem [ref=f145e114]:
+                - link "Legal Guarantee Notice" [ref=f145e115] [cursor=pointer]:
+                  - /url: https://byredo.com/media/legal/legal_guarantee_notice_en.pdf
+              - listitem [ref=f145e116]:
+                - link "Site map" [ref=f145e117] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/site-map
+          - navigation "Exclusive services" [ref=f145e118]:
+            - heading "Exclusive services" [level=2] [ref=f145e119]
+            - list [ref=f145e120]:
+              - listitem [ref=f145e121]:
+                - link "FREE SHIPPING" [ref=f145e122] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#free-shipping
+              - listitem [ref=f145e123]:
+                - link "30 DAYS FREE RETURNS" [ref=f145e124] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#free-returns
+              - listitem [ref=f145e125]:
+                - link "Free samples of your choice" [ref=f145e126] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#free-samples
+              - listitem [ref=f145e127]:
+                - link "Gift Finder New" [ref=f145e128] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/gift-finder
+                  - text: Gift Finder
+                  - generic [ref=f145e129]: New
+              - listitem [ref=f145e130]:
+                - link "TRY IT FIRST" [ref=f145e131] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/try-it-first
+              - listitem [ref=f145e132]:
+                - link "Byredo Gift Wrapping" [ref=f145e133] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#gift-wrapping
+              - listitem [ref=f145e134]:
+                - link "Digital Gift Card" [ref=f145e135] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#gift-card
+              - listitem [ref=f145e136]:
+                - link "Personalized Message" [ref=f145e137] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#personalized-message
+              - listitem [ref=f145e138]:
+                - link "Secure payments" [ref=f145e139] [cursor=pointer]:
+                  - /url: https://www.byredo.com/eu_en/byredo-services#secure-payments
+      - generic [ref=f145e140]:
+        - separator [ref=f145e141]
+        - generic [ref=f145e142]:
+          - paragraph [ref=f145e143]: © 2026 BYREDO
+          - generic [ref=f145e144]:
+            - link "Facebook" [ref=f145e145] [cursor=pointer]:
+              - /url: https://www.facebook.com/byredo/
+            - link "Instagram" [ref=f145e146] [cursor=pointer]:
+              - /url: https://www.instagram.com/officialbyredo/
+            - link "LinkedIn" [ref=f145e147] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/byredo/
+            - link "Tiktok" [ref=f145e148] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@byredo
+            - link "Pinterest" [ref=f145e149] [cursor=pointer]:
+              - /url: https://pinterest.com/officialbyredo/
+            - link "Youtube" [ref=f145e150] [cursor=pointer]:
+              - /url: /eu_en
+          - generic [ref=f145e151]:
+            - link "Accessibility statement (opens in a new tab)" [ref=f145e153] [cursor=pointer]:
+              - /url: https://levelaccess.com/a/byredo
+              - img "My accessibility icon" [ref=f145e154]
+            - 'button "Select your location: Europe (€) | English" [ref=f145e155] [cursor=pointer]':
+              - img "eu_en" [ref=f145e156]
+              - generic [ref=f145e157]: Europe (€) | English
+  - alert [ref=f145e158]
+  - dialog "Privacy" [ref=f145e161]:
+    - generic [ref=f145e163]:
+      - generic [ref=f145e166]:
+        - text: We use cookies on this site, both our own and those belonging to third parties. They
+        - strong [ref=f145e167]: improve your browsing experience, analyse our services, and show you advertising related to your preferences
+        - text: ", based on a profile drawn from your browsing habits (such as which pages you've visited). You can get more information about cookies on our"
+        - strong [ref=f145e168]: Cookie Policy
+        - text: page. You can accept all cookies by clicking on "
+        - strong [ref=f145e169]: Accept All Cookies
+        - text: "\", configure their use by clicking on \""
+        - strong [ref=f145e170]: Cookie Settings
+        - text: "\", or install only essential cookies by clicking on \""
+        - strong [ref=f145e171]: Required only
+        - text: "\"."
+        - link "More information about your privacy, opens in a new tab" [ref=f145e172] [cursor=pointer]:
+          - /url: https://www.byredo.com/cookie-policy
+          - text: Cookie Policy
+      - generic [ref=f145e174]:
+        - button "Cookies Settings, Opens the preference center dialog" [ref=f145e175] [cursor=pointer]: Cookies Settings
+        - button "Accept All Cookies" [ref=f145e176] [cursor=pointer]

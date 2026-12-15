@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+screenshots/
+.impeccable/
+.taste/
+.playwright/
+.playwright-cli/
+.21st/
+.codex/
+.cursor/
+.claude/skills/
+frontend/dist/

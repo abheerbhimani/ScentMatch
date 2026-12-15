@@ -1,0 +1,124 @@
+{
+  "questions": [
+    {
+      "id": "q01",
+      "text": "It's a free Saturday evening. Where would you rather be?",
+      "options": [
+        "On a rooftop or balcony with open air",
+        "Somewhere warm and dimly lit indoors",
+        "Walking outside somewhere green after rain",
+        "A busy cafe or somewhere with food and people"
+      ]
+    },
+    {
+      "id": "q02",
+      "text": "Which dessert would you actually pick?",
+      "options": [
+        "Lemon tart or sorbet",
+        "Vanilla or caramel something",
+        "Dark chocolate",
+        "Fresh fruit"
+      ]
+    },
+    {
+      "id": "q03",
+      "text": "Which of these smells do you like most in everyday life?",
+      "options": [
+        "Fresh laundry or clean sheets",
+        "Coffee, baking or vanilla",
+        "Cut grass, rain or forest",
+        "Sea air or a swimming pool"
+      ]
+    },
+    {
+      "id": "q04",
+      "text": "What weather do you feel best in?",
+      "options": [
+        "Hot and sunny",
+        "Cool and crisp",
+        "Warm and humid",
+        "Cold and grey"
+      ]
+    },
+    {
+      "id": "q05",
+      "text": "Which drink would you order?",
+      "options": [
+        "Iced citrus soda or lemonade",
+        "Hot coffee or chai",
+        "Sparkling water",
+        "Something spiced"
+      ]
+    },
+    {
+      "id": "q06",
+      "text": "Which material or texture appeals to you most?",
+      "options": [
+        "Smooth cool glass or metal",
+        "Soft warm wool or wood",
+        "Crisp cotton or linen",
+        "Something velvety or rich"
+      ]
+    },
+    {
+      "id": "q07",
+      "text": "When you walk into a room, what would you rather people notice?",
+      "options": [
+        "That you seem calm and put together",
+        "That you seem warm and approachable",
+        "That you seem interesting or unusual",
+        "Nothing particular, you'd rather not stand out"
+      ]
+    },
+    {
+      "id": "q08",
+      "text": "Do you prefer things that are sweet or things that are dry and sharp?",
+      "options": [
+        "Definitely sweet",
+        "Slightly sweet",
+        "Fairly dry",
+        "Definitely dry and sharp"
+      ]
+    },
+    {
+      "id": "q09",
+      "text": "How noticeable would you want a fragrance to be?",
+      "options": [
+        "Barely there, only if someone is close",
+        "Noticeable but subtle",
+        "Clearly noticeable",
+        "Something people comment on"
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "When are you most active or most yourself?",
+      "options": [
+        "Early morning",
+        "Afternoon",
+        "Evening",
+        "Late at night"
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "Which colour palette are you drawn to?",
+      "options": [
+        "Whites, blues and pale greys",
+        "Greens and browns",
+        "Golds, deep reds and ambers",
+        "Pinks and soft pastels"
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "When choosing something new, are you more likely to pick something familiar or something unusual?",
+      "options": [
+        "Something familiar that I know works",
+        "Mostly familiar with a small twist",
+        "Something new but not extreme",
+        "The most unusual option available"
+      ]
+    }
+  ]
+}

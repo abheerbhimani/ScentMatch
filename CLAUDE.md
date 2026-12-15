@@ -16,13 +16,13 @@ If these conflict, stop and ask. Don't silently pick one.
 ## Non-negotiable product rules
 
 - Exactly six user-facing families, always in this order: **Fresh/Citrus, Aquatic, Floral, Woody, Amber, Gourmand.** No other dimensions and no personality traits.
-- **Training/validation split:** about 70 Google Form responses. 50 are for training and 20 are held out. The 20 validation responses are not read, loaded or used for tuning until the weights are frozen. Keep them in a separate file that training code never opens.
+- **Training/validation split:** 106 Google Form responses. 86 are for training (`data/survey/train_augmented.csv`) and 20 are held out (`data/holdout/validation.csv`). The weights are frozen (α = 64, fitted on the 86). The 20 validation responses stay completely untouched until they are scored once; training and app code never open that file.
 - **Result structure is locked:** 1 top pick plus up to 3 alternatives.
   - With 4 or more valid matches, show 1 + 3.
   - With fewer, show only the valid ones.
   - With zero, show an honest no-match state.
   - Never pad with weak, duplicate, irrelevant or invented fragrances.
-- **Quiz questions and survey responses come only from the real sources.** Never invent, reword or simulate the 12 questions or any of the ~70 Google Form responses. If they aren't in the repo yet, the feature waits for them.
+- **Quiz questions and survey responses come only from the real sources.** Never invent, reword or simulate the 12 questions or any of the 106 Google Form responses. If they aren't in the repo yet, the feature waits for them.
 - **Match tiers** appear only after thresholds are defensibly established on the held-out set. Never invent thresholds, percentages or tier names.
 - **Nothing is fabricated:**
   - no survey results, users, testimonials, partnerships, scientific or accuracy claims
@@ -53,7 +53,7 @@ data/       SQLite DB, schema, seed scripts, anonymised survey CSVs (training an
             data/raw/ holds the raw Google Form export locally and is git-ignored.
 ```
 
-(These folders don't exist yet. Create them only when implementation is approved.)
+(The fragrance catalogue's source of truth is `data/catalogue/fragrances.json`; `backend/catalogue.py` builds the git-ignored `data/scentmatch.db` from it, automatically if it is missing.)
 
 - The API contract (request/response shapes) is written down before either side is built.
 - Validate all input at the Flask boundary: 12 answers, known option IDs. Reject anything else with a clear 4xx.
@@ -101,12 +101,24 @@ data/       SQLite DB, schema, seed scripts, anonymised survey CSVs (training an
 
 ## Commands
 
-None yet: no code exists. Add dev, test and build commands here as soon as they exist.
+Run from the repo root:
 
-## Open design hypothesis
+| Task | Command |
+|---|---|
+| API (Flask, http://127.0.0.1:5001) | `.venv/bin/python -m backend.app` |
+| Frontend dev server (http://localhost:5173, proxies `/api`) | `cd frontend && npm run dev` |
+| Python tests (recommender + API) | `.venv/bin/python -m unittest discover -v` |
+| Frontend unit tests (browse helpers; Node's built-in runner) | `cd frontend && npm test` |
+| Frontend lint / build | `cd frontend && npm run lint` / `npm run build` |
+| Rebuild the fragrance database from the JSON | `.venv/bin/python -m backend.catalogue` |
+| Frame product photographs (sources in git-ignored `data/catalogue/photo-sources/`) | `.venv/bin/python -I data/catalogue/prepare_images.py [id ...]` |
 
-The typography (Archivo + Newsreader) is provisional. Once the first real screens render, run a visual review before treating it as final (see DESIGN.md → Typography).
+## Typography
+
+**General Sans** for everything (ITF Free Font License: self-hosted, unmodified, and git-ignored because the licence forbids redistribution through public repositories). Chosen at the user's direction with the Nocturne rebuild (2026-11-09) after comparing General Sans, Satoshi, Geist, Inter, Helvetica Neue and two serif pairings on the dark ground (NOCTURNE_REBUILD.md §3, DESIGN.md → Typography). Bodoni Moda (SIL OFL 1.1) stays in `frontend/public/fonts/` with its licence, unused by the interface. `frontend/public/fonts/README.md` says where to get General Sans.
+
+Motion: GSAP 3.15.0 with ScrollTrigger is the one scroll-animation coordinator, over native scrolling (no Lenis, no pinning, no snapping); see DESIGN.md → Motion.
 
 ## Repository
 
-A Git repository (initialised before any application code). Commit only when asked. Keep secrets, `.venv/`, `node_modules/` and local config out of Git (`.gitignore`). **Never commit the raw Google Form export.** Only the anonymised, cleaned dataset may be committed, following PRODUCT.md → Survey data handling. Before staging any data file, check that it contains no names, emails or other identifying fields. Never create synthetic survey responses.
+A Git repository (initialised before any application code). Commit only when asked. Keep secrets, `.venv/`, `node_modules/` and local config out of Git (`.gitignore`). **Never commit the raw Google Form export.** Makers' product photographs carry no redistribution licence: never commit `data/catalogue/photo-sources/`, and keep `frontend/public/images/fragrances/` out of any public repository (data/catalogue/IMAGE_AUDIT.md). Only the anonymised, cleaned dataset may be committed, following PRODUCT.md → Survey data handling. Before staging any data file, check that it contains no names, emails or other identifying fields. Never create synthetic survey responses.

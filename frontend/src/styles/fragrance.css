@@ -1,0 +1,84 @@
+/* Fragrance photographs, labels and entries (ui/Fragrance.jsx). Tokens from tokens.css. */
+
+/* A product photograph: every image is a 4:5 frame with the bottle at one scale (prepare_images.py); the
+   maker's white ground is multiplied onto porcelain, so photographs from different makers sit together. */
+.product-shot { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--porcelain); }
+.product-shot picture { display: contents; }
+.product-shot img { display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; transition: transform var(--duration-very-slow) var(--ease-smooth-out); }
+/* The floor shadow under a bottle deepens as it leans in. */
+.product-shot::after {
+  content: '';
+  position: absolute;
+  left: 22%;
+  right: 22%;
+  bottom: 9%;
+  height: 7%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, var(--shadow-floor), transparent);
+  opacity: 0;
+  transform: scaleX(0.8);
+  transition: opacity var(--duration-very-slow) var(--ease-smooth-out), transform var(--duration-very-slow) var(--ease-smooth-out);
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+/* A typeset label for a fragrance with no usable photograph: the same frame and ground. It never imitates a bottle. */
+.frag-label {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--s3);
+  aspect-ratio: 4 / 5;
+  padding: 13% 12% 12%;
+  background: var(--porcelain);
+  color: var(--porcelain-ink);
+  text-align: center;
+  container-type: inline-size;
+}
+.frag-label::before { content: ''; position: absolute; inset: 6%; pointer-events: none; border: 1px solid var(--bronze); }
+.frag-label-brand { font: 600 clamp(0.5625rem, 5.6cqi, 0.75rem) / 1.3 var(--font); letter-spacing: 0.18em; text-transform: uppercase; }
+.frag-label-name { align-self: center; font: 300 clamp(1.25rem, 12cqi, 2.5rem) / 1.02 var(--font); letter-spacing: -0.03em; text-wrap: balance; overflow-wrap: break-word; }
+.frag-label-foot { justify-self: center; padding-top: var(--s2); border-top: 1px solid var(--bronze); font: 500 clamp(0.5625rem, 5cqi, 0.6875rem) / 1.3 var(--font); letter-spacing: 0.12em; text-transform: uppercase; }
+
+/* ---------- cards (rails, grids, catalogue rooms): the whole card is one link ---------- */
+.frag-card { position: relative; display: grid; gap: var(--s1); align-content: start; min-width: 0; }
+.frag-card .frag-media { margin-bottom: var(--s4); }
+.frag-card-brand { color: var(--ivory-soft); }
+.frag-card-name a { color: inherit; text-decoration: none; text-decoration-color: var(--champagne); }
+.frag-card-name a::after { content: ''; position: absolute; inset: 0; }
+.frag-card-meta { color: var(--ivory-soft); }
+.frag-card-notes { margin-top: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--rule); font-size: var(--fs-caption); line-height: 1.45; color: var(--ivory-soft); text-wrap: pretty; }
+.frag-card.is-showcase .frag-media { margin-bottom: var(--s6); }
+.frag-card.is-showcase .frag-card-name { font-size: clamp(1.25rem, 1rem + 0.9vw, 1.75rem); font-weight: 400; letter-spacing: -0.02em; }
+@media (max-width: 639px) {
+  .frag-card.is-showcase .frag-media { margin-bottom: var(--s4); }
+  .frag-card.is-showcase .frag-card-notes { display: none; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .frag-card:hover .frag-card-name a { text-decoration-line: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+  .frag-card:hover .product-shot img, .frag-entry .frag-media:hover .product-shot img { transform: translateY(-1.5%) scale(1.04); }
+  .frag-card:hover .product-shot::after, .frag-entry .frag-media:hover .product-shot::after { opacity: 1; transform: none; }
+}
+.frag-card:focus-within .product-shot { outline: 2px solid var(--champagne); outline-offset: 3px; }
+.frag-card-name a:focus-visible { outline: none; }
+
+/* ---------- entries (the result's picks) ---------- */
+.frag-entry { display: grid; gap: var(--s6); align-items: start; }
+.frag-entry .frag-media { display: block; color: inherit; text-decoration: none; }
+.frag-body { display: grid; gap: var(--s3); align-content: start; justify-items: start; min-width: 0; }
+.frag-body :is(h2, h3, h4) a { color: inherit; text-decoration: none; }
+.frag-tag { color: var(--champagne); }
+.frag-brand { font-weight: 500; }
+.frag-family { font-size: 0.875rem; color: var(--ivory-soft); }
+.frag-description { max-width: 52ch; color: var(--ivory-soft); }
+.frag-notes, .frag-why { display: grid; gap: var(--s1); max-width: 52ch; font-size: 0.9375rem; line-height: 1.5; }
+.frag-why { padding-top: var(--s3); border-top: 1px solid var(--rule); }
+.frag-official { font-size: 0.9375rem; }
+@media (hover: hover) and (pointer: fine) { .frag-body :is(h2, h3, h4) a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; } }
+.frag-entry.is-compact { grid-template-columns: minmax(96px, 30%) minmax(0, 1fr); gap: var(--s4); }
+.frag-entry.is-compact .frag-description { font-size: 0.9375rem; }
+.frag-entry.is-feature .frag-media { max-width: 420px; width: 100%; }
+@media (min-width: 760px) {
+  .frag-entry.is-feature { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s12); align-items: center; }
+  .frag-entry.is-feature .frag-media { justify-self: center; }
+}

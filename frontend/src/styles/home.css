@@ -1,0 +1,171 @@
+/* Homepage (DESIGN.md → Layout → Homepage). The hero and the families are transparent: the world shows
+   through. How it works, the collection and the close carry their own grounds and cover it. */
+
+.home { position: relative; }
+
+/* ---------- 1. The bottle: a tall section, a sticky stage, four beats of words ---------- */
+.hero { position: relative; height: 653svh; }
+.hero-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 560px;
+  width: 100%;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding: calc(var(--header-h) + var(--s8)) var(--pad) var(--s8);
+}
+.beat { position: absolute; display: grid; gap: var(--s6); align-content: end; }
+.beat-0 { left: var(--pad); right: var(--pad); bottom: max(var(--s16), 9svh); max-width: 40rem; }
+.beat-1 { right: var(--pad); bottom: 22svh; width: min(34rem, 42vw); }
+.beat-2 { left: var(--pad); bottom: 18svh; width: min(32rem, 40vw); }
+.beat-3 { left: var(--pad); bottom: 14svh; width: min(36rem, 44vw); }
+.hero-title { max-width: 9.5ch; }
+.hero-lead { max-width: 40ch; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s8); }
+.beat .t-display { max-width: 14ch; }
+.beat-list { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: var(--s2) var(--s8); font-size: 1.0625rem; }
+.beat-list li { display: flex; gap: var(--s3); align-items: baseline; }
+.hero-label { position: absolute; right: var(--pad); bottom: var(--s6); text-align: right; justify-items: end; max-width: 30ch; }
+.hero-label .t-label { justify-content: flex-end; }
+.hero-cue { position: absolute; left: 50%; bottom: var(--s6); translate: -50% 0; }
+.beat-0 .hero-title, .beat-0 .hero-lead, .beat-0 .hero-actions { animation: rise var(--duration-reveal) var(--ease-cinematic) both; }
+.beat-0 .hero-lead { animation-delay: 120ms; }
+.beat-0 .hero-actions { animation-delay: 220ms; }
+@media (prefers-reduced-motion: no-preference) {
+  .beat:not(.beat-0) { opacity: 0; visibility: hidden; }
+}
+
+/* Phones and portrait screens: the bottle in the upper half, the words beneath it. */
+@media (max-aspect-ratio: 9 / 10) {
+  .hero { height: 562svh; }
+  .beat, .beat-0, .beat-1, .beat-2, .beat-3 { left: var(--pad); right: var(--pad); width: auto; bottom: max(var(--s12), calc(env(safe-area-inset-bottom) + var(--s8))); max-width: 36rem; }
+  .beat-0 { gap: var(--s4); }
+  .hero-title { max-width: 11ch; }
+  .hero-label { display: none; }
+  .hero-cue { display: none; }
+}
+@media (max-aspect-ratio: 9 / 10) and (max-height: 700px) {
+  .hero-lead { display: none; }
+}
+
+/* The still that stands in until the first frame (and for good without WebGL). */
+.hero-still { opacity: 1; }
+.hero-still.is-static { position: absolute; height: 100svh; }
+
+/* ---------- 2. The six families: chapters in normal flow over the world ---------- */
+.families { position: relative; }
+.chapter { position: relative; display: grid; align-items: center; min-height: 150svh; max-width: var(--max); margin-inline: auto; padding: 25svh var(--pad); }
+.chapter-copy { display: grid; gap: var(--s4); justify-items: start; width: min(34rem, 44vw); }
+.chapter.is-right .chapter-copy { justify-self: end; }
+.chapter-name { justify-self: stretch; margin-bottom: var(--s2); }
+.chapter-line { color: var(--ivory); max-width: 18ch; }
+.chapter-desc { color: var(--ivory-soft); max-width: 40ch; }
+.chapter-notes { display: grid; gap: var(--s1); padding-top: var(--s3); border-top: 1px solid var(--rule-lit); min-width: min(100%, 22rem); color: var(--ivory-soft); }
+.chapter-copy .museum-label { margin-top: var(--s8); }
+/* Without WebGL the family's photograph takes the world's place: on the subject's side, fading into the ground
+   toward the words and never behind them, as the light does in 3D. */
+.chapter-still { position: absolute; inset: 0 0 0 58%; z-index: -1; -webkit-mask-image: linear-gradient(to right, transparent, #000 45%); mask-image: linear-gradient(to right, transparent, #000 45%); }
+.chapter.is-right .chapter-still { inset: 0 58% 0 0; -webkit-mask-image: linear-gradient(to left, transparent, #000 45%); mask-image: linear-gradient(to left, transparent, #000 45%); }
+.chapter-still img { opacity: 0.75; }
+/* The chapter index holds the left edge on wide screens: a left-hand photograph starts after it. */
+@media (min-width: 1200px) { .chapter.is-right .chapter-still { left: 14.5rem; } }
+@media (max-aspect-ratio: 9 / 10) {
+  .chapter { min-height: 140svh; align-items: end; padding: 70svh var(--pad) 24svh; }
+  /* Faded in at its top edge too, so the next chapter's photograph never rises under the index bar. */
+  .chapter-still, .chapter.is-right .chapter-still { inset: 0 0 auto; height: 64svh; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 55%, transparent); mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 55%, transparent); }
+  .chapter-copy, .chapter.is-right .chapter-copy { justify-self: stretch; width: auto; max-width: 36rem; }
+  .chapter-copy .museum-label { margin-top: var(--s4); }
+}
+
+/* The chapter index: where you are in the six, and a way to any of them. */
+.chapter-index {
+  position: fixed;
+  z-index: 20;
+  left: var(--pad);
+  top: 50%;
+  translate: 0 -50%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration-slow) var(--ease-out), visibility 0s linear var(--duration-slow);
+}
+.chapter-index.is-on { opacity: 1; visibility: visible; transition: opacity var(--duration-slow) var(--ease-out); }
+.chapter-index ol { display: grid; gap: var(--s1); }
+.chapter-index a {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.2em auto;
+  align-items: center;
+  min-height: 40px;
+  color: var(--text-mute);
+  font: 500 var(--fs-caption) / 1.2 var(--font);
+  text-decoration: none;
+  transition: color var(--duration-quick) var(--ease-color);
+}
+.chapter-index-bar { position: absolute; left: 2.2em; right: 0; bottom: 6px; height: 1px; background: var(--rule-lit); }
+.chapter-index-bar::after { content: ''; position: absolute; inset: 0; background: var(--champagne); transform: scaleX(var(--fill, 0)); transform-origin: left; }
+.chapter-index a[aria-current] { color: var(--ivory); }
+@media (hover: hover) and (pointer: fine) { .chapter-index a:hover { color: var(--ivory); } }
+@media (min-width: 1200px) {
+  .chapter-index a { width: 11rem; }
+  /* Left-hand chapters start after the index column. */
+  .chapter.is-left .chapter-copy { margin-left: 13.5rem; width: min(34rem, 38vw); }
+}
+/* Below 1200px: a slim bar at the foot of the screen, the current family named. It stands on the bar ground (as the
+   quiz's Back/Next bar does), so the chapter's words pass under it rather than through its label. */
+@media (max-width: 1199px) {
+  .chapter-index { left: 0; right: 0; top: auto; bottom: 0; translate: none; padding: 0 var(--pad) max(var(--s3), env(safe-area-inset-bottom)); background: var(--ground-bar); box-shadow: 0 -1px 0 var(--rule); }
+  .chapter-index ol { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s2); }
+  .chapter-index a { display: block; min-height: 44px; padding-top: var(--s4); }
+  .chapter-index a .num { display: none; }
+  .chapter-index-name { display: block; white-space: nowrap; font-size: 0.75rem; opacity: 0; transition: opacity var(--duration-fast) var(--ease-out); }
+  .chapter-index a[aria-current] .chapter-index-name { opacity: 1; }
+  .chapter-index-bar { left: 0; top: var(--s2); bottom: auto; }
+}
+
+/* ---------- 3. How it works (chocolate) ---------- */
+.story { position: relative; padding-block: var(--section-space); }
+.story-title { margin-bottom: var(--s16); max-width: 14ch; }
+.story-steps { display: grid; gap: var(--s16) var(--s12); }
+.story-step { display: grid; gap: var(--s4); align-content: start; }
+.story-step .t-headline { max-width: 20ch; }
+.story-step .t-body { max-width: 44ch; }
+.story-visual { position: relative; aspect-ratio: 4 / 3; margin-bottom: var(--s2); overflow: hidden; }
+.story-num { color: var(--text-mute); margin-right: var(--s2); }
+.story-more { margin-top: var(--s16); }
+@media (min-width: 760px) { .story-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.sv-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s2); align-content: center; height: 100%; }
+.sv-grid .photo { aspect-ratio: 4 / 5; }
+.sv-links { display: grid; grid-template-columns: 30% 1fr auto; grid-template-rows: 100%; align-items: center; height: 100%; gap: 0 var(--s3); }
+.sv-answer { display: grid; gap: var(--s2); }
+.sv-answer .photo { aspect-ratio: 4 / 5; }
+.sv-lines { width: 100%; height: 86%; overflow: visible; }
+.sv-lines path { fill: none; stroke: var(--gold); stroke-width: 1; vector-effect: non-scaling-stroke; opacity: 0.8; }
+.sv-families { display: grid; align-content: space-between; height: 86%; font-size: 0.875rem; color: var(--ivory-soft); }
+.sv-families li { white-space: nowrap; }
+.sv-rose { display: grid; place-items: center; height: 100%; }
+.sv-rose > * { width: min(100%, 300px); }
+.sv-picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); align-items: end; height: 100%; }
+
+/* ---------- 4. The collection (espresso) ---------- */
+.collection { position: relative; padding-block: var(--section-space); }
+.collection-head { display: grid; gap: var(--s4); margin-bottom: var(--s12); }
+.collection-foot { margin-top: var(--s8); }
+@media (min-width: 960px) { .collection-head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; column-gap: var(--s12); } }
+
+/* ---------- 5. Close (night) ---------- */
+.closing { position: relative; padding-block: var(--section-space); }
+.closing-inner { display: grid; gap: var(--s8); }
+.closing-title { max-width: 12ch; }
+.closing-side { display: grid; gap: var(--s6); justify-items: start; align-content: end; }
+@media (min-width: 960px) { .closing-inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; column-gap: var(--s12); } }
+
+/* ---------- reduced motion: the film becomes a still sequence in normal flow ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero { height: auto; }
+  .hero-stage { position: relative; height: auto; min-height: 100svh; display: grid; align-content: end; gap: var(--s16); padding-bottom: var(--s16); }
+  .beat, .beat-0, .beat-1, .beat-2, .beat-3 { position: relative; inset: auto; width: auto; max-width: 40rem; }
+  .beat-0 { min-height: calc(100svh - var(--header-h) - var(--s24)); align-content: end; }
+  .hero-label, .hero-cue { position: relative; inset: auto; translate: none; text-align: left; justify-items: start; }
+  .beat-0 .hero-title, .beat-0 .hero-lead, .beat-0 .hero-actions { animation: fade-only var(--duration-slow) var(--ease-out) both; }
+}

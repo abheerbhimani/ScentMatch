@@ -1,0 +1,40 @@
+/* One fragrance: an editorial split, the product in its porcelain well beside the facts (DESIGN.md → Layout). */
+
+.fragrance-page { position: relative; }
+.fragrance-page.has-light .catalogue-backdrop { opacity: 0; }
+.fragrance-loading { padding-block: calc(var(--header-h) + var(--s16)) var(--s24); }
+/* One back link, first in the reading order: above the photograph on phones, atop the facts column on desktop. */
+.fragrance-hero { display: grid; grid-template-areas: 'back' 'media' 'copy'; }
+.fragrance-back { grid-area: back; justify-self: start; margin: calc(var(--header-h) + var(--s4)) var(--pad) 0; }
+.fragrance-media { grid-area: media; display: grid; gap: var(--s4); align-content: center; justify-items: center; padding: var(--s6) var(--pad) var(--s8); }
+.fragrance-shot { width: min(100%, 460px); box-shadow: 0 30px 60px -30px var(--shadow-product); }
+.fragrance-shot > * { view-transition-name: frag-shot; }
+.fragrance-media .photo-credit { max-width: 460px; width: 100%; text-wrap: pretty; }
+.fragrance-copy { grid-area: copy; display: grid; gap: var(--s4); justify-items: start; align-content: center; padding: var(--s8) var(--pad) var(--s16); }
+.fragrance-brand { color: var(--champagne); }
+.fragrance-title { overflow-wrap: break-word; max-width: 12ch; }
+.fragrance-meta { font-size: 0.9375rem; color: var(--ivory-soft); }
+.fragrance-desc { max-width: 38ch; margin-top: var(--s4); color: var(--ivory); }
+.fragrance-notes { display: grid; gap: var(--s2); max-width: 44ch; margin-top: var(--s2); padding-top: var(--s4); border-top: 1px solid var(--rule-lit); }
+.fragrance-copy .btn-primary { margin-top: var(--s6); }
+@media (min-width: 960px) {
+  .fragrance-hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto 1fr; grid-template-areas: 'media back' 'media copy'; min-height: min(100svh, 980px); }
+  .fragrance-back { margin: calc(var(--header-h) + var(--s12)) 0 0 var(--s16); }
+  .fragrance-media { padding: calc(var(--header-h) + var(--s12)) var(--s16) var(--s12); }
+  .fragrance-copy { padding: var(--s8) max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))) var(--s16) var(--s16); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fragrance-copy > * { animation: rise var(--duration-slow) var(--ease-smooth-out) both; animation-delay: calc(var(--n, 0) * var(--duration-stagger) + 160ms); }
+  .fragrance-copy > :nth-child(2) { --n: 1; }
+  .fragrance-copy > :nth-child(3) { --n: 2; }
+  .fragrance-copy > :nth-child(4) { --n: 3; }
+  .fragrance-copy > :nth-child(n + 5) { --n: 4; }
+}
+.ground-espresso-soft { background: var(--ground-facts); }
+.fragrance-facts { display: grid; gap: var(--s12); padding-block: var(--s16); }
+.fragrance-facts > div { display: grid; gap: var(--s3); align-content: start; padding-top: var(--s4); border-top: 1px solid var(--rule); }
+.fragrance-sources { display: grid; gap: var(--s2); overflow-wrap: anywhere; }
+@media (min-width: 760px) { .fragrance-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s12); } }
+.fragrance-more { padding-block: var(--s16) var(--section-space); }
+.fragrance-more-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s4); margin-bottom: var(--s8); }
+.fragrance-more-head .t-caption { margin-top: var(--s2); }

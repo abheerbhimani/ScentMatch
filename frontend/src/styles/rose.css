@@ -1,0 +1,110 @@
+/* The scent rose (ui/Rose.jsx). Sizes come from its container; tokens from tokens.css. */
+
+.rose {
+  --rose-ground: var(--espresso);
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  font-family: var(--font);
+}
+.rose svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.rose-track { fill: var(--walnut); stroke: var(--rose-ground); stroke-width: 3; }
+.rose-wedge {
+  fill: var(--rule-strong);
+  stroke: var(--rose-ground);
+  stroke-width: 3;
+  transform-box: view-box;
+  transform-origin: 200px 200px;
+  transition:
+    transform var(--duration-reveal) var(--ease-smooth-out),
+    opacity var(--duration-quick) var(--ease-color);
+  transition-delay: calc(var(--duration-quick) + var(--i) * var(--duration-stagger) * 2), 0ms;
+}
+.rose-wedge { fill: var(--gold); }
+.rose-wedge.is-primary { fill: var(--champagne); }
+.rose-wedge-outline { fill: none; stroke: var(--gold); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.rose-photo {
+  transform-box: view-box;
+  transform-origin: 200px 200px;
+  transition: transform var(--duration-reveal) var(--ease-smooth-out), opacity var(--duration-slow) var(--ease-out);
+  transition-delay: calc(var(--duration-quick) + var(--i) * var(--duration-stagger) * 2);
+}
+.rose-photo-edge { fill: none; stroke: var(--rose-ground); stroke-width: 3; }
+.rose.has-active .rose-wedge:not(.is-active) { opacity: 0.3; }
+
+/* Rings are engraved into the wedges: ground-coloured hairlines on top of the fill. */
+.rose-ring {
+  fill: none;
+  stroke: var(--rose-ground);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.85;
+}
+.rose:not(.has-data) .rose-ring { opacity: 0.55; stroke-dasharray: 1; }
+.rose-edge { stroke: var(--rule-strong); opacity: 0.5; }
+.rose-spoke { stroke: var(--rule-strong); stroke-width: 1; vector-effect: non-scaling-stroke; opacity: 0.4; }
+.rose-scale {
+  fill: var(--ivory-soft);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  paint-order: stroke;
+  stroke: var(--rose-ground);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.rose-label {
+  position: absolute;
+  display: flex;
+  align-items: baseline;
+  gap: var(--s2);
+  white-space: nowrap;
+  color: var(--ivory-soft);
+  font-size: var(--fs-caption);
+  line-height: 1.2;
+}
+.rose-label.is-top { transform: translate(-50%, -100%); }
+.rose-label.is-bottom { transform: translate(-50%, 0); }
+.rose-label.is-right { transform: translate(0, -50%); }
+.rose-label.is-left { transform: translate(-100%, -50%); flex-direction: row-reverse; }
+.rose-num { font-size: var(--fs-label); font-weight: 600; letter-spacing: 0.1em; }
+.rose-name { font-size: 1.125rem; font-weight: 400; color: var(--ivory); letter-spacing: -0.015em; }
+.rose-label.is-primary,
+.rose-label.is-primary .rose-name { color: var(--champagne); }
+
+/* On a dark ground (the homepage's discovery section). */
+.rose-on-dark { --rose-ground: var(--night); }
+.rose-on-dark .rose-label { color: var(--ivory-soft); }
+.rose-on-dark .rose-name { color: var(--ivory); }
+.rose-on-dark .rose-edge, .rose-on-dark .rose-spoke { stroke: var(--ivory-soft); }
+.rose-on-dark .rose-track { fill: var(--chocolate); }
+
+/* Phones: numerals around the rose; names live in the legend beside it. */
+@media (max-width: 639px) {
+  .rose.has-data .rose-name { display: none; }
+  .rose-name { font-size: 1rem; }
+  .rose-label { gap: var(--s1); }
+  .rose-scale { display: none; }
+}
+
+/* ---------- motion: the rose blooms once, as it scrolls into view ----------
+   Without JS the reveal never arms and the chart is simply drawn. */
+.reveal-ready [data-reveal]:not(.is-in) :is(.rose-wedge, .rose-photo) { transform: scale(0.001); }
+.rose-ring,
+.rose-spoke,
+.rose-label,
+.rose-scale { transition: opacity var(--duration-slow) var(--ease-out), stroke-dashoffset var(--duration-cinematic) var(--ease-smooth-out); }
+.rose-label { transition-delay: calc(var(--duration-slow) + var(--i) * var(--duration-stagger)); }
+.reveal-ready [data-reveal]:not(.is-in) :is(.rose-label, .rose-scale, .rose-spoke) { opacity: 0; }
+.reveal-ready [data-reveal]:not(.is-in) .rose:not(.has-data) .rose-ring { stroke-dashoffset: 1; }
+.rose:not(.has-data) .rose-ring { transition-delay: calc(var(--k, 3) * var(--duration-micro)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready [data-reveal]:not(.is-in) :is(.rose-wedge, .rose-photo) { transform: none; opacity: 0; }
+  .rose-wedge, .rose-photo { transition-property: opacity; }
+  .reveal-ready [data-reveal]:not(.is-in) .rose:not(.has-data) .rose-ring { stroke-dashoffset: 0; opacity: 0; }
+}

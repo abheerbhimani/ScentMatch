@@ -1,0 +1,20 @@
+/* About and credits: one reading column on the studio's neutral light (DESIGN.md → Layout). */
+
+.info { max-width: 52rem; padding-top: calc(var(--header-h) + var(--s16)); padding-bottom: var(--section-space); }
+.info-head { display: grid; gap: var(--s6); padding-bottom: var(--s12); border-bottom: 1px solid var(--rule-lit); }
+.info-head .t-display { max-width: 14ch; }
+.info-head .t-lead { max-width: 44ch; color: var(--ivory); }
+.info-head .t-body { max-width: 62ch; }
+.info-sections { display: grid; gap: var(--s12); padding-top: var(--s12); }
+.info-sections section { display: grid; gap: var(--s4); align-content: start; }
+.info-sections .t-body { max-width: 62ch; color: var(--ivory-soft); }
+.credits-text { display: grid; gap: var(--s3); max-width: 62ch; padding-left: var(--s4); border-left: 1px solid var(--rule-strong); color: var(--ivory-soft); }
+.credits-list { display: grid; gap: var(--s3); }
+.credits-list li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: var(--s4); align-items: center; font-size: 0.9375rem; line-height: 1.45; color: var(--ivory-soft); overflow-wrap: anywhere; }
+.credits-list li > .photo, .credits-list li > .product-shot { width: 64px; aspect-ratio: 4 / 5; }
+.credits-list .photo-credit { margin-top: var(--s1); }
+@media (min-width: 760px) {
+  .info-sections section { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--s12); }
+  .info-sections section > * { grid-column: 2; }
+  .info-sections section > h2 { grid-column: 1; grid-row: 1 / span 4; align-self: start; }
+}

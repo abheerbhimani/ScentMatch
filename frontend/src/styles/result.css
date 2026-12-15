@@ -1,0 +1,158 @@
+/* The result: a specimen card in four movements and a close (DESIGN.md → Layout → Result). Tokens from tokens.css. */
+
+/* ---------- 1. the reveal: the verdict over the leading family's world ---------- */
+/* Composed like the family's chapter on the homepage: the words on the world's open side, over its dark. */
+.verdict-hero {
+  --start: calc(var(--vt-screen-out) + var(--vt-screen-gap));
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding: calc(var(--header-h) + var(--s12)) var(--pad) var(--s16);
+}
+/* Without WebGL: the family's photograph on the subject's side, fading toward the words (as in the chapters). */
+.verdict-still { position: absolute; inset: 0 0 0 52%; z-index: -1; -webkit-mask-image: linear-gradient(to right, transparent, #000 45%); mask-image: linear-gradient(to right, transparent, #000 45%); }
+.verdict-hero.is-right .verdict-still { inset: 0 52% 0 0; -webkit-mask-image: linear-gradient(to left, transparent, #000 45%); mask-image: linear-gradient(to left, transparent, #000 45%); }
+.verdict-still img { opacity: 0.75; }
+.verdict-copy { display: grid; gap: var(--s8); width: min(36rem, 44vw); }
+.verdict-hero.is-right .verdict-copy { justify-self: end; }
+.verdict { display: grid; gap: var(--s4); }
+.verdict-intro { max-width: 30ch; color: var(--ivory-soft); }
+/* The name rises from a mask; the overflow box keeps descenders. */
+.verdict-name { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.verdict-name > span { display: block; }
+.verdict-foot { display: grid; gap: var(--s4); justify-items: start; padding-top: var(--s6); border-top: 1px solid var(--rule-lit); }
+.verdict-line { max-width: 18ch; }
+.verdict-shape { max-width: 44ch; color: var(--ivory-soft); }
+.verdict-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s8); margin-top: var(--s2); }
+.verdict-foot .museum-label { margin-top: var(--s6); }
+/* Portrait screens: the world's subject in the upper half, the words beneath it. */
+@media (max-aspect-ratio: 9/10) {
+  .verdict-hero { align-items: start; padding: 56svh var(--pad) max(var(--s12), env(safe-area-inset-bottom)); }
+  .verdict-copy, .verdict-hero.is-right .verdict-copy { justify-self: stretch; width: auto; max-width: 36rem; }
+  .verdict-still, .verdict-hero.is-right .verdict-still { inset: 0 0 auto; height: 54svh; -webkit-mask-image: linear-gradient(to top, transparent, #000 45%); mask-image: linear-gradient(to top, transparent, #000 45%); }
+}
+
+/* The reveal plays once, as the world comes up from the ground: the lead-in, the name from its mask, the rest. */
+@media (prefers-reduced-motion: no-preference) {
+  .verdict-intro { animation: fade-only var(--duration-slow) var(--ease-out) calc(var(--start) + 200ms) both; }
+  .verdict-name > span { animation: mask-up var(--duration-reveal) var(--ease-cinematic) calc(var(--start) + 420ms) both; }
+  .verdict-foot { animation: rise var(--duration-slow) var(--ease-smooth-out) calc(var(--start) + 1000ms) both; }
+}
+@keyframes mask-up { from { transform: translateY(104%); } }
+
+/* ---------- 2. the profile (its own ground: the world stops drawing behind it) ---------- */
+.profile { position: relative; padding-block: var(--section-space); }
+.profile-inner { display: grid; gap: var(--s12); }
+.profile-head { display: grid; gap: var(--s6); }
+.profile-head .t-display { max-width: 14ch; }
+.profile-head .t-lead { max-width: 44ch; }
+.profile-figure { width: 100%; max-width: 640px; margin-inline: auto; padding: var(--s8) clamp(var(--s8), 13%, 104px); }
+@media (max-width: 639px) { .profile-figure { padding-inline: var(--s8); } }
+
+.legend { border-top: 1px solid var(--ivory); }
+.legend-head, .legend-row { display: grid; grid-template-columns: 2rem minmax(0, 1fr) 3.25rem 4.75rem; column-gap: var(--s3); }
+@media (min-width: 640px) { .legend-head, .legend-row { grid-template-columns: 2rem minmax(0, 1fr) 3.25rem 7.5rem; } }
+.legend-head { align-items: end; padding-bottom: var(--s3); text-align: right; text-wrap: balance; }
+.legend-head-share { grid-column: 1 / 4; } /* runs left over the empty name column, ending at the share column */
+.legend-row {
+  align-items: baseline;
+  padding: var(--s4) var(--s2);
+  margin-inline: calc(var(--s2) * -1);
+  border-bottom: 1px solid var(--rule);
+  transition: background-color var(--duration-quick) var(--ease-color);
+}
+.legend-num { font: 500 var(--fs-label) / 1 var(--font); letter-spacing: 0.1em; color: var(--ivory-soft); }
+.legend-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s3);
+  min-width: 0;
+  font: 300 clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem) / 1.1 var(--font);
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+}
+.legend-tag { color: var(--champagne); }
+.legend-share { font-size: 1.0625rem; font-weight: 500; text-align: right; }
+.legend-level { color: var(--ivory-soft); text-align: right; }
+.legend-row.is-primary .legend-num, .legend-row.is-primary .legend-level { color: var(--champagne); }
+.legend-row.is-active { background: var(--walnut); }
+.profile-legend { display: grid; gap: var(--s6); align-content: start; }
+.profile-truth { display: grid; gap: var(--s3); padding: var(--s4) var(--s6); background: var(--walnut); font-size: 0.9375rem; line-height: 1.55; }
+.profile-truth strong { font-weight: 500; color: var(--ivory); }
+.levels { display: grid; gap: var(--s3); }
+.levels div { display: grid; grid-template-columns: 8ch 1fr; gap: var(--s3); }
+.levels dt { padding-top: 2px; }
+.levels dd { font-size: var(--fs-caption); line-height: 1.45; color: var(--ivory-soft); }
+@media (min-width: 960px) {
+  .profile-inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--s16); align-items: center; }
+  .profile-head { grid-column: 1 / -1; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--s16); align-items: end; margin-bottom: var(--s8); }
+}
+
+/* ---------- 3. why: your own answers quoted back ---------- */
+.why-inner { display: grid; gap: var(--s12); padding-block: var(--section-space); }
+.why-head { display: grid; gap: var(--s6); align-content: start; }
+.why-head .t-display { max-width: 11ch; }
+.why-head .t-body { max-width: 46ch; }
+.signals { border-top: 1px solid var(--rule); }
+.signals li { display: grid; gap: var(--s6); align-items: center; padding: var(--s8) 0; border-bottom: 1px solid var(--rule); }
+.signals li.has-photo { grid-template-columns: clamp(88px, 22vw, 160px) minmax(0, 1fr); }
+.signal-photo { aspect-ratio: 4 / 5; }
+.signals li > div { display: grid; gap: var(--s3); }
+.signal-answer { font: 300 clamp(1.875rem, 1.3rem + 2.2vw, 3.25rem) / 1.06 var(--font); letter-spacing: -0.03em; text-wrap: balance; overflow-wrap: break-word; }
+.why-evidence > .t-caption { margin-top: var(--s6); max-width: 52ch; }
+@media (min-width: 960px) {
+  .why-inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--s16); align-items: start; }
+  .why-head { position: sticky; top: calc(var(--header-h) + var(--s8)); }
+}
+
+/* ---------- 4. fragrances to discover ---------- */
+.recs { padding-block: var(--section-space) var(--s12); }
+.recs-inner { display: grid; gap: var(--s12); }
+.recs-head { display: grid; gap: var(--s6); }
+.recs-head .t-display { max-width: 10ch; }
+.recs-intro { display: grid; gap: var(--s3); max-width: 52ch; }
+.recs-why { display: grid; gap: var(--s1); max-width: 52ch; padding-left: var(--s4); border-left: 1px solid var(--champagne); font-size: 0.9375rem; line-height: 1.55; }
+.recs-more { display: grid; gap: var(--s6); padding-top: var(--s8); border-top: 1px solid var(--ivory); }
+.recs-list { display: grid; gap: var(--s12) var(--s8); }
+.recs-links { display: flex; flex-wrap: wrap; gap: var(--s4) var(--s8); }
+.recs-note { max-width: 60ch; }
+.recs-collection { display: grid; gap: var(--s2); padding-top: var(--s6); border-top: 1px solid var(--rule-lit); }
+.recs-empty { display: grid; gap: var(--s4); justify-items: start; max-width: 60ch; padding: var(--s8); background: var(--walnut); }
+@media (min-width: 960px) {
+  .recs-head { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--s16); align-items: end; }
+  .recs-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .recs-list .frag-entry.is-compact { grid-template-columns: 1fr; }
+  .recs-list .frag-entry.is-compact .frag-media { max-width: 240px; }
+}
+
+/* ---------- 5. the close ---------- */
+.result-close { padding-bottom: var(--s12); }
+.result-close-inner { display: grid; gap: var(--s12); padding-top: var(--s12); border-top: 1px solid var(--ivory); }
+.result-about { display: grid; gap: var(--s4); max-width: 62ch; }
+.result-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s4) var(--s8); }
+@media (max-width: 639px) { .result-actions .btn { width: 100%; justify-content: space-between; } }
+@media (min-width: 960px) {
+  .result-close-inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--s16); align-items: end; }
+  .result-actions { justify-content: flex-end; }
+}
+
+/* ---------- 6. explore your families: the catalogue, filtered (not ranked) ---------- */
+.explore { padding-block: var(--s12) var(--section-space); background: var(--espresso); }
+.explore-inner { display: grid; gap: var(--s8); }
+.explore-head { display: grid; gap: var(--s4); padding-top: var(--s12); border-top: 1px solid var(--ivory); }
+.explore-head .t-body { max-width: 60ch; }
+.explore-filters { display: grid; gap: 0; }
+.explore-count { min-height: 1.5em; margin-top: var(--s2); }
+.explore-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s12) var(--s3); }
+@media (min-width: 360px) { .explore-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s8) var(--s3); } }
+@media (min-width: 760px) { .explore-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s12) var(--s6); } }
+@media (min-width: 1200px) { .explore-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .explore-head { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--s16); align-items: end; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .verdict-intro, .verdict-name > span, .verdict-foot { animation: fade-only var(--duration-slow) var(--ease-out) both; }
+}

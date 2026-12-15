@@ -1,0 +1,101 @@
+/* The collection, family rooms and reading pages (DESIGN.md → Layout). The atmosphere canvas lights the page
+   from behind; without WebGL a still backdrop in the family's deep tone stands in. */
+
+.catalogue { position: relative; }
+/* Without WebGL: the family's deep tone with a faint wash of its light at the top corner, dark enough under any text. */
+.catalogue-backdrop { position: fixed; inset: 0; z-index: -1; background: radial-gradient(70% 55% at 88% 0%, color-mix(in srgb, var(--atm-light, var(--walnut)) 9%, transparent), transparent 72%), var(--atm-deep, var(--espresso)); transition: opacity var(--duration-cinematic) var(--ease-out); }
+.catalogue.has-light .catalogue-backdrop { opacity: 0; }
+[data-atm='fresh-citrus'] { --atm-deep: var(--atm-citrus-deep); --atm-light: var(--atm-citrus-light); }
+[data-atm='aquatic'] { --atm-deep: var(--atm-aquatic-deep); --atm-light: var(--atm-aquatic-light); }
+[data-atm='floral'] { --atm-deep: var(--atm-floral-deep); --atm-light: var(--atm-floral-light); }
+[data-atm='woody'] { --atm-deep: var(--atm-woody-deep); --atm-light: var(--atm-woody-light); }
+[data-atm='amber'] { --atm-deep: var(--atm-amber-deep); --atm-light: var(--atm-amber-light); }
+[data-atm='gourmand'] { --atm-deep: var(--atm-gourmand-deep); --atm-light: var(--atm-gourmand-light); }
+
+.catalogue-head { display: grid; gap: var(--s8); padding-top: calc(var(--header-h) + var(--s16)); padding-bottom: var(--s16); }
+.catalogue-intro { display: grid; gap: var(--s3); max-width: 58ch; }
+@media (min-width: 960px) {
+  .catalogue-head { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); align-items: end; column-gap: var(--s12); }
+  .catalogue-head .catalogue-filters, .catalogue-head .catalogue-count { grid-column: 1 / -1; }
+}
+.catalogue-filters { display: grid; gap: var(--s6); padding-top: var(--s6); border-top: 1px solid var(--rule-lit); }
+.catalogue-tabs { display: grid; gap: var(--s1); }
+@media (min-width: 960px) { .catalogue-head .catalogue-filters { grid-template-columns: minmax(260px, 4fr) minmax(0, 8fr); column-gap: var(--s12); align-items: start; } }
+.catalogue-count { min-height: 1.5em; }
+
+/* ---------- a family room ---------- */
+.room { position: relative; padding-block: var(--s12) var(--s16); }
+.room + .room .room-inner { padding-top: var(--s12); border-top: 1px solid var(--rule-lit); }
+@media (min-width: 960px) {
+  .room { padding-block: var(--s16) var(--s24); }
+  .room + .room .room-inner { padding-top: var(--s16); }
+}
+.room + .room { padding-top: 0; }
+.room-inner { display: grid; gap: var(--s12); }
+.room-head { display: grid; gap: var(--s4); justify-items: start; align-content: start; min-width: 0; }
+.room-name { justify-self: stretch; }
+.room-line { max-width: 16ch; }
+.room-label { margin-top: var(--s4); }
+.room-label .t-caption { color: var(--ivory-soft); max-width: 34ch; }
+@media (min-width: 960px) {
+  .room-inner { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--s16); align-items: start; }
+  .room-head { position: sticky; top: calc(var(--header-h) + var(--s8)); }
+}
+
+/* Products two to a row (one below 360px): four make two complete rows, eight make four. */
+.room-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s12) var(--s3); }
+@media (min-width: 360px) { .room-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s8) var(--s3); } }
+@media (min-width: 640px) { .room-grid { gap: var(--s12) var(--s6); } }
+@media (min-width: 960px) { .room-grid { gap: var(--s16) var(--s8); } }
+
+/* The drawer: the other four, opened by height (grid rows 0fr → 1fr) while they rise in sequence. */
+.drawer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--duration-very-slow) var(--ease-smooth-out); }
+.drawer.is-open { grid-template-rows: 1fr; }
+.drawer-inner { min-height: 0; overflow: hidden; }
+.drawer.is-open .drawer-inner { overflow: visible; }
+.drawer .room-grid { padding-top: var(--s12); }
+@media (min-width: 640px) { .drawer .room-grid { padding-top: var(--s12); } }
+@media (min-width: 960px) { .drawer .room-grid { padding-top: var(--s16); } }
+.drawer .room-grid > li { opacity: 0; transform: translateY(var(--distance-medium)); transition: opacity var(--duration-slow) var(--ease-out), transform var(--duration-very-slow) var(--ease-smooth-out); }
+.drawer.is-open .room-grid > li { opacity: 1; transform: none; transition-delay: calc(120ms + var(--i, 0) * 70ms); }
+.drawer-foot { display: flex; justify-content: flex-start; padding-top: var(--s12); }
+.drawer-button .icon { transition: transform var(--duration-fast) var(--ease-smooth-out); }
+.drawer-button[aria-expanded='true'] .icon { transform: rotate(90deg); }
+
+.catalogue-empty { display: grid; gap: var(--s3); justify-items: start; padding: var(--s12) 0 var(--s16); border-top: 1px solid var(--rule); }
+.catalogue-empty .t-lead { max-width: 40ch; overflow-wrap: anywhere; color: var(--ivory); }
+.catalogue-none { max-width: 52ch; padding: var(--s6) 0; border-top: 1px solid var(--rule); color: var(--ivory-soft); }
+.catalogue-note { padding-block: var(--s12) var(--section-space); }
+.catalogue-state { padding-block: var(--s12) var(--s24); }
+
+/* ---------- a family's own room page ---------- */
+/* The head is the family's world (as its chapter on the homepage): a full screen, the words on the world's open side
+   over its dark (left for even families, right for odd), the subject on the other. */
+.family-head { position: relative; display: grid; align-items: center; min-height: 100svh; padding-top: calc(var(--header-h) + var(--s12)); padding-bottom: var(--s16); }
+.family-head-inner { display: grid; max-width: var(--max); width: 100%; }
+.family-copy { display: grid; gap: var(--s4); justify-items: start; width: min(36rem, 44vw); }
+.family-head.is-right .family-copy { justify-self: end; }
+/* Without WebGL: the family's photograph on the subject's side, fading toward the words. */
+.family-still { position: absolute; inset: 0 0 0 52%; z-index: -1; -webkit-mask-image: linear-gradient(to right, transparent, #000 45%); mask-image: linear-gradient(to right, transparent, #000 45%); }
+.family-head.is-right .family-still { inset: 0 52% 0 0; -webkit-mask-image: linear-gradient(to left, transparent, #000 45%); mask-image: linear-gradient(to left, transparent, #000 45%); }
+.family-still img { opacity: 0.75; }
+/* Portrait screens: the world's subject in the upper half, the words beneath it. */
+@media (max-aspect-ratio: 9/10) {
+  .family-head { align-items: start; padding-top: 56svh; padding-bottom: max(var(--s12), env(safe-area-inset-bottom)); }
+  .family-copy, .family-head.is-right .family-copy { justify-self: stretch; width: auto; max-width: 36rem; }
+  .family-still, .family-head.is-right .family-still { inset: 0 0 auto; height: 54svh; -webkit-mask-image: linear-gradient(to top, transparent, #000 45%); mask-image: linear-gradient(to top, transparent, #000 45%); }
+}
+.family-back { margin-bottom: var(--s8); }
+.family-title { justify-self: stretch; max-width: 12ch; }
+.family-line { max-width: 18ch; }
+.family-desc { max-width: 46ch; }
+.family-head .chapter-notes { display: grid; gap: var(--s1); padding-top: var(--s3); border-top: 1px solid var(--rule-lit); min-width: min(100%, 22rem); color: var(--ivory-soft); }
+.family-head .museum-label { margin-top: var(--s6); }
+.room.is-page { padding-top: var(--s12); }
+.room.is-page .room-head .catalogue-filters { justify-self: stretch; }
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer { transition-duration: var(--duration-fast); }
+  .drawer .room-grid > li { transform: none; }
+  .drawer-button[aria-expanded='true'] .icon { transform: none; }
+}

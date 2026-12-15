@@ -1,0 +1,2 @@
+[    2125ms] [ERROR] Dimelo.Messaging.Manager couldn't read cross domain store: Error: Invalid permissions for getKeys @ https://78wuobegq2.chat.digital.ringcentral.com/assets/messaging-f9309c108437f945de67f6ed1ddf186436cb8ceafb971a184da991fdf6466e87.js:3
+[    2404ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://dmp.email.creedfragrance.com/270-22996.js?id=22996&m=270:0
